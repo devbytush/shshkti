@@ -1,0 +1,93 @@
+{
+  "total_records": 829,
+  "discontinued_count": 9,
+  "cycle_closed_count": 74,
+  "by_status": {
+    "Open": 42,
+    "Ongoing": 622,
+    "Check Official Portal": 82,
+    "Cycle Closed": 74,
+    "Discontinued": 9
+  },
+  "by_type": {
+    "Fellowship": 40,
+    "Scholarship": 218,
+    "Scheme": 566,
+    "Financial / Loan": 5
+  },
+  "by_target_gender": {
+    "Women & Girls Only": 570,
+    "Open to All (Includes Women)": 259
+  },
+  "by_level": {
+    "Central": 411,
+    "Private / Corporate / NGO": 63,
+    "State": 355
+  },
+  "by_category": {
+    "Education & Scholarships": 321,
+    "Safety, Legal & Protection": 44,
+    "Financial Assistance & Welfare": 170,
+    "Health, Maternity & Nutrition": 90,
+    "Entrepreneurship & Employment": 97,
+    "Social Security & Pension": 63,
+    "Skill Development & Training": 27,
+    "Housing, Agriculture & Rural": 17
+  },
+  "by_state": {
+    "All India": 473,
+    "Maharashtra": 58,
+    "Haryana": 30,
+    "Tamil Nadu": 29,
+    "Rajasthan": 23,
+    "Bihar": 20,
+    "Assam": 16,
+    "Odisha": 15,
+    "Delhi": 15,
+    "Gujarat": 15,
+    "Andhra Pradesh": 13,
+    "Karnataka": 12,
+    "West Bengal": 10,
+    "Uttarakhand": 9,
+    "Kerala": 9,
+    "Himachal Pradesh": 8,
+    "Chhattisgarh": 8,
+    "Goa": 8,
+    "Tripura": 7,
+    "Arunachal Pradesh": 7,
+    "Telangana": 6,
+    "Madhya Pradesh": 5,
+    "Punjab": 5,
+    "Manipur": 4,
+    "Uttar Pradesh": 4,
+    "Jharkhand": 4,
+    "Mizoram": 4,
+    "Jammu and Kashmir": 3,
+    "Ladakh": 2,
+    "Nagaland": 2,
+    "Sikkim": 2,
+    "Chandigarh": 1,
+    "Andaman and Nicobar Islands": 1,
+    "Lakshadweep": 1
+  },
+  "by_source": {
+    "Buddy4Study": 184,
+    "myScheme Index via Vikaspedia": 238,
+    "National Scholarship Portal (NSP)": 28,
+    "Vikaspedia (Govt. of India)": 365,
+    "Tamil Nadu WCD Portal": 20,
+    "Haryana WCD Portal": 10,
+    "Wikipedia Central Schemes Index": 14,
+    "Delhi WCD Portal": 7,
+    "Stand-Up India Portal (Govt. of India)": 1
+  },
+  "completeness": {
+    "with_summary": 829,
+    "with_benefits": 469,
+    "with_eligibility": 439,
+    "with_documents": 340,
+    "with_application_process": 682,
+    "with_official_url": 761,
+    "with_youtube_tutorial_url": 829
+  }
+}
