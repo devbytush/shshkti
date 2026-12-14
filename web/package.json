@@ -1,26 +1,26 @@
 {
-  "name": "shshkti-web",
-  "private": true,
+  "name": "udaan-portal",
   "version": "1.0.0",
+  "private": true,
   "type": "module",
   "scripts": {
+    "start": "vite --host 127.0.0.1 --port 3000 --strictPort --open",
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
-    "lucide-react": "^0.511.0",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "react-router-dom": "^7.18.7"
+    "framer-motion": "^11.0.0",
+    "lucide-react": "^0.263.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.23.0"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.1.4",
-    "@types/react": "^19.1.2",
-    "@types/react-dom": "^19.1.2",
-    "@vitejs/plugin-react": "^4.4.1",
-    "tailwindcss": "^4.1.4",
-    "typescript": "^5.8.3",
-    "vite": "^6.3.2"
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19",
+    "vite": "^5.3.1"
   }
 }

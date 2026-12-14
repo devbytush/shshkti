@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 
 from scrapers import (
@@ -13,6 +14,40 @@ from scrapers import (
     scrape_state_and_central,
     scrape_vikaspedia,
 )
+
+
+def export_web_dataset(source_path: Path, output_path: Path) -> None:
+    records = json.loads(source_path.read_text(encoding="utf-8"))
+    fields = (
+        "id",
+        "title",
+        "short_title",
+        "type",
+        "target_gender",
+        "category",
+        "level",
+        "state",
+        "ministry_or_provider",
+        "summary",
+        "benefits",
+        "eligibility",
+        "documents_required",
+        "application_process",
+        "application_mode",
+        "status",
+        "is_discontinued",
+        "deadline",
+        "official_url",
+        "sources",
+        "source_urls",
+    )
+    web_records = [{field: record.get(field) for field in fields} for record in records]
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(
+        json.dumps(web_records, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+    print(f"[Web] Exported {len(web_records)} scraped records to {output_path}")
 
 
 def main() -> None:
@@ -48,6 +83,10 @@ def main() -> None:
             input_path=Path("data/shshkti_schemes.json"),
             output_path=Path("data/shshkti_schemes.json"),
             report_path=Path("data/dataset_report.json"),
+        )
+        export_web_dataset(
+            Path("data/shshkti_schemes.json"),
+            Path("web/public/scrapedSchemes.json"),
         )
 
 
