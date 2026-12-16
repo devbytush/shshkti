@@ -14,6 +14,10 @@ export const curatedSchemes = [
     deadline: '15 Dec 2026 (Extended)',
     status: 'VERIFIED',
     type: 'Scholarship',
+    level: 'Private / Corporate / NGO',
+    targetGender: 'Open to All (Includes Women)',
+    educationStages: ['School (Class 1–12)', 'Diploma / ITI', 'Undergraduate', 'Postgraduate'],
+    ageBuckets: ['7-12', '13-18', '19-25'],
     ageGroup: '6-25',
     state: 'All India',
     image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
@@ -33,6 +37,10 @@ export const curatedSchemes = [
     deadline: '15 Dec 2026 (Latest listing - CHECK)',
     status: 'CHECK',
     type: 'Scholarship',
+    level: 'Private / Corporate / NGO',
+    targetGender: 'Women & Girls Only',
+    educationStages: ['Undergraduate'],
+    ageBuckets: ['13-18', '19-25'],
     ageGroup: '17-20',
     state: 'All India',
     image: 'https://images.unsplash.com/photo-1580489944761-15a198650a52?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
@@ -52,6 +60,10 @@ export const curatedSchemes = [
     deadline: '31 Dec 2026 (Extended)',
     status: 'VERIFIED',
     type: 'Scholarship',
+    level: 'Central',
+    targetGender: 'Women & Girls Only',
+    educationStages: ['Diploma / ITI', 'Undergraduate'],
+    ageBuckets: ['13-18', '19-25'],
     ageGroup: '17-25',
     state: 'All India',
     image: 'https://images.unsplash.com/photo-1544005313-94ddf028642c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
@@ -71,6 +83,10 @@ export const curatedSchemes = [
     deadline: '31 Dec 2026',
     status: 'VERIFIED',
     type: 'Scholarship',
+    level: 'Private / Corporate / NGO',
+    targetGender: 'Open to All (Includes Women)',
+    educationStages: ['Undergraduate'],
+    ageBuckets: ['13-18', '19-25'],
     ageGroup: '17-25',
     state: 'AP, Gujarat, Karnataka, Kerala, Maharashtra, Tamil Nadu, Telangana',
     image: 'https://images.unsplash.com/photo-1580584126903-c17d41830450?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
@@ -90,6 +106,10 @@ export const curatedSchemes = [
     deadline: '10-31 Jan 2027 (Round 2)',
     status: 'VERIFIED',
     type: 'Scholarship',
+    level: 'Private / Corporate / NGO',
+    targetGender: 'Women & Girls Only',
+    educationStages: ['Diploma / ITI', 'Undergraduate'],
+    ageBuckets: ['13-18', '19-25'],
     ageGroup: '17-25',
     state: 'Selected states',
     image: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
@@ -185,6 +205,10 @@ export const curatedSchemes = [
     deadline: '15 Nov 2026 (Extended) - CLOSED for 2026-27',
     status: 'CLOSED',
     type: 'Scholarship',
+    level: 'Central',
+    targetGender: 'Open to All (Includes Women)',
+    educationStages: ['School (Class 1–12)'],
+    ageBuckets: ['13-18'],
     ageGroup: '14-18',
     state: 'All India',
     image: 'https://images.unsplash.com/photo-1580584126903-c17d41830450?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
@@ -385,21 +409,28 @@ export const schemes = curatedSchemes;
 export const scholarships = curatedSchemes.filter(s => ['Scholarship', 'Fellowship'].includes(s.type));
 
 export const categories = [
-  'Education',
-  'Employment',
-  'Entrepreneurship',
-  'Financial Assistance',
-  'Healthcare',
-  'Maternity Benefits',
-  'Social Security',
   'Education & Scholarships',
-  'Safety, Legal & Protection',
   'Financial Assistance & Welfare',
   'Health, Maternity & Nutrition',
   'Entrepreneurship & Employment',
   'Social Security & Pension',
+  'Safety, Legal & Protection',
   'Skill Development & Training',
   'Housing, Agriculture & Rural'
+];
+
+export const scholarshipStages = [
+  'School (Class 1–12)',
+  'Diploma / ITI',
+  'Undergraduate',
+  'Postgraduate',
+  'PhD / Research'
+];
+
+export const providerLevels = [
+  'Central',
+  'State',
+  'Private / Corporate / NGO'
 ];
 
 export const ageGroups = [

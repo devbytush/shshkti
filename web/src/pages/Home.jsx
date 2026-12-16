@@ -2,11 +2,8 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import WomanJourney from '../components/WomanJourney';
 import Hero from '../components/Hero';
-import { schemes } from '../data/schemes';
 
 export default function Home() {
-  const featuredSchemes = schemes.filter(s => s.status === 'VERIFIED').slice(0, 6);
-
   return (
     <div>
       <Hero />
@@ -72,47 +69,6 @@ export default function Home() {
       </section>
 
       <WomanJourney />
-
-      <section className="py-20">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold text-[#673AB7] mb-4">Featured Government Schemes</h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">Verified schemes from the NGO Financial Access Guide 2026–27.</p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {featuredSchemes.map((scheme) => (
-              <motion.div key={scheme.id} whileHover={{ y: -5 }} className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all">
-                <div className="flex justify-between items-start mb-3">
-                  <span className="text-xs font-bold uppercase bg-purple-100 text-purple-700 px-2 py-1 rounded">{scheme.type}</span>
-                  <span className="text-[10px] bg-green-100 text-green-700 px-2 py-1 rounded">{scheme.status}</span>
-                </div>
-                <h3 className="text-lg font-bold text-[#673AB7] mb-2">{scheme.name}</h3>
-                <p className="text-gray-600 text-sm mb-3 line-clamp-2">{scheme.description}</p>
-                <div className="space-y-2 text-sm mb-4">
-                  <p className="text-gray-500"><span className="font-semibold text-gray-800">Eligibility:</span> {scheme.eligibility}</p>
-                  <p className="text-gray-500"><span className="font-semibold text-gray-800">Benefit:</span> {scheme.benefits}</p>
-                </div>
-                <div className="flex justify-between items-center">
-                  <span className="text-xs text-gray-400">Verified: {scheme.lastVerified}</span>
-                  <Link
-                    to={`/scheme/${scheme.id}`}
-                    className="text-purple-600 text-sm font-semibold hover:underline"
-                  >
-                    View Details →
-                  </Link>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-
-          <div className="mt-12 text-center">
-            <Link to="/schemes" className="bg-purple-600 text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-purple-700 transition-all duration-300">
-              Explore All Schemes
-            </Link>
-          </div>
-        </div>
-      </section>
 
       <section className="py-20 bg-[#F8F9FA]">
         <div className="container mx-auto px-4">

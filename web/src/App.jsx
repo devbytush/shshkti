@@ -4,6 +4,7 @@ import Footer from './components/Footer';
 import FloatingHelp from './components/FloatingHelp';
 import Home from './pages/Home';
 import Schemes from './pages/Schemes';
+import Scholarships from './pages/Scholarships';
 import SchemeDetails from './pages/SchemeDetails';
 import Education from './pages/Education';
 import Rights from './pages/Rights';
@@ -20,6 +21,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/schemes" element={<Schemes />} />
+        <Route path="/scholarships" element={<Scholarships />} />
         <Route path="/finder" element={<Navigate to="/schemes" replace />} />
         <Route path="/scheme/:id" element={<SchemeDetails />} />
         <Route path="/education" element={<Education />} />

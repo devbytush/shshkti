@@ -7,6 +7,7 @@ import { useSchemeCatalog } from '../data/schemeCatalog';
 const links = [
   ['Home', '/'],
   ['Explore Schemes', '/schemes'],
+  ['Scholarships', '/scholarships'],
   ['Education', '/education'],
   ['Know Your Rights', '/rights'],
   ['Financial Independence', '/finance'],

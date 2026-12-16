@@ -14,7 +14,7 @@ const helplines = [
 ];
 
 const footerLinks = [
-  { group: 'Explore', items: [{ label: 'Explore Schemes', path: '/schemes' }, { label: 'Education & Scholarships', path: '/education' }] },
+  { group: 'Explore', items: [{ label: 'Explore Schemes', path: '/schemes' }, { label: 'All Scholarships', path: '/scholarships' }, { label: 'Education Funding Guide', path: '/education' }] },
   { group: 'Learn', items: [{ label: 'Know Your Rights', path: '/rights' }, { label: 'Financial Independence', path: '/finance' }, { label: 'Skills & Entrepreneurship', path: '/entrepreneurship' }] },
   { group: 'Health', items: [{ label: 'Health & Wellness', path: '/health' }, { label: 'About Us', path: '/about' }] },
 ];

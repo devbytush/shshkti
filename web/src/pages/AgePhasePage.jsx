@@ -1,9 +1,10 @@
-import { useEffect } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
 import {
   ArrowLeft,
   ArrowRight,
+  Award,
   BookOpen,
   Briefcase,
   CheckCircle2,
@@ -16,6 +17,12 @@ import {
   Sparkles
 } from 'lucide-react';
 import { lifeStages, getLifeStageById, getStageSchemes } from '../data/lifeStages';
+import {
+  isScholarshipItem,
+  matchesLifeStageScholarship,
+  sortCatalogItems,
+  useSchemeCatalog,
+} from '../data/schemeCatalog';
 
 function StatusBadge({ status }) {
   const styles = {
@@ -36,10 +43,21 @@ export default function AgePhasePage() {
   const { phaseId } = useParams();
   const phase = getLifeStageById(phaseId);
   const shouldReduceMotion = useReducedMotion();
+  const { schemes: catalogSchemes } = useSchemeCatalog();
+  const [stageTab, setStageTab] = useState('curated');
 
   useEffect(() => {
+    setStageTab('curated');
     window.scrollTo({ top: 0, behavior: shouldReduceMotion ? 'auto' : 'smooth' });
   }, [phaseId, shouldReduceMotion]);
+
+  const stageScholarships = useMemo(() => {
+    if (!phase) return [];
+    const matched = catalogSchemes.filter((item) =>
+      matchesLifeStageScholarship(item, phase.id)
+    );
+    return sortCatalogItems(matched, 'status');
+  }, [catalogSchemes, phase]);
 
   if (!phase) {
     return (
@@ -61,7 +79,7 @@ export default function AgePhasePage() {
     );
   }
 
-  const matchedSchemes = getStageSchemes(phase);
+  const matchedSchemes = getStageSchemes(phase).filter((scheme) => !isScholarshipItem(scheme));
   const currentIndex = lifeStages.findIndex((p) => p.id === phase.id);
   const prevPhase = currentIndex > 0 ? lifeStages[currentIndex - 1] : null;
   const nextPhase = currentIndex < lifeStages.length - 1 ? lifeStages[currentIndex + 1] : null;
@@ -143,18 +161,61 @@ export default function AgePhasePage() {
 
         {/* Government Schemes & Scholarships */}
         <section className="mb-12">
-          <div className="flex flex-wrap items-baseline justify-between gap-2 mb-6">
+          <div className="flex flex-wrap items-baseline justify-between gap-3 mb-5">
             <div>
               <h2 className="text-2xl md:text-3xl font-bold text-[#673AB7]">
                 Government Schemes &amp; Scholarships
               </h2>
               <p className="text-sm text-gray-600 mt-1">
-                Based on Shshkti&apos;s NGO Financial Access Guide 2026–27. Items marked CHECK or UNVERIFIED require confirmation on the official portal.
+                Based on Shshkti&apos;s NGO Financial Access Guide 2026–27 and verified scholarship listings. Items marked CHECK or UNVERIFIED require confirmation on the official portal.
               </p>
             </div>
+            <Link
+              to="/scholarships"
+              className="inline-flex items-center gap-1.5 text-sm font-bold text-[#673AB7] hover:underline"
+            >
+              <Award size={15} />
+              Search All Scholarships →
+            </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div role="tablist" aria-label="Stage schemes and scholarships" className="flex flex-wrap gap-2 mb-6">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={stageTab === 'curated'}
+              onClick={() => setStageTab('curated')}
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold transition-colors ${
+                stageTab === 'curated'
+                  ? 'bg-[#673AB7] text-white'
+                  : 'bg-[#EDE7F6] text-[#5E35B1] hover:bg-[#D1C4E9]'
+              }`}
+            >
+              <span>Core Stage Schemes</span>
+              <span className={`text-xs px-2 py-0.5 rounded-full ${stageTab === 'curated' ? 'bg-white/20 text-white' : 'bg-white text-[#673AB7]'}`}>
+                {matchedSchemes.length + phase.additionalPrograms.length}
+              </span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={stageTab === 'scholarships'}
+              onClick={() => setStageTab('scholarships')}
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold transition-colors ${
+                stageTab === 'scholarships'
+                  ? 'bg-[#673AB7] text-white'
+                  : 'bg-[#EDE7F6] text-[#5E35B1] hover:bg-[#D1C4E9]'
+              }`}
+            >
+              <span>Scholarships for This Stage</span>
+              <span className={`text-xs px-2 py-0.5 rounded-full ${stageTab === 'scholarships' ? 'bg-white/20 text-white' : 'bg-white text-[#673AB7]'}`}>
+                {stageScholarships.length}
+              </span>
+            </button>
+          </div>
+
+          {stageTab === 'curated' ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {matchedSchemes.map((scheme) => (
               <div
                 key={scheme.id}
@@ -240,6 +301,21 @@ export default function AgePhasePage() {
               </div>
             ))}
           </div>
+          ) : (
+            <div className="bg-white rounded-2xl p-8 border border-purple-100 text-center">
+              <p className="text-gray-600 text-sm mb-4">
+                {stageScholarships.length
+                  ? `${stageScholarships.length} scholarships match this life stage.`
+                  : 'Browse the full scholarship directory to see opportunities and filter by education stage.'}
+              </p>
+              <Link
+                to="/scholarships"
+                className="inline-block bg-[#673AB7] text-white font-bold text-sm px-6 py-2.5 rounded-xl hover:bg-purple-800 transition-colors"
+              >
+                Browse Scholarship Directory →
+              </Link>
+            </div>
+          )}
         </section>
 
         {/* Pillar Grid: Education, Healthcare, Financial Support, Employment & Skills */}

@@ -47,7 +47,7 @@ export default function Hero() {
           <img
             className="home-hero-image"
             src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80"
-            alt="A young woman smiling confidently"
+            alt=""
           />
           <div className="home-hero-cutout" aria-hidden="true" />
         </motion.div>
