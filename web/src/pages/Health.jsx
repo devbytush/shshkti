@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom';
+import { Phone, Shield } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 
 const topics = [
   { title: 'Menstrual Health', text: 'Awareness, counselling and sanitary-product access via ASHA, ANM, school health teams and Anganwadi centres. Visit your nearest health sub-centre or school health team.' },
@@ -10,27 +12,44 @@ const topics = [
 ];
 
 export default function Health() {
+  const { t } = useLanguage();
+
   return (
-    <div className="container mx-auto px-4 py-20">
+    <main id="main" className="wrap py-12 md:py-16">
       <div className="text-center mb-12">
-        <h1 className="text-4xl md:text-5xl font-bold text-[#673AB7] mb-4">Health & Wellness</h1>
-        <p className="text-lg text-gray-600 max-w-3xl mx-auto">Accessible, verified information on menstrual health, nutrition, maternal health, preventive care and mental wellbeing.</p>
+        <h1 className="text-[clamp(30px,4.2vw,46px)] font-extrabold text-[var(--plum9)] mb-4">
+          {t('Health & Wellness')}
+        </h1>
+        <p className="text-base md:text-lg text-[var(--muted)] max-w-3xl mx-auto">
+          {t('Accessible, verified information on menstrual health, nutrition, maternal health, preventive care and mental wellbeing.')}
+        </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
-        {topics.map((t) => (
-          <div key={t.title} className="bg-white rounded-2xl p-6 shadow-sm border border-purple-100">
-            <h3 className="text-lg font-bold text-[#673AB7] mb-2">{t.title}</h3>
-            <p className="text-gray-600 text-sm leading-relaxed">{t.text}</p>
-          </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-14">
+        {topics.map((topic, idx) => (
+          <article key={topic.title} className={`sh-card ${idx % 2 === 1 ? 'is-gold-accent' : ''}`}>
+            <h3 className="text-lg font-extrabold text-[var(--plum9)] mb-2">{t(topic.title)}</h3>
+            <p className="text-[var(--muted)] text-sm leading-relaxed">{t(topic.text)}</p>
+          </article>
         ))}
       </div>
 
-      <section className="bg-red-50 border border-red-200 rounded-3xl p-8 text-center">
-        <h2 className="text-2xl font-bold text-red-700 mb-3">Need Support Right Now?</h2>
-        <p className="text-gray-700 mb-6">Emergency: <strong>112</strong> · Women Helpline (Mission Shakti, One Stop Centres): <strong>181</strong> · Child Helpline: <strong>1098</strong></p>
-        <Link to="/rights" className="bg-red-600 text-white font-bold py-3 px-8 rounded-lg hover:bg-red-700 transition-all">Know Your Rights</Link>
+      <section className="sh-safety">
+        <span className="sh-safety-tile">
+          <Shield size={22} aria-hidden="true" />
+        </span>
+        <div>
+          <h2 className="font-display font-extrabold">{t('Need Support Right Now?')}</h2>
+          <p className="text-sm md:text-base mt-1">
+            {t('Emergency:')} <strong>112</strong> · {t('Women Helpline (Mission Shakti, One Stop Centres):')} <strong>181</strong> · {t('Child Helpline:')} <strong>1098</strong>
+          </p>
+        </div>
+        <div className="ml-auto flex gap-2.5 flex-wrap">
+          <a className="sh-btn-safe" href="tel:112"><Phone size={16} aria-hidden="true" /> 112</a>
+          <a className="sh-btn-safe" href="tel:181"><Phone size={16} aria-hidden="true" /> 181</a>
+          <Link to="/rights" className="sh-btn sh-btn-ghost">{t('Know Your Rights')}</Link>
+        </div>
       </section>
-    </div>
+    </main>
   );
 }

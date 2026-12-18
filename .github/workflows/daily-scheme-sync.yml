@@ -1,0 +1,43 @@
+name: Daily Scheme & Scholarship Sync
+
+on:
+  schedule:
+    # Runs once every 24 hours at 01:30 UTC (07:00 AM IST)
+    - cron: '30 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-schemes:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run incremental scraper update check
+        run: python run_phase1.py --incremental
+
+      - name: Commit and push only if dataset changed
+        run: |
+          if git diff --quiet web/public/scrapedSchemes.json data/shshkti_schemes.json; then
+            echo "No scheme or scholarship changes detected. Skipping commit."
+            exit 0
+          fi
+
+          git config user.name "shshkti-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/raw data/shshkti_schemes.json data/update_report.json web/public/scrapedSchemes.json
+          git commit -m "chore(data): incremental 24h scheme & scholarship update"
+          git push

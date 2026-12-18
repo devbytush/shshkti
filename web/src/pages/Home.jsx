@@ -1,150 +1,207 @@
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import {
+  ArrowRight,
+  Briefcase,
+  Calculator,
+  GraduationCap,
+  Heart,
+  Landmark,
+  Phone,
+  Shield,
+} from 'lucide-react';
 import WomanJourney from '../components/WomanJourney';
 import Hero from '../components/Hero';
+import { useLanguage } from '../context/LanguageContext';
+
+const NEED_CARDS = [
+  {
+    title: 'Government schemes',
+    desc: 'Central and state benefits',
+    to: '/schemes',
+    Icon: Landmark,
+  },
+  {
+    title: 'Scholarships',
+    desc: 'School to research',
+    to: '/scholarships',
+    Icon: GraduationCap,
+  },
+  {
+    title: 'Rights and protection',
+    desc: 'Laws, helplines, legal aid',
+    to: '/rights',
+    Icon: Shield,
+  },
+  {
+    title: 'Money tools',
+    desc: 'Savings and EMI calculators',
+    to: '/finance',
+    Icon: Calculator,
+  },
+  {
+    title: 'Health and wellness',
+    desc: 'Care, nutrition, mental health',
+    to: '/health',
+    Icon: Heart,
+  },
+  {
+    title: 'Skills and business',
+    desc: 'Training, funding, mentors',
+    to: '/entrepreneurship',
+    Icon: Briefcase,
+  },
+];
+
+const QUICK_STAGES = [
+  {
+    title: 'Studying',
+    desc: 'Scholarships, fee support, education loans',
+    to: '/life-stage/higher-education',
+    Icon: GraduationCap,
+  },
+  {
+    title: 'Working',
+    desc: 'Skill training, fellowships, workplace rights',
+    to: '/life-stage/career-independence',
+    Icon: Briefcase,
+  },
+  {
+    title: 'Family and home',
+    desc: 'Maternity, child and household benefits',
+    to: '/life-stage/family-leadership',
+    Icon: Heart,
+  },
+  {
+    title: 'Later life',
+    desc: 'Pensions, savings, health cover',
+    to: '/life-stage/senior-years',
+    Icon: Landmark,
+  },
+];
 
 export default function Home() {
+  const { t } = useLanguage();
+
   return (
-    <div>
+    <main id="main">
       <Hero />
 
-      <section className="home-intro">
-        <div className="home-intro-inner">
-          <div className="home-intro-art">
+      {/* Browse by need — Bento Grid */}
+      <section className="py-16 md:py-20">
+        <div className="wrap">
+          <div className="flex justify-between items-end gap-4 mb-7 flex-wrap">
+            <div>
+              <h2 className="text-[clamp(30px,4.2vw,46px)] font-extrabold tracking-tight">
+                {t('Browse by need')}
+              </h2>
+              <p className="text-[var(--muted)] text-lg max-w-[56ch] mt-1.5">
+                {t('Six places to start. Each one lists official programmes with who can apply and how.')}
+              </p>
+            </div>
+          </div>
+
+          <div className="sh-cats">
+            {NEED_CARDS.map((card) => (
+              <Link key={card.title} to={card.to} className="sh-cat">
+                <span className="sh-tile">
+                  <card.Icon size={24} strokeWidth={2} aria-hidden="true" />
+                </span>
+                <div>
+                  <h3>{t(card.title)}</h3>
+                  <p>{t(card.desc)}</p>
+                </div>
+                <ArrowRight size={20} className="sh-go" aria-hidden="true" />
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Support at every stage of life — Dark Berry Path */}
+      <section className="pb-16">
+        <div className="wrap">
+          <div className="sh-path">
+            <div className="mb-8">
+              <h2 className="text-[clamp(28px,4vw,42px)] font-extrabold">
+                {t('Support at every stage of life')}
+              </h2>
+              <p className="sh-path-sub text-lg max-w-[56ch] mt-1.5">
+                {t('Pick where you are. We show what usually applies next.')}
+              </p>
+            </div>
+            <ol className="sh-stages">
+              {QUICK_STAGES.map((stage) => (
+                <li key={stage.title}>
+                  <span className="sh-dot">
+                    <stage.Icon size={20} aria-hidden="true" />
+                  </span>
+                  <div>
+                    <h3>{t(stage.title)}</h3>
+                    <p>{t(stage.desc)}</p>
+                    <Link to={stage.to}>{t('Explore this stage')}</Link>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      {/* Full 7-stage interactive timeline */}
+      <WomanJourney />
+
+      {/* About Shshkti */}
+      <section className="py-16 bg-[var(--plum0)] border-b border-[var(--line)]">
+        <div className="wrap grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+          <div className="h-[280px] overflow-hidden rounded-[24px] border border-[var(--line)] shadow-[0_14px_30px_rgba(59,10,36,0.08)]">
             <img
               src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1000&q=80"
               alt="A woman looking toward the future"
+              className="w-full h-full object-cover object-[center_35%]"
             />
           </div>
-          <div className="home-intro-copy">
-            <span className="home-eyebrow">ABOUT SHSHKTI</span>
-            <h2>Who are we?</h2>
-            <p>
-              Shshkti brings education, opportunity, and practical support
-              together so every woman can shape a brighter future.
+          <div>
+            <span className="inline-block text-xs font-extrabold uppercase tracking-[0.14em] text-[var(--plum6)] mb-2">
+              {t('ABOUT SHSHKTI')}
+            </span>
+            <h2 className="text-3xl md:text-4xl font-extrabold mb-3">{t('Who are we?')}</h2>
+            <p className="text-[var(--muted)] text-base md:text-lg leading-relaxed max-w-lg mb-6">
+              {t('Shshkti brings education, opportunity, and practical support together so every woman can shape a brighter future.')}
             </p>
-            <Link to="/about" className="home-text-link">Learn more about us</Link>
+            <Link to="/about" className="sh-btn sh-btn-primary">
+              {t('Learn more about us')} <ArrowRight size={17} className="sh-ico-arrow" aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </section>
 
-      <section className="py-20 bg-[#F8F9FA]">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-[#673AB7] mb-4">Featured Categories</h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Explore opportunities across education, employment, entrepreneurship, financial assistance, healthcare, maternity benefits, and social security.
+      {/* Emergency Helpline Safety Banner */}
+      <section className="wrap py-12 md:py-16">
+        <div className="sh-safety" role="region" aria-labelledby="safety-heading">
+          <span className="sh-safety-tile">
+            <Shield size={22} aria-hidden="true" />
+          </span>
+          <div>
+            <h2 id="safety-heading" className="font-display font-extrabold">
+              {t('If you are in danger, call now')}
+            </h2>
+            <p className="text-sm md:text-base mt-1">
+              {t('Helplines are free and available at any hour. Use the numbers from the Rights and help page.')}
             </p>
           </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {[
-              { title: 'Education', schemes: 45, desc: 'Scholarships, admissions, loans', icon: '📚' },
-              { title: 'Employment', schemes: 32, desc: 'Jobs, skill training, placements', icon: '💼' },
-              { title: 'Entrepreneurship', schemes: 28, desc: 'Business loans, startups', icon: '🚀' },
-              { title: 'Financial Assistance', schemes: 35, desc: 'Savings, pensions, loans', icon: '💰' },
-              { title: 'Healthcare', schemes: 25, desc: 'Maternity, nutrition, prevention', icon: '🏥' },
-              { title: 'Maternity Benefits', schemes: 18, desc: 'PMMVY, JSY, childcare', icon: '🤱' },
-              { title: 'Social Security', schemes: 20, desc: 'Pensions, insurance, safety', icon: '🛡️' },
-              { title: 'Know Your Rights', schemes: 15, desc: 'Legal aid, protections', icon: '⚖️' }
-            ].map((cat) => (
-              <motion.div
-                key={cat.title}
-                whileHover={{ y: -5 }}
-                className="category-card bg-white rounded-2xl p-8 text-center border border-purple-100 shadow-sm"
-              >
-                <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">{cat.icon}</div>
-                <h3 className="text-xl font-bold text-[#673AB7] mb-2">{cat.title}</h3>
-                <p className="text-gray-600 mb-4 text-sm">{cat.desc}</p>
-                <Link
-                  to="/schemes"
-                  className="text-purple-600 font-semibold text-sm hover:underline"
-                >
-                  Browse {cat.title.toLowerCase()} →
-                </Link>
-              </motion.div>
-            ))}
+          <div className="ml-auto flex gap-2.5 flex-wrap">
+            <a className="sh-btn-safe" href="tel:112">
+              <Phone size={17} aria-hidden="true" /> 112
+            </a>
+            <a className="sh-btn-safe" href="tel:181">
+              <Phone size={17} aria-hidden="true" /> 181
+            </a>
+            <Link to="/rights" className="sh-btn sh-btn-ghost">
+              {t('Rights and help')}
+            </Link>
           </div>
         </div>
       </section>
-
-      <WomanJourney />
-
-      <section className="py-20 bg-[#F8F9FA]">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="text-4xl font-bold text-[#673AB7] mb-4">Skills & Entrepreneurship</h2>
-              <p className="text-lg text-gray-600 mb-6">
-                Turn a degree or a skill into independent income. Skill India training, MUDRA loans, PMEGP subsidy, Stand-Up India, and SHG support.
-              </p>
-              <Link to="/entrepreneurship" className="bg-[#673AB7] text-white font-bold py-3 px-8 rounded-lg hover:bg-purple-800 transition-all">
-                Explore Entrepreneurship →
-              </Link>
-            </div>
-            <div className="grid grid-cols-2 gap-4">
-              {[1, 2, 3, 4].map((i) => (
-                <div key={i} className="aspect-square rounded-xl overflow-hidden shadow-sm bg-purple-50 flex items-center justify-center text-center p-2">
-                  <img
-                    src={`https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80`}
-                    alt="Entrepreneurship"
-                    className="w-full h-full object-cover opacity-60 hover:opacity-100 transition-opacity duration-300"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="success-stories" className="py-20 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold text-[#673AB7] mb-4">Success Stories</h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">Sample stories illustrating real pathways. Content is illustrative until real testimonials are added.</p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {[
-              {
-                name: 'Meera',
-                story: 'First-generation BTech student secured AICTE Pragati scholarship and Kotak Kanya support through NGO guidance.',
-                outcome: 'Enrolled; family paid little upfront'
-              },
-              {
-                name: 'Asha',
-                story: 'Started a tailoring micro-enterprise with MUDRA Shishu loan and DAY-NRLM SHG support.',
-                outcome: 'Earns ₹15,000/month independently'
-              },
-              {
-                name: 'Kavya',
-                story: 'PMMVY maternity benefit helped her access institutional delivery support for her first child.',
-                outcome: 'Healthy delivery; benefit received on time'
-              }
-            ].map((story) => (
-              <motion.div key={story.name} whileHover={{ y: -5 }} className="bg-[#F8F9FA] rounded-2xl p-6 text-center border border-gray-100">
-                <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">{story.name[0]}</div>
-                <p className="text-gray-600 text-sm mb-4 italic">"{story.story}"</p>
-                <p className="text-xs text-purple-600 font-semibold"><strong>Outcome:</strong> {story.outcome}</p>
-                <p className="text-[10px] text-gray-400 mt-3 italic">Sample illustrative content</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 bg-[#673AB7] text-white">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-4xl font-bold mb-4">Explore Schemes & Scholarships</h2>
-          <p className="text-lg mb-8 opacity-90">Browse opportunities and confirm eligibility on the official portal.</p>
-          <Link
-            to="/schemes"
-            className="inline-block bg-[#EDE7F6] text-[#673AB7] font-bold py-4 px-10 rounded-lg text-xl hover:bg-[#D1C4E9] transition-all duration-300 shadow-lg"
-          >
-            Explore All Schemes
-          </Link>
-        </div>
-      </section>
-    </div>
+    </main>
   );
 }

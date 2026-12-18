@@ -43,7 +43,7 @@ export const curatedSchemes = [
     ageBuckets: ['13-18', '19-25'],
     ageGroup: '17-20',
     state: 'All India',
-    image: 'https://images.unsplash.com/photo-1580489944761-15a198650a52?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+    image: '/images/stage-senior-years.jpg'
   },
   {
     id: 3,
@@ -66,7 +66,7 @@ export const curatedSchemes = [
     ageBuckets: ['13-18', '19-25'],
     ageGroup: '17-25',
     state: 'All India',
-    image: 'https://images.unsplash.com/photo-1544005313-94ddf028642c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+    image: '/images/stage-early-childhood.jpg'
   },
   {
     id: 4,
@@ -131,7 +131,7 @@ export const curatedSchemes = [
     type: 'Savings',
     ageGroup: '0-10',
     state: 'All India',
-    image: 'https://images.unsplash.com/photo-1544005313-94ddf028642c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+    image: '/images/stage-early-childhood.jpg'
   },
   {
     id: 7,
@@ -150,7 +150,7 @@ export const curatedSchemes = [
     type: 'Awareness',
     ageGroup: '0-18',
     state: 'All India',
-    image: 'https://images.unsplash.com/photo-1544005313-94ddf028642c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+    image: '/images/stage-early-childhood.jpg'
   },
   {
     id: 8,

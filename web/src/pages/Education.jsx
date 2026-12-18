@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ExternalLink, GraduationCap } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 
 const loanSupport = [
   {
@@ -45,76 +46,82 @@ const bankLoans = [
 ];
 
 export default function Education() {
+  const { t } = useLanguage();
+
   return (
-    <div className="container mx-auto px-4 py-16 md:py-20">
+    <main id="main" className="wrap py-12 md:py-16">
       <header className="text-center mb-12">
-        <h1 className="text-4xl md:text-5xl font-bold text-[#673AB7] mb-4 flex items-center justify-center gap-3">
-          <GraduationCap /> Education Funding Guide
+        <h1 className="text-[clamp(30px,4.2vw,46px)] font-extrabold text-[var(--plum9)] mb-4 flex items-center justify-center gap-3">
+          <GraduationCap className="text-[var(--plum6)]" size={36} aria-hidden="true" />
+          {t('Education Funding Guide')}
         </h1>
-        <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-6">
-          Look for scholarships and grants first. Consider a loan only for the remaining gap, and confirm current terms with the official provider.
+        <p className="text-base md:text-lg text-[var(--muted)] max-w-3xl mx-auto mb-6">
+          {t('Look for scholarships and grants first. Consider a loan only for the remaining gap, and confirm current terms with the official provider.')}
         </p>
-        <Link
-          to="/scholarships"
-          className="inline-flex items-center gap-2 bg-[#673AB7] text-white font-bold px-6 py-3 rounded-xl hover:bg-purple-800 transition-colors text-sm"
-        >
-          Browse All Scholarships &amp; Fellowships →
+        <Link to="/scholarships" className="sh-btn sh-btn-primary text-sm">
+          {t('Browse All Scholarships & Fellowships →')}
         </Link>
       </header>
 
       <section className="mb-14">
-        <h2 className="text-3xl font-bold text-[#673AB7] mb-2 text-center">
-          Government Loan Support &amp; Interest Subsidies
+        <h2 className="text-2xl md:text-3xl font-extrabold text-[var(--plum9)] mb-2 text-center">
+          {t('Government Loan Support & Interest Subsidies')}
         </h2>
-        <p className="text-sm text-gray-600 text-center max-w-2xl mx-auto mb-8">
-          These programs support eligible students with loans or interest subsidies; they are not scholarships or grants.
+        <p className="text-sm text-[var(--muted)] text-center max-w-2xl mx-auto mb-8">
+          {t('These programs support eligible students with loans or interest subsidies; they are not scholarships or grants.')}
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {loanSupport.map((loan) => (
-            <article key={loan.name} className="bg-white rounded-2xl p-6 shadow-sm border border-purple-100">
-              <h3 className="text-xl font-bold text-[#673AB7] mb-3">{loan.name}</h3>
-              <p className="text-gray-700 mb-3"><strong>Provides:</strong> {loan.provides}</p>
-              <p className="text-gray-600 mb-3 text-sm"><strong>Who qualifies:</strong> {loan.who}</p>
-              <p className="text-gray-600 mb-4 text-sm"><strong>Key limits:</strong> {loan.limits}</p>
+          {loanSupport.map((loan, idx) => (
+            <article key={loan.name} className={`sh-card ${idx === 1 ? 'is-gold-accent' : ''}`}>
+              <h3 className="text-xl font-extrabold text-[var(--plum9)] mb-3">{loan.name}</h3>
+              <p className="text-[var(--ink)] text-sm mb-3">
+                <strong className="text-[var(--plum7)]">{t('Provides:')}</strong> {loan.provides}
+              </p>
+              <p className="text-[var(--muted)] mb-3 text-sm">
+                <strong className="text-[var(--ink)]">{t('Who qualifies:')}</strong> {loan.who}
+              </p>
+              <p className="text-[var(--muted)] mb-4 text-sm">
+                <strong className="text-[var(--ink)]">{t('Key limits:')}</strong> {loan.limits}
+              </p>
               <a
                 href={loan.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-purple-600 font-semibold hover:underline text-sm"
+                className="inline-flex items-center gap-1.5 text-[var(--safe)] font-bold hover:underline text-sm"
               >
-                Official portal <ExternalLink size={14} />
+                {t('Official portal')} <ExternalLink size={14} aria-hidden="true" />
               </a>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="bg-white rounded-2xl p-6 shadow-sm border border-purple-100 overflow-x-auto">
-        <h2 className="text-2xl font-bold text-[#673AB7] mb-4">
-          Bank Education Loans &amp; Female-Student Concessions
+      <section className="bg-white rounded-[20px] p-6 md:p-8 border-[1.5px] border-[var(--line)] overflow-x-auto">
+        <h2 className="text-2xl font-extrabold text-[var(--plum9)] mb-4">
+          {t('Bank Education Loans & Female-Student Concessions')}
         </h2>
         <table className="w-full text-sm text-left">
           <thead>
-            <tr className="text-[#673AB7] border-b border-purple-100">
-              <th className="py-2 pr-4">Bank</th>
-              <th className="py-2 pr-4">Loan features</th>
-              <th className="py-2">Female-student benefit</th>
+            <tr className="text-[var(--plum9)] border-b border-[var(--line)] bg-[var(--plum0)]">
+              <th className="py-3 px-4 rounded-l-xl">{t('Bank')}</th>
+              <th className="py-3 px-4">{t('Loan features')}</th>
+              <th className="py-3 px-4 rounded-r-xl">{t('Female-student benefit')}</th>
             </tr>
           </thead>
           <tbody>
             {bankLoans.map(([bank, features, benefit]) => (
-              <tr key={bank} className="border-b border-gray-100 last:border-0 align-top">
-                <td className="py-3 pr-4 font-bold text-gray-800">{bank}</td>
-                <td className="py-3 pr-4 text-gray-600">{features}</td>
-                <td className="py-3 text-gray-600">{benefit}</td>
+              <tr key={bank} className="border-b border-[var(--line)] last:border-0 align-top">
+                <td className="py-3.5 px-4 font-bold text-[var(--plum9)]">{bank}</td>
+                <td className="py-3.5 px-4 text-[var(--muted)]">{features}</td>
+                <td className="py-3.5 px-4 text-[var(--ink)]">{benefit}</td>
               </tr>
             ))}
           </tbody>
         </table>
-        <p className="text-xs text-gray-500 mt-4">
-          Rates can change. Get the current rate and any concession in writing before signing. Confirm the moratorium, processing fees, collateral requirements, and whether the bank will file eligible subsidy claims.
+        <p className="text-xs text-[var(--muted)] mt-4">
+          {t('Rates can change. Get the current rate and any concession in writing before signing. Confirm the moratorium, processing fees, collateral requirements, and whether the bank will file eligible subsidy claims.')}
         </p>
       </section>
-    </div>
+    </main>
   );
 }

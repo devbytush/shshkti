@@ -1,123 +1,152 @@
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
-import { Bookmark, ExternalLink, MapPin } from 'lucide-react';
-import { getStatusBadgeMeta } from '../data/schemeCatalog';
+import { Bookmark, ExternalLink, GraduationCap, Landmark, MapPin, Sparkles } from 'lucide-react';
+import { getStatusBadgeMeta, isScholarshipItem } from '../data/schemeCatalog';
+import { useLanguage } from '../context/LanguageContext';
+
+export function buildGoogleAiUrl(item) {
+  const prompt = [
+    `Explain "${item.name}"`,
+    item.provider ? `by ${item.provider}` : '',
+    item.state && item.state !== 'All India' ? `(${item.state})` : '(India)',
+    'in detail: exact eligibility criteria, benefits and amount, required documents, step-by-step application process, and deadlines.',
+  ]
+    .filter(Boolean)
+    .join(' ');
+  return `https://www.google.com/search?udm=50&q=${encodeURIComponent(prompt)}`;
+}
 
 export default function CatalogCard({
   item,
   bookmarked = false,
   onToggleBookmark,
   showStages = false,
+  accentGold = false,
 }) {
   const statusMeta = getStatusBadgeMeta(item);
+  const { t } = useLanguage();
+  const isScholarship = isScholarshipItem(item);
+  const fullEligibility = item.eligibilityDetails || item.eligibility;
+  const fullBenefits = item.benefitDetails || item.benefits;
 
   return (
-    <motion.div
-      whileHover={{ y: -4 }}
-      className="bg-white rounded-2xl p-6 shadow-sm border border-purple-100/80 hover:shadow-md transition-all flex flex-col justify-between"
-    >
-      <div>
-        <div className="flex items-start justify-between gap-2 mb-3">
-          <div className="flex flex-wrap gap-1.5">
-            <span className="text-[11px] font-bold uppercase bg-purple-100 text-purple-700 px-2.5 py-1 rounded-full">
-              {item.type}
+    <article className={`sh-card flex flex-col justify-between gap-3.5 ${accentGold ? 'is-gold-accent' : ''}`}>
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          <div className="flex flex-wrap items-center gap-2 mb-2">
+            <span className="sh-kind-pill">
+              {isScholarship ? <GraduationCap size={15} aria-hidden="true" /> : <Landmark size={15} aria-hidden="true" />}
+              <span>{t(item.type)}</span>
             </span>
             {item.level && (
-              <span className="text-[11px] font-semibold bg-[#F3F0FA] text-[#5E35B1] px-2.5 py-1 rounded-full">
-                {item.level === 'Private / Corporate / NGO' ? 'Private / CSR' : item.level}
+              <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-[var(--plum0)] text-[var(--plum7)] border border-[var(--line)]">
+                {t(item.level === 'Private / Corporate / NGO' ? 'Private / CSR' : item.level)}
               </span>
             )}
-          </div>
-          <div className="flex items-center gap-1.5 shrink-0">
-            <span className={`text-[10px] font-bold px-2.5 py-1 rounded-full ${statusMeta.className}`}>
-              {statusMeta.label}
+            <span className={`text-[11px] font-bold px-2.5 py-1 rounded-full ${statusMeta.className}`}>
+              {t(statusMeta.label)}
             </span>
-            {onToggleBookmark && (
-              <button
-                type="button"
-                onClick={() => onToggleBookmark(item.id)}
-                aria-label={bookmarked ? `Remove ${item.name} from saved` : `Save ${item.name}`}
-                title={bookmarked ? 'Saved — click to remove' : 'Save scholarship/scheme'}
-                className={`p-1.5 rounded-full transition-colors ${
-                  bookmarked
-                    ? 'bg-[#FFF3E0] text-[#E65100]'
-                    : 'text-gray-400 hover:bg-purple-50 hover:text-[#673AB7]'
-                }`}
-              >
-                <Bookmark size={16} fill={bookmarked ? 'currentColor' : 'none'} />
-              </button>
-            )}
           </div>
+
+          <h3 className="text-xl font-extrabold text-[var(--plum9)] leading-snug">
+            {item.name}
+          </h3>
+
+          {(item.provider || item.state) && (
+            <p className="text-sm text-[var(--muted)] mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5">
+              {item.provider && <span>{item.provider}</span>}
+              {item.state && (
+                <span className="inline-flex items-center gap-1 font-medium text-[var(--plum7)]">
+                  <MapPin size={13} aria-hidden="true" />
+                  {item.state}
+                </span>
+              )}
+            </p>
+          )}
         </div>
 
-        <h3 className="text-lg font-bold text-[#673AB7] mb-1.5 leading-snug">{item.name}</h3>
-
-        {(item.state || item.provider) && (
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-500 mb-2.5">
-            {item.state && (
-              <span className="inline-flex items-center gap-1 font-medium text-gray-600">
-                <MapPin size={12} className="text-[#A45EAF]" />
-                {item.state}
-              </span>
-            )}
-            {item.provider && (
-              <span className="truncate max-w-[230px]" title={item.provider}>
-                {item.provider}
-              </span>
-            )}
-          </div>
+        {onToggleBookmark && (
+          <button
+            type="button"
+            onClick={() => onToggleBookmark(item.id)}
+            aria-pressed={bookmarked}
+            aria-label={bookmarked ? t('Remove {name} from saved', { name: item.name }) : t('Save {name}', { name: item.name })}
+            title={bookmarked ? t('Saved — click to remove') : t('Save scholarship/scheme')}
+            className="sh-save-btn shrink-0"
+          >
+            <Bookmark size={18} aria-hidden="true" />
+          </button>
         )}
-
-        <p className="text-gray-600 text-sm mb-3 line-clamp-3">{item.description}</p>
-
-        {showStages && Array.isArray(item.educationStages) && item.educationStages.length > 0 && (
-          <div className="flex flex-wrap gap-1.5 mb-3">
-            {item.educationStages.slice(0, 3).map((stage) => (
-              <span
-                key={stage}
-                className="text-[11px] font-medium bg-[#FAF7F2] text-gray-700 border border-purple-100 px-2 py-0.5 rounded-md"
-              >
-                {stage}
-              </span>
-            ))}
-          </div>
-        )}
-
-        <div className="space-y-1.5 text-sm">
-          <p className="text-gray-500 line-clamp-2">
-            <span className="font-semibold text-gray-800">Eligibility:</span> {item.eligibility}
-          </p>
-          <p className="text-gray-500 line-clamp-2">
-            <span className="font-semibold text-gray-800">Benefit:</span> {item.benefits}
-          </p>
-          <p className="text-amber-800 font-semibold text-xs pt-0.5">
-            Deadline: {item.deadline}
-          </p>
-        </div>
       </div>
 
-      <div className="flex justify-between items-center mt-4 pt-3 border-t border-gray-100">
-        <Link
-          to={`/scheme/${item.id}`}
-          className="text-[#673AB7] text-sm font-bold hover:underline"
-        >
-          View Details →
-        </Link>
+      {item.description && (
+        <p className="text-sm text-[var(--ink)]/90 leading-relaxed">
+          {item.description}
+        </p>
+      )}
+
+      {showStages && Array.isArray(item.educationStages) && item.educationStages.length > 0 && (
+        <div className="flex flex-wrap gap-1.5">
+          {item.educationStages.map((stage) => (
+            <span
+              key={stage}
+              className="text-xs font-medium bg-[var(--page)] text-[var(--plum9)] border border-[var(--line)] px-2.5 py-0.5 rounded-full"
+            >
+              {stage}
+            </span>
+          ))}
+        </div>
+      )}
+
+      <dl className="sh-meta-box grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm m-0">
+        <div>
+          <dt className="text-xs font-bold uppercase tracking-wide text-[var(--muted)]">{t('Who can apply')}</dt>
+          <dd className="m-0 font-medium text-[var(--ink)] mt-1 leading-relaxed">{fullEligibility}</dd>
+        </div>
+        <div>
+          <dt className="text-xs font-bold uppercase tracking-wide text-[var(--muted)]">{t('Amount / Benefit')}</dt>
+          <dd className="m-0 font-medium text-[var(--ink)] mt-1 leading-relaxed">{fullBenefits}</dd>
+        </div>
+        <div>
+          <dt className="text-xs font-bold uppercase tracking-wide text-[var(--muted)]">{t('Deadline')}</dt>
+          <dd className="m-0 font-semibold text-[var(--plum7)] mt-1 leading-relaxed">{item.deadline}</dd>
+        </div>
+      </dl>
+
+      <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
         {item.officialLink ? (
           <a
             href={item.officialLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-xs font-semibold text-[#2E5A36] hover:underline"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--safe)] hover:underline"
           >
-            Official Portal <ExternalLink size={13} />
+            <Landmark size={15} aria-hidden="true" />
+            <span>{t('Official Portal')}</span>
+            <ExternalLink size={13} aria-hidden="true" />
           </a>
         ) : (
-          <span className="text-xs text-gray-400">
-            {item.isScraped ? 'Verify portal' : `Verified ${item.lastVerified}`}
+          <span className="inline-flex items-center gap-1.5 text-xs text-[var(--muted)]">
+            <Landmark size={14} aria-hidden="true" />
+            {item.isScraped ? t('Verify portal') : t('Verified {date}', { date: item.lastVerified })}
           </span>
         )}
+
+        <div className="flex flex-wrap items-center gap-2">
+          <a
+            href={buildGoogleAiUrl(item)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="sh-btn sh-btn-ghost text-sm min-h-[40px] px-4"
+            title="Get a full AI-powered explanation on Google AI Mode"
+          >
+            <Sparkles size={15} className="text-[var(--gold)]" aria-hidden="true" />
+            <span>{t('Learn more')}</span>
+          </a>
+          <Link to={`/scheme/${item.id}`} className="sh-btn sh-btn-primary text-sm min-h-[40px] px-5">
+            {t('View details')}
+          </Link>
+        </div>
       </div>
-    </motion.div>
+    </article>
   );
 }

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Award, GraduationCap, Search, ShieldAlert, X } from 'lucide-react';
+import { Award, GraduationCap, Search, ShieldAlert, SlidersHorizontal, X } from 'lucide-react';
 import CatalogCard from '../components/CatalogCard';
 import {
   isActiveStatus,
@@ -10,6 +10,7 @@ import {
 } from '../data/schemeCatalog';
 import { scholarshipStages } from '../data/schemes';
 import { useBookmarks } from '../utils/bookmarks';
+import { useLanguage } from '../context/LanguageContext';
 
 const QUICK_KEYWORDS = [
   'Pragati',
@@ -33,6 +34,7 @@ const PROVIDER_TABS = [
 ];
 
 export default function Scholarships() {
+  const { t } = useLanguage();
   const { schemes, loading, error } = useSchemeCatalog();
   const { bookmarks, toggleBookmark, isBookmarked } = useBookmarks();
   const [searchParams, setSearchParams] = useSearchParams();
@@ -46,23 +48,22 @@ export default function Scholarships() {
   const [selectedGender, setSelectedGender] = useState(() => searchParams.get('gender') || '');
   const [sortBy, setSortBy] = useState('status');
   const [showAll, setShowAll] = useState(false);
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
   const [currentPage, setCurrentPage] = useState(1);
   const pageSize = 24;
 
-  // Keep state synced if user navigates here with new query params (e.g. from Navbar search)
   useEffect(() => {
     const paramQ = searchParams.get('q');
     const paramTab = searchParams.get('tab');
     const paramStage = searchParams.get('stage');
+    const paramState = searchParams.get('state');
     if (paramQ !== null) setQuery(paramQ);
     if (paramTab !== null) setActiveTab(paramTab);
     if (paramStage !== null) setSelectedStage(paramStage);
+    if (paramState !== null) setSelectedState(paramState);
   }, [searchParams]);
 
-  const allScholarships = useMemo(
-    () => schemes.filter(isScholarshipItem),
-    [schemes]
-  );
+  const allScholarships = useMemo(() => schemes.filter(isScholarshipItem), [schemes]);
 
   const availableStates = useMemo(() => {
     const set = new Set();
@@ -117,7 +118,6 @@ export default function Scholarships() {
     return tokens.every((token) => haystack.includes(token));
   };
 
-  // Base list after tab + text + other non-stage filters (used for stage pill counts)
   const baseForStageCounts = useMemo(() => {
     return allScholarships.filter((item) => {
       if (!matchesProviderTab(item, activeTab)) return false;
@@ -194,223 +194,211 @@ export default function Scholarships() {
   };
 
   return (
-    <div className="bg-[#FAF7F2]/50 min-h-screen py-14 md:py-20">
-      <div className="max-w-7xl mx-auto px-4">
-        {/* Header */}
-        <div className="text-center mb-10">
-          <span className="inline-flex items-center gap-2 rounded-full bg-[#EDE7F6] px-4 py-1.5 text-xs font-extrabold uppercase tracking-wider text-[#673AB7] mb-3">
-            <Award size={14} /> Complete Scholarship &amp; Fellowship Directory
-          </span>
-          <h1 className="text-4xl md:text-5xl font-bold text-[#673AB7] mb-3 flex items-center justify-center gap-3">
-            <GraduationCap className="hidden sm:inline" /> All Scholarships
-          </h1>
-          <p className="text-base md:text-lg text-gray-600 max-w-3xl mx-auto">
-            Browse and search all {allScholarships.length} central, state, private/CSR scholarships and research fellowships in one place. Non-repayable grants come first before any loan.
-          </p>
-          {loading && <p className="text-sm text-gray-500 mt-2">Loading full scholarship catalog…</p>}
-          {error && <p className="text-sm text-red-700 mt-2">Could not load scraped scholarships: {error.message}</p>}
+    <main id="main" className="wrap py-12 md:py-16">
+      {/* Header */}
+      <div className="mb-8">
+        <span className="sh-kind-pill mb-3">
+          <Award size={14} aria-hidden="true" /> {t('Complete Scholarship & Fellowship Directory')}
+        </span>
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <h1 className="text-[clamp(28px,4vw,44px)] font-extrabold text-[var(--plum9)] mb-2 flex items-center gap-3">
+              <GraduationCap className="hidden sm:inline text-[var(--plum6)]" size={34} aria-hidden="true" />
+              {t('All Scholarships')}
+            </h1>
+            <p className="text-[var(--muted)] max-w-3xl text-base md:text-lg">
+              {t('Browse and search all {count} central, state, private/CSR scholarships and research fellowships in one place. Non-repayable grants come first before any loan.', { count: allScholarships.length })}
+            </p>
+            {loading && <p className="text-sm text-[var(--muted)] mt-2">{t('Loading full scholarship catalog…')}</p>}
+            {error && <p className="text-sm text-red-700 mt-2">{t('Could not load scraped scholarships: {error}', { error: error.message })}</p>}
+          </div>
+          <Link to="/education" className="sh-btn sh-btn-ghost text-sm shrink-0">
+            {t('Education & Loans Guide →')}
+          </Link>
         </div>
+      </div>
 
-        {/* Search Panel */}
-        <div className="bg-white rounded-3xl p-5 md:p-7 shadow-sm border border-purple-100 mb-6">
-          <div className="relative mb-4">
-            <Search size={20} className="absolute left-4 top-1/2 -translate-y-1/2 text-[#673AB7]" />
-            <input
-              type="text"
-              value={query}
-              onChange={(e) => {
-                setQuery(e.target.value);
+      {/* Search & Quick Keywords */}
+      <div className="bg-white rounded-[20px] border-[1.5px] border-[var(--line)] p-5 mb-6 shadow-[0_10px_28px_rgba(59,10,36,0.06)]">
+        <div className="relative mb-4">
+          <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-[var(--plum6)]" aria-hidden="true" />
+          <input
+            type="text"
+            value={query}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setCurrentPage(1);
+            }}
+            placeholder={t('Search any scholarship by name, state, course, eligibility, or provider… (e.g. Pragati, Single Girl Child, MBBS, Maharashtra)')}
+            aria-label={t('Search all scholarships')}
+            className="w-full border-[1.5px] border-[var(--line)] rounded-full pl-11 pr-10 py-3 text-sm md:text-base bg-[var(--page)] text-[var(--ink)] focus:outline-none focus:border-[var(--plum6)]"
+          />
+          {query && (
+            <button
+              type="button"
+              onClick={() => {
+                setQuery('');
                 setCurrentPage(1);
               }}
-              placeholder="Search any scholarship by name, state, course, eligibility, or provider… (e.g. Pragati, Single Girl Child, MBBS, Maharashtra)"
-              aria-label="Search all scholarships"
-              className="w-full border-2 border-purple-200 rounded-2xl pl-12 pr-11 py-3.5 text-sm md:text-base focus:outline-none focus:border-[#673AB7]"
-            />
-            {query && (
+              aria-label={t('Clear search')}
+              className="absolute right-3.5 top-1/2 -translate-y-1/2 p-1 rounded-full text-[var(--muted)] hover:bg-[var(--plum0)] hover:text-[var(--plum9)]"
+            >
+              <X size={18} />
+            </button>
+          )}
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2 mb-4">
+          <span className="text-xs font-bold text-[var(--muted)] uppercase tracking-wide mr-1">
+            {t('Quick search:')}
+          </span>
+          {QUICK_KEYWORDS.map((kw) => {
+            const active = query.toLowerCase() === kw.toLowerCase();
+            return (
               <button
+                key={kw}
                 type="button"
                 onClick={() => {
-                  setQuery('');
+                  setQuery(active ? '' : kw);
                   setCurrentPage(1);
                 }}
-                aria-label="Clear search"
-                className="absolute right-3.5 top-1/2 -translate-y-1/2 p-1 rounded-full text-gray-400 hover:bg-purple-50 hover:text-[#673AB7]"
-              >
-                <X size={18} />
-              </button>
-            )}
-          </div>
-
-          {/* Quick Keyword Chips */}
-          <div className="flex flex-wrap items-center gap-2 mb-5">
-            <span className="text-xs font-bold text-gray-500 uppercase tracking-wide mr-1">
-              Quick search:
-            </span>
-            {QUICK_KEYWORDS.map((kw) => {
-              const active = query.toLowerCase() === kw.toLowerCase();
-              return (
-                <button
-                  key={kw}
-                  type="button"
-                  onClick={() => {
-                    setQuery(active ? '' : kw);
-                    setCurrentPage(1);
-                  }}
-                  className={`text-xs font-semibold px-3 py-1 rounded-full transition-colors border ${
-                    active
-                      ? 'bg-[#673AB7] text-white border-[#673AB7]'
-                      : 'bg-[#FAF7F2] text-[#673AB7] border-purple-100 hover:bg-[#EDE7F6]'
-                  }`}
-                >
-                  {kw}
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Primary Provider-Level Tabs */}
-          <div role="tablist" aria-label="Scholarship provider categories" className="flex flex-wrap gap-2 pb-4 border-b border-purple-100">
-            {PROVIDER_TABS.map((tab) => {
-              const active = activeTab === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={active}
-                  onClick={() => {
-                    setActiveTab(tab.id);
-                    setCurrentPage(1);
-                  }}
-                  className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold transition-colors ${
-                    active
-                      ? 'bg-[#673AB7] text-white shadow-sm'
-                      : 'bg-[#EDE7F6]/70 text-[#5E35B1] hover:bg-[#EDE7F6]'
-                  }`}
-                >
-                  <span>{tab.label}</span>
-                  <span
-                    className={`text-xs px-2 py-0.5 rounded-full ${
-                      active ? 'bg-white/20 text-white' : 'bg-white text-[#673AB7]'
-                    }`}
-                  >
-                    {tabCounts[tab.id] ?? 0}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Secondary Education-Stage Tabs */}
-          <div className="pt-4 pb-4 border-b border-purple-100">
-            <p className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-2.5">
-              Education Stage
-            </p>
-            <div className="flex flex-wrap gap-2">
-              <button
-                type="button"
-                onClick={() => {
-                  setSelectedStage('');
-                  setCurrentPage(1);
-                }}
-                className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-colors border ${
-                  selectedStage === ''
-                    ? 'bg-[#2E5A36] text-white border-[#2E5A36]'
-                    : 'bg-white text-gray-700 border-gray-200 hover:border-purple-300'
+                className={`text-xs font-semibold px-3 py-1.5 rounded-full transition-colors border ${
+                  active
+                    ? 'bg-[var(--plum7)] text-white border-[var(--plum7)]'
+                    : 'bg-[var(--plum0)] text-[var(--plum9)] border-[var(--line)] hover:bg-[var(--plum1)]'
                 }`}
               >
-                All Stages ({stageCounts[''] ?? 0})
+                {kw}
               </button>
-              {scholarshipStages.map((stage) => {
-                const active = selectedStage === stage;
-                return (
-                  <button
-                    key={stage}
-                    type="button"
-                    onClick={() => {
-                      setSelectedStage(active ? '' : stage);
+            );
+          })}
+        </div>
+
+        <div role="tablist" aria-label={t('Scholarship provider categories')} className="flex flex-wrap items-center gap-2 pt-4 border-t border-[var(--line)]">
+          {PROVIDER_TABS.map((tab) => {
+            const active = activeTab === tab.id;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => {
+                  setActiveTab(tab.id);
+                  setCurrentPage(1);
+                }}
+                className={`sh-btn text-sm min-h-[38px] px-4 ${
+                  active ? 'sh-btn-primary' : 'sh-btn-ghost'
+                }`}
+              >
+                <span>{t(tab.label)}</span>
+                <span
+                  className={`text-xs px-2 py-0.5 rounded-full ${
+                    active ? 'bg-white/20 text-white' : 'bg-[var(--plum1)] text-[var(--plum9)]'
+                  }`}
+                >
+                  {tabCounts[tab.id] ?? 0}
+                </span>
+              </button>
+            );
+          })}
+
+          <button
+            type="button"
+            onClick={() => setMobileFiltersOpen((v) => !v)}
+            className="lg:hidden ml-auto sh-btn sh-btn-ghost text-sm min-h-[38px] px-4"
+            aria-expanded={mobileFiltersOpen}
+          >
+            <SlidersHorizontal size={16} aria-hidden="true" />
+            {t('Filters')}
+          </button>
+        </div>
+      </div>
+
+      {/* Directory Sidebar + Results */}
+      <div className="grid grid-cols-1 lg:grid-cols-[270px_1fr] gap-7 items-start">
+        <aside
+          aria-label={t('Filters')}
+          className={`sh-filter-panel lg:sticky lg:top-24 space-y-5 ${
+            mobileFiltersOpen ? 'block' : 'hidden lg:block'
+          }`}
+        >
+          <h2 className="text-lg font-extrabold text-[var(--plum9)]">{t('Filters')}</h2>
+
+          <fieldset className="border-0 p-0 m-0">
+            <legend className="font-bold text-sm text-[var(--plum9)] mb-2">{t('Education Stage')}</legend>
+            <div className="space-y-1.5">
+              <label className="flex items-center gap-2.5 min-h-[32px] cursor-pointer text-sm">
+                <input
+                  type="radio"
+                  name="sch-stage"
+                  checked={selectedStage === ''}
+                  onChange={() => {
+                    setSelectedStage('');
+                    setCurrentPage(1);
+                  }}
+                  className="w-4 h-4 accent-[var(--plum7)]"
+                />
+                <span>{t('All Stages')} ({stageCounts[''] ?? 0})</span>
+              </label>
+              {scholarshipStages.map((stage) => (
+                <label key={stage} className="flex items-center gap-2.5 min-h-[32px] cursor-pointer text-sm">
+                  <input
+                    type="radio"
+                    name="sch-stage"
+                    checked={selectedStage === stage}
+                    onChange={() => {
+                      setSelectedStage(stage);
                       setCurrentPage(1);
                     }}
-                    className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-colors border ${
-                      active
-                        ? 'bg-[#2E5A36] text-white border-[#2E5A36]'
-                        : 'bg-white text-gray-700 border-gray-200 hover:border-purple-300'
-                    }`}
-                  >
-                    {stage} ({stageCounts[stage] ?? 0})
-                  </button>
-                );
-              })}
+                    className="w-4 h-4 accent-[var(--plum7)]"
+                  />
+                  <span>{stage} ({stageCounts[stage] ?? 0})</span>
+                </label>
+              ))}
             </div>
-          </div>
+          </fieldset>
 
-          {/* Filter Dropdowns */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-4">
+          <div className="sh-field">
+            <label htmlFor="sch-status">{t('Filter by status')}</label>
             <select
+              id="sch-status"
               value={selectedStatus}
               onChange={(e) => {
                 setSelectedStatus(e.target.value);
                 setCurrentPage(1);
               }}
-              aria-label="Filter by status"
-              className="border border-gray-300 rounded-xl px-3.5 py-2.5 text-sm bg-white text-gray-800"
             >
-              <option value="">All Statuses</option>
-              <option value="active">Active (Verified / Open / Ongoing)</option>
-              <option value="open">Verified / Open Only</option>
-              <option value="ongoing">Ongoing Only</option>
-              <option value="check">Check Official Portal</option>
-              <option value="closed">Cycle Closed / Discontinued</option>
+              <option value="">{t('All Statuses')}</option>
+              <option value="active">{t('Active (Verified / Open / Ongoing)')}</option>
+              <option value="open">{t('Verified / Open Only')}</option>
+              <option value="ongoing">{t('Ongoing Only')}</option>
+              <option value="check">{t('Check Official Portal')}</option>
+              <option value="closed">{t('Cycle Closed / Discontinued')}</option>
             </select>
+          </div>
 
+          <div className="sh-field">
+            <label htmlFor="sch-state">{t('Filter by state')}</label>
             <select
+              id="sch-state"
               value={selectedState}
               onChange={(e) => {
                 setSelectedState(e.target.value);
                 setCurrentPage(1);
               }}
-              aria-label="Filter by state"
-              className="border border-gray-300 rounded-xl px-3.5 py-2.5 text-sm bg-white text-gray-800"
             >
-              <option value="">All States &amp; All India</option>
+              <option value="">{t('All States & All India')}</option>
               {availableStates.map((st) => (
                 <option key={st} value={st}>
                   {st}
                 </option>
               ))}
             </select>
-
-            <select
-              value={selectedGender}
-              onChange={(e) => {
-                setSelectedGender(e.target.value);
-                setCurrentPage(1);
-              }}
-              aria-label="Filter by target group"
-              className="border border-gray-300 rounded-xl px-3.5 py-2.5 text-sm bg-white text-gray-800"
-            >
-              <option value="">All Eligible Groups</option>
-              <option value="Women & Girls Only">Women &amp; Girls Only</option>
-              <option value="Open to All (Includes Women)">Open to All (Includes Women)</option>
-            </select>
-
-            <select
-              value={sortBy}
-              onChange={(e) => {
-                setSortBy(e.target.value);
-                setCurrentPage(1);
-              }}
-              aria-label="Sort scholarships"
-              className="border border-gray-300 rounded-xl px-3.5 py-2.5 text-sm bg-white text-gray-800"
-            >
-              <option value="status">Sort: Active &amp; Verified First</option>
-              <option value="name">Sort: Name (A–Z)</option>
-              <option value="deadline">Sort: Nearest Deadline</option>
-            </select>
           </div>
 
           {selectedState && selectedState !== 'All India' && (
-            <label className="inline-flex items-center gap-2 text-xs text-gray-600 mt-3 cursor-pointer">
+            <label className="flex items-start gap-2 text-xs text-[var(--muted)] cursor-pointer">
               <input
                 type="checkbox"
                 checked={includeAllIndia}
@@ -418,118 +406,178 @@ export default function Scholarships() {
                   setIncludeAllIndia(e.target.checked);
                   setCurrentPage(1);
                 }}
-                className="rounded text-[#673AB7]"
+                className="mt-0.5 w-4 h-4 accent-[var(--plum7)]"
               />
-              Also include All India scholarships available to {selectedState} residents
+              <span>{t('Also include All India scholarships available to {state} residents', { state: selectedState })}</span>
             </label>
           )}
-        </div>
 
-        {/* Summary & Action Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
-          <p className="text-sm text-gray-600 font-medium">
-            Showing <strong className="text-[#673AB7]">{filteredScholarships.length}</strong> of{' '}
-            {allScholarships.length} scholarships &amp; fellowships
-          </p>
-          <div className="flex flex-wrap items-center gap-3">
-            {hasFilters && (
-              <button
-                type="button"
-                onClick={resetFilters}
-                className="text-xs font-bold text-[#673AB7] bg-[#EDE7F6] px-3.5 py-1.5 rounded-full hover:bg-[#D1C4E9] transition-colors"
+          <div className="sh-field">
+            <label htmlFor="sch-gender">{t('Filter by target group')}</label>
+            <select
+              id="sch-gender"
+              value={selectedGender}
+              onChange={(e) => {
+                setSelectedGender(e.target.value);
+                setCurrentPage(1);
+              }}
+            >
+              <option value="">{t('All Eligible Groups')}</option>
+              <option value="Women & Girls Only">{t('Women & Girls Only')}</option>
+              <option value="Open to All (Includes Women)">{t('Open to All (Includes Women)')}</option>
+            </select>
+          </div>
+
+          <div className="sh-field">
+            <label htmlFor="sch-sort">{t('Sort scholarships')}</label>
+            <select
+              id="sch-sort"
+              value={sortBy}
+              onChange={(e) => {
+                setSortBy(e.target.value);
+                setCurrentPage(1);
+              }}
+            >
+              <option value="status">{t('Sort: Active & Verified First')}</option>
+              <option value="name">{t('Sort: Name (A–Z)')}</option>
+              <option value="deadline">{t('Sort: Nearest Deadline')}</option>
+            </select>
+          </div>
+
+          {hasFilters && (
+            <button type="button" onClick={resetFilters} className="sh-btn sh-btn-ghost w-full text-sm">
+              {t('Reset All Filters')}
+            </button>
+          )}
+        </aside>
+
+        {/* Results */}
+        <div>
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <strong className="text-lg text-[var(--plum9)]" aria-live="polite">
+              {t('Showing {count} of {total} scholarships & fellowships', {
+                count: filteredScholarships.length,
+                total: allScholarships.length,
+              })}
+            </strong>
+            <div className="flex flex-wrap items-center gap-2">
+              {selectedStage && (
+                <button
+                  type="button"
+                  onClick={() => setSelectedStage('')}
+                  className="sh-chip hover:bg-[var(--plum6)] hover:text-white transition-colors"
+                >
+                  {selectedStage} <X size={13} aria-hidden="true" />
+                </button>
+              )}
+              {selectedState && (
+                <button
+                  type="button"
+                  onClick={() => setSelectedState('')}
+                  className="sh-chip hover:bg-[var(--plum6)] hover:text-white transition-colors"
+                >
+                  {selectedState} <X size={13} aria-hidden="true" />
+                </button>
+              )}
+              {filteredScholarships.length > pageSize && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setShowAll((v) => !v);
+                    setCurrentPage(1);
+                  }}
+                  className="sh-btn sh-btn-ghost text-xs min-h-[34px] px-3.5"
+                >
+                  {showAll ? t('Paginate ({count}/page)', { count: pageSize }) : t('Show all {count}', { count: filteredScholarships.length })}
+                </button>
+              )}
+            </div>
+          </div>
+
+          {visibleScholarships.length > 0 ? (
+            <div className="grid grid-cols-1 gap-4 mb-10">
+              {visibleScholarships.map((item, idx) => (
+                <CatalogCard
+                  key={item.id}
+                  item={item}
+                  bookmarked={isBookmarked(item.id)}
+                  onToggleBookmark={toggleBookmark}
+                  showStages
+                  accentGold={idx % 2 === 1}
+                />
+              ))}
+            </div>
+          ) : (
+            <div className="sh-empty-state mb-10">
+              <svg
+                className="w-[140px] h-auto mx-auto mb-3 block"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 160 120"
+                role="img"
+                aria-label="Empty search"
               >
-                Reset All Filters
+                <rect x="20" y="30" width="100" height="70" rx="10" fill="#FCE4EC" />
+                <rect x="34" y="46" width="48" height="8" rx="4" fill="#E9B8CA" />
+                <rect x="34" y="62" width="72" height="8" rx="4" fill="#EBD9DE" />
+                <circle cx="108" cy="46" r="22" fill="#fff" stroke="#B02A63" strokeWidth="6" />
+                <path d="m124 64 18 18" stroke="#B02A63" strokeWidth="7" strokeLinecap="round" />
+                <path d="M100 46h16" stroke="#E8A100" strokeWidth="5" strokeLinecap="round" />
+              </svg>
+              <h3 className="text-xl font-extrabold text-[var(--plum9)] mb-2">
+                {activeTab === 'saved'
+                  ? t('No Saved Scholarships Yet')
+                  : t('No Matching Scholarships Found')}
+              </h3>
+              <p className="text-[var(--muted)] text-sm mb-5 max-w-md mx-auto">
+                {activeTab === 'saved'
+                  ? t('Tap the bookmark icon on any scholarship card to save it here for quick comparison.')
+                  : t('Try removing one of your filters or searching a broader keyword like "girl", "merit", or "diploma".')}
+              </p>
+              <button type="button" onClick={resetFilters} className="sh-btn sh-btn-ghost text-sm">
+                {t('Show All Scholarships')}
               </button>
-            )}
-            {filteredScholarships.length > pageSize && (
+            </div>
+          )}
+
+          {!showAll && pageCount > 1 && (
+            <div className="flex items-center justify-center gap-4 mb-10">
               <button
                 type="button"
                 onClick={() => {
-                  setShowAll((v) => !v);
-                  setCurrentPage(1);
+                  setCurrentPage((p) => Math.max(1, p - 1));
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="text-xs font-bold text-gray-700 bg-white border border-gray-200 px-3.5 py-1.5 rounded-full hover:border-[#673AB7] transition-colors"
+                disabled={currentPage === 1}
+                className="sh-btn sh-btn-ghost text-sm min-h-[40px] px-4 disabled:opacity-45"
               >
-                {showAll ? `Paginate (${pageSize}/page)` : `Show all ${filteredScholarships.length}`}
+                {t('Previous')}
               </button>
-            )}
-            <Link
-              to="/education"
-              className="text-xs font-bold text-[#2E5A36] hover:underline"
-            >
-              Education &amp; Loans Guide →
-            </Link>
-          </div>
-        </div>
+              <span className="text-sm font-semibold text-[var(--muted)]">
+                {t('Page {page} of {total}', { page: currentPage, total: pageCount })}
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setCurrentPage((p) => Math.min(pageCount, p + 1));
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                disabled={currentPage === pageCount}
+                className="sh-btn sh-btn-ghost text-sm min-h-[40px] px-4 disabled:opacity-45"
+              >
+                {t('Next')}
+              </button>
+            </div>
+          )}
 
-        {/* Results Grid */}
-        {visibleScholarships.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
-            {visibleScholarships.map((item) => (
-              <CatalogCard
-                key={item.id}
-                item={item}
-                bookmarked={isBookmarked(item.id)}
-                onToggleBookmark={toggleBookmark}
-                showStages
-              />
-            ))}
-          </div>
-        ) : (
-          <div className="bg-white rounded-3xl p-10 text-center border border-purple-100 mb-10">
-            <h2 className="text-2xl font-bold text-[#673AB7] mb-2">
-              {activeTab === 'saved'
-                ? 'No Saved Scholarships Yet'
-                : 'No Matching Scholarships Found'}
-            </h2>
-            <p className="text-gray-600 text-sm mb-6 max-w-md mx-auto">
-              {activeTab === 'saved'
-                ? 'Tap the bookmark icon on any scholarship card to save it here for quick comparison.'
-                : 'Try removing one of your filters or searching a broader keyword like "girl", "merit", or "diploma".'}
+          <div className="bg-[var(--gold1)] border border-[#E8A100]/45 rounded-[20px] p-5 flex items-start gap-3 text-sm text-[var(--plum9)]">
+            <ShieldAlert size={20} className="shrink-0 text-[#8A5A00] mt-0.5" aria-hidden="true" />
+            <p>
+              <strong>{t('Anti-Scam Reminder:')}</strong>{' '}
+              {t('No genuine scholarship charges a fee to apply, to be selected, or to receive funds, and none will ever ask for your OTP or bank PIN. Always verify deadlines on the official portal before applying.')}
             </p>
-            <button
-              type="button"
-              onClick={resetFilters}
-              className="bg-[#673AB7] text-white font-bold px-6 py-2.5 rounded-xl hover:bg-purple-800 transition-colors"
-            >
-              Show All Scholarships
-            </button>
           </div>
-        )}
-
-        {/* Pagination */}
-        {!showAll && pageCount > 1 && (
-          <div className="flex items-center justify-center gap-4 mb-12">
-            <button
-              type="button"
-              onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-              disabled={currentPage === 1}
-              className="rounded-xl bg-[#EDE7F6] px-4 py-2 text-sm font-bold text-[#673AB7] disabled:opacity-40"
-            >
-              Previous
-            </button>
-            <span className="text-sm font-semibold text-gray-600">
-              Page {currentPage} of {pageCount}
-            </span>
-            <button
-              type="button"
-              onClick={() => setCurrentPage((p) => Math.min(pageCount, p + 1))}
-              disabled={currentPage === pageCount}
-              className="rounded-xl bg-[#EDE7F6] px-4 py-2 text-sm font-bold text-[#673AB7] disabled:opacity-40"
-            >
-              Next
-            </button>
-          </div>
-        )}
-
-        {/* Safety Footer Note */}
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 flex items-start gap-3 text-xs text-amber-900">
-          <ShieldAlert size={18} className="shrink-0 text-amber-700 mt-0.5" />
-          <p>
-            <strong>Anti-Scam Reminder:</strong> No genuine scholarship charges a fee to apply, to be selected, or to receive funds, and none will ever ask for your OTP or bank PIN. Always verify deadlines on the official portal before applying.
-          </p>
         </div>
       </div>
-    </div>
+    </main>
   );
 }

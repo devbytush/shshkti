@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 
 from scrapers import (
+    incremental_update,
     merge_and_enrich,
     preprocess,
     scrape_buddy4study,
@@ -58,7 +59,16 @@ def main() -> None:
         help="Run only one stage",
     )
     parser.add_argument("--skip-scrape", action="store_true", help="Only run merge & enrich on existing raw JSON")
+    parser.add_argument(
+        "--incremental",
+        action="store_true",
+        help="Run fault-tolerant scrape/merge and only write records that changed",
+    )
     args = parser.parse_args()
+
+    if args.incremental:
+        incremental_update.run(skip_scrape=args.skip_scrape)
+        return
 
     raw_dir = Path("data/raw")
     raw_dir.mkdir(parents=True, exist_ok=True)

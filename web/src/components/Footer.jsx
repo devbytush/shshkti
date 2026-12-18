@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom';
-import { Mail, Phone, Globe, Bookmark, ShieldAlert } from 'lucide-react';
+import { Phone } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
+import ShshktiLogo from './ShshktiLogo';
 
 const helplines = [
   { number: '112', purpose: 'Emergency — police, fire, ambulance', note: 'Dial first if in danger now.' },
@@ -14,85 +16,92 @@ const helplines = [
 ];
 
 const footerLinks = [
-  { group: 'Explore', items: [{ label: 'Explore Schemes', path: '/schemes' }, { label: 'All Scholarships', path: '/scholarships' }, { label: 'Education Funding Guide', path: '/education' }] },
-  { group: 'Learn', items: [{ label: 'Know Your Rights', path: '/rights' }, { label: 'Financial Independence', path: '/finance' }, { label: 'Skills & Entrepreneurship', path: '/entrepreneurship' }] },
-  { group: 'Health', items: [{ label: 'Health & Wellness', path: '/health' }, { label: 'About Us', path: '/about' }] },
+  {
+    group: 'Explore',
+    items: [
+      { label: 'Schemes', path: '/schemes' },
+      { label: 'Scholarships', path: '/scholarships' },
+      { label: 'Education', path: '/education' },
+    ],
+  },
+  {
+    group: 'Get help',
+    items: [
+      { label: 'Rights and helplines', path: '/rights' },
+      { label: 'Health', path: '/health' },
+      { label: 'Money tools', path: '/finance' },
+      { label: 'Skills & Entrepreneurship', path: '/entrepreneurship' },
+    ],
+  },
+  {
+    group: 'About',
+    items: [
+      { label: 'About Shshkti', path: '/about' },
+      { label: 'Saved items', path: '/schemes?tab=saved' },
+    ],
+  },
 ];
 
 export default function Footer() {
+  const { t } = useLanguage();
+
   return (
-    <footer className="bg-[#673AB7] text-white py-8 px-4">
-      <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-6 mb-8">
-          <div className="sm:col-span-2 lg:col-span-1">
-            <h2 className="text-xl font-black text-[#EDE7F6] mb-3 flex items-center gap-2">
-              <span className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#673AB7] to-[#FF8A65] flex items-center justify-center text-white font-black text-base">S</span>
-              SHSHKTI
-            </h2>
-            <p className="text-[#D1C4E9] text-xs mb-4 max-w-xs leading-relaxed">
-              Shshkti — Learn. Discover. Access. Grow.<br />
-              Empowering Indian women with verified information on schemes, scholarships, rights and resources.
+    <footer className="sh-footer">
+      <div className="wrap">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] gap-7 mb-9">
+          <div>
+            <Link to="/" className="sh-logo-link inline-flex items-center mb-3">
+              <ShshktiLogo size={36} light />
+            </Link>
+            <p className="text-sm text-[#E9B8CA] leading-relaxed max-w-xs">
+              {t('Empowering Indian women with verified information on schemes, scholarships, rights and resources.')}
             </p>
-            <div className="flex gap-3">
-              {[
-                { icon: <Globe size={16} />, href: '#' },
-                { icon: <Bookmark size={16} />, href: '/schemes' },
-                { icon: <ShieldAlert size={16} />, href: '/rights' },
-                { icon: <Mail size={16} />, href: '#' }
-              ].map(({ icon, href }, i) => (
-                <a key={i} href={href} title={icon.props['aria-label']} className="p-2 rounded-full bg-[#5E35B1] text-[#EDE7F6] hover:bg-[#673AB7] transition-colors">
-                  {icon}
-                </a>
-              ))}
-            </div>
           </div>
+
           {footerLinks.map(({ group, items }) => (
             <div key={group}>
-              <h3 className="text-base font-bold text-[#EDE7F6] mb-3">{group}</h3>
-              <ul className="space-y-2 text-xs text-[#D1C4E9]">
+              <h3 className="text-[17px] font-bold mb-2.5 text-white">{t(group)}</h3>
+              <ul className="space-y-1.5 text-sm">
                 {items.map(({ label, path }) => (
                   <li key={label}>
-                    <Link to={path} className="hover:text-white transition-colors">{label}</Link>
+                    <Link to={path} className="inline-block py-0.5 text-[#E9B8CA] hover:text-white hover:underline transition-colors">
+                      {t(label)}
+                    </Link>
                   </li>
                 ))}
               </ul>
             </div>
           ))}
-          <div>
-            <h3 className="text-base font-bold text-[#EDE7F6] mb-3">Scheme Categories</h3>
-            <ul className="space-y-2 text-xs text-[#D1C4E9]">
-              {['Education', 'Employment', 'Entrepreneurship', 'Financial Assistance', 'Healthcare', 'Maternity Benefits', 'Social Security'].map(cat => (
-                <li key={cat} className="flex justify-between border-b border-[#5E35B1] py-1 last:border-0">
-                  <Link to="/schemes" className="hover:text-white">{cat}</Link>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
 
-        <hr className="border-[rgba(255,255,255,0.15)] mb-6" />
-
-        <div className="bg-[#5E35B1]/60 rounded-2xl p-4 border border-[rgba(255,255,255,0.1)] mb-6">
-          <h3 className="text-base font-bold text-[#EDE7F6] mb-3 flex items-center gap-2">
-            <Phone size={18} /> Important Helplines
+        <div className="rounded-[20px] bg-[var(--plum7)]/45 border border-[var(--plum7)] p-5 mb-7">
+          <h3 className="text-base font-bold text-white mb-3 flex items-center gap-2">
+            <Phone size={17} className="text-[var(--gold)]" aria-hidden="true" /> {t('Important Helplines')}
           </h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
             {helplines.map((h) => (
-              <a key={h.number} href={`tel:${h.number.replace(/\s/g, '')}`} className="flex items-center gap-2 px-2 py-1.5 bg-white/5 rounded-lg hover:bg-white/10 transition-colors text-xs">
-                <span className="w-5 h-5 shrink-0 rounded-full bg-[#FF8A65] text-[#673AB7] font-black text-[9px] flex items-center justify-center">{h.number.split(' ')[0]}</span>
+              <a
+                key={h.number}
+                href={`tel:${h.number.replace(/\s/g, '')}`}
+                className="flex items-start gap-2.5 px-3 py-2 bg-white/5 rounded-xl hover:bg-white/10 transition-colors text-xs"
+              >
+                <span className="px-2 py-0.5 shrink-0 rounded-full bg-[var(--gold)] text-[var(--plum9)] font-extrabold text-[11px]">
+                  {h.number.split(' ')[0]}
+                </span>
                 <div>
-                  <p className="text-[#EDE7F6] font-semibold leading-tight">{h.purpose}</p>
-                  <p className="text-[#D1C4E9]/80 text-[10px]">{h.note}</p>
+                  <p className="text-white font-semibold leading-snug">{t(h.purpose)}</p>
+                  <p className="text-[#E9B8CA]/85 text-[11px]">{t(h.note)}</p>
                 </div>
               </a>
             ))}
           </div>
         </div>
 
-        <div className="text-center text-xs text-[#D1C4E9] mt-6 leading-relaxed">
-          Shshkti Portal — Informational guide based on the Women Empowerment NGO Financial Access Guide 2026–27 (verified 11 Dec 2026).<br />
-          Not legal or financial advice. Amounts, deadlines and eligibility can change — always confirm on official portals before applying.<br />
-          No genuine scholarship asks for a fee or an OTP. Report fraud: 1930.
+        <div className="border-t border-[var(--plum7)] pt-5 text-xs text-[#E9B8CA] leading-relaxed flex flex-col gap-1">
+          <p>{t('Shshkti Portal — Informational guide based on the Women Empowerment NGO Financial Access Guide 2026–27 (verified 11 Dec 2026).')}</p>
+          <p>{t('Not legal or financial advice. Amounts, deadlines and eligibility can change — always confirm on official portals before applying.')}</p>
+          <p>{t('No genuine scholarship asks for a fee or an OTP. Report fraud: 1930.')}</p>
+          <p className="pt-2 text-white/90 font-semibold">Tushar · Aditya Jha · Himanshu Baghel</p>
         </div>
       </div>
     </footer>

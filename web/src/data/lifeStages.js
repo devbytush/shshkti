@@ -18,7 +18,7 @@ export const lifeStages = [
     ageRange: '0–5 years',
     tagline: 'Strong Roots & Early Protection',
     image:
-      'https://images.unsplash.com/photo-1544005313-94ddf028642c?auto=format&fit=crop&w=800&q=80',
+      '/images/stage-early-childhood.jpg',
     imageAlt: 'Young girl smiling with family support',
     description:
       'The earliest years establish a girl’s legal identity, nutrition, and early savings—creating the foundation for lifelong education and security.',
@@ -565,7 +565,7 @@ export const lifeStages = [
     ageRange: '60+ years',
     tagline: 'Dignity, Care & Security',
     image:
-      'https://images.unsplash.com/photo-1580489944761-15a198650a52?auto=format&fit=crop&w=800&q=80',
+      '/images/stage-senior-years.jpg',
     imageAlt: 'Warm portrait representing wisdom and senior dignity',
     description:
       'Ensuring steady pension income, safe senior savings returns, Ayushman Bharat healthcare coverage, and legal protection against fraud.',
