@@ -1,13 +1,48 @@
 {
-  "checked_at_utc": "2026-12-18T18:13:17.333969+00:00",
-  "has_changes": false,
+  "checked_at_utc": "2026-12-19T07:00:43.010822+00:00",
+  "has_changes": true,
   "total_existing": 831,
-  "total_staged": 831,
-  "added_count": 0,
-  "updated_count": 0,
-  "unchanged_count": 831,
-  "removed_count": 0,
-  "added_ids": [],
-  "updated_ids": [],
-  "removed_ids": []
+  "total_staged": 833,
+  "added_count": 10,
+  "updated_count": 14,
+  "unchanged_count": 809,
+  "removed_count": 8,
+  "added_ids": [
+    "marriage-assistance-schemes-of-tamil-nadu-tamil-nadu",
+    "30-percent-concession-in-travel-fare-for-women-girls",
+    "chief-minister-karmashil-atmanirbhar-mahila-labh-yojana-cm-kamal-yojana",
+    "mukhyamantri-balika-protsahan-yojana-intermediate-pass",
+    "sathiyavanimuthu-ammaiyar-ninaivu-free-supply-of-sewing-machine-scheme",
+    "savitribai-phule-kishori-samriddhi-yojana",
+    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric",
+    "cm-kamal-yojana-of-uttar-pradesh-state-uttar-pradesh",
+    "bharat-s-hub-for-agritech-resilience-advancement-and-incubation-for-export-innovation",
+    "building-employability-through-inclusion"
+  ],
+  "updated_ids": [
+    "sof-international-hindi-olympiad-iho-2026-27",
+    "annapurna-yojana-financial-empowerment-for-women-in-west-bengal-west-bengal",
+    "bebe-nanki-laadli-beti-kalyan-scheme-punjab",
+    "mukhyamantri-balak-balika-protsahan-yojna-bihar",
+    "celebration-of-beti-janam",
+    "from-margins-to-leadership-women-led-agricultural-transformation-in-bankura",
+    "maternity-benefit",
+    "women-power-and-public-life-in-india",
+    "click-to-view-haryana",
+    "dhanashree-scheme-of-karnataka-govt-karnataka",
+    "tamizh-pudhalvan-scheme-tamil-nadu",
+    "udiyaman-swanirbhar-karmasansthan-prakalpa-uskp",
+    "view-delhi",
+    "water-and-gender"
+  ],
+  "removed_ids": [
+    "delhi-pension-scheme-to-women-in-distress-widow-pension-delhi",
+    "economic-help-to-sahariya-tribal-girl-students-class-11-and-12",
+    "mukhyamantri-balika-protsahan-yojana-matriculation",
+    "scheme-of-assistance-to-women-entrepreneurs-mahalir-udavi",
+    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric",
+    "cm-kamal-yojana-of-up-govt-uttar-pradesh",
+    "stand-up-india-scheme-for-women-sc-st-entrepreneurs",
+    "about-us-haryana"
+  ]
 }
