@@ -10429,6 +10429,47 @@
     ]
   },
   {
+    "id": "biju-yuva-sashaktikaran-yojana",
+    "title": "Biju Yuva Sashaktikaran Yojana",
+    "short_title": "BYSY",
+    "type": "Scholarship",
+    "target_gender": "Women & Girls Only",
+    "category": "Education & Scholarships",
+    "subcategories": [
+      "Health, Maternity & Nutrition"
+    ],
+    "tags": [
+      "Women Empowerment",
+      "Financial Aid / DBT",
+      "DBT"
+    ],
+    "level": "Central",
+    "state": "All India",
+    "ministry_or_provider": "Government of India (myScheme)",
+    "summary": "Biju Yuva Sashaktikaran Yojana (Scholarship, DBT).",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply via official myScheme.gov.in portal or concerned state/central portal."
+    ],
+    "application_mode": "Online",
+    "status": "Ongoing",
+    "is_discontinued": false,
+    "discontinued_reason": null,
+    "replaced_by": null,
+    "deadline": "Check Official Portal",
+    "official_url": "https://www.myscheme.gov.in/schemes/bysy",
+    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Biju+Yuva+Sashaktikaran+Yojana+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
+    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Biju+Yuva+Sashaktikaran+Yojana+online+apply+eligibility+documents&sp=EgQIBRAB",
+    "sources": [
+      "myScheme Index via Vikaspedia"
+    ],
+    "source_urls": [
+      "https://www.myscheme.gov.in/schemes/bysy"
+    ]
+  },
+  {
     "id": "blue-is-the-new-pink-women-driving-sustainable-seaweed-cultivation-and-climate-solutions",
     "title": "Blue is the New Pink: Women Driving Sustainable Seaweed Cultivation and Climate Solutions",
     "short_title": null,
@@ -21333,8 +21374,8 @@
       "Vikaspedia (Govt. of India)"
     ],
     "source_urls": [
-      "https://en.vikaspedia.in/viewcontent/agriculture/women-and-agriculture/women-in-lac-cultivation-a-pathway-to-empowerment-and-sustainable-livelihoods-in-jharkhand?lgn=en",
-      "https://en.vikaspedia.in/viewcontent/women/women-empowerment/women-in-lac-cultivation-a-pathway-to-empowerment-and-sustainable-livelihoods-in-jharkhand?lgn=en"
+      "https://en.vikaspedia.in/viewcontent/women/women-empowerment/women-in-lac-cultivation-a-pathway-to-empowerment-and-sustainable-livelihoods-in-jharkhand?lgn=en",
+      "https://en.vikaspedia.in/viewcontent/agriculture/women-and-agriculture/women-in-lac-cultivation-a-pathway-to-empowerment-and-sustainable-livelihoods-in-jharkhand?lgn=en"
     ]
   },
   {
@@ -22808,8 +22849,8 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/mukhyamantri-kanya-utthan-yojana-bihar",
-      "https://www.buddy4study.com/scholarship/mukhyamantri-graduate-kanya-utthan-yojana",
-      "https://www.buddy4study.com/scholarship/mukhyamantri-graduate-kanya-utthan-yojana-bihar"
+      "https://www.buddy4study.com/scholarship/mukhyamantri-graduate-kanya-utthan-yojana-bihar",
+      "https://www.buddy4study.com/scholarship/mukhyamantri-graduate-kanya-utthan-yojana"
     ]
   },
   {
@@ -29482,8 +29523,8 @@
     ]
   },
   {
-    "id": "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric",
-    "title": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric",
+    "id": "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric",
+    "title": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric",
     "short_title": null,
     "type": "Scholarship",
     "target_gender": "Open to All (Includes Women)",
@@ -29544,8 +29585,8 @@
     "replaced_by": null,
     "deadline": "31-12-2026",
     "official_url": "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips schemes.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Financial+Assistance+For+Education+To+The+Wards+Of+Beedi%2FCine%2FIomc%2FLsdm-+Post+Matric+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Financial+Assistance+For+Education+To+The+Wards+Of+Beedi%2FCine%2FIomc%2FLsdm-+Post+Matric+online+apply+eligibility+documents&sp=EgQIBRAB",
+    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Financial+Assistance+For+Education+To+The+Wards+Of+Beedi%2FCine%2FIomc%2FLsdm-+Pre+Matric+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
+    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Financial+Assistance+For+Education+To+The+Wards+Of+Beedi%2FCine%2FIomc%2FLsdm-+Pre+Matric+online+apply+eligibility+documents&sp=EgQIBRAB",
     "sources": [
       "National Scholarship Portal (NSP)"
     ],
@@ -30191,6 +30232,70 @@
     ]
   },
   {
+    "id": "icar-post-graduate-scholarship-pgs",
+    "title": "Icar Post Graduate Scholarship(Pgs)",
+    "short_title": null,
+    "type": "Scholarship",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Education & Scholarships",
+    "subcategories": [
+      "Financial Assistance & Welfare"
+    ],
+    "tags": [
+      "Higher Education",
+      "STEM & Technical",
+      "SC / ST / OBC / Minority",
+      "Low Income / BPL / EWS",
+      "Merit Based",
+      "NSP"
+    ],
+    "level": "Central",
+    "state": "All India",
+    "ministry_or_provider": "Department of Agriculture Research and Education",
+    "summary": "Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme) offered by Department of Agriculture Research and Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
+    "benefits": [
+      "Rs.12640/- per month"
+    ],
+    "eligibility": [
+      "ICAR-Post Graduate Studies (PGS) Scholarship will be awarded on the basis of merit in the All India Entrance Examination (AIEE) in the Agricultural University.",
+      "Q. No. 2: Who is eligible to get ICAR-Post Graduate Studies (PGS) Scholarship?",
+      "There are limited slots for ICAR-Post Graduate Studies (PGS) Scholarship. 600 fellowships are awarded every year based on the merit obtained through All India Entrance Examination (AIEE).",
+      "Q. No. 3: What is the amount and duration of ICAR-Post Graduate Studies (PGS) Scholarship?",
+      "ICAR-Post Graduate Studies (PGS) Scholarship is awarded @ Rs.12640/- per month",
+      "& 6000/- per year Contingency to PG students for entire duration of degree programme subject to minimum qualifying OGPA/Percentage.",
+      "Q. No. 4: Is there any evaluation process for continuation of ICAR-Post Graduate Studies (PGS)"
+    ],
+    "documents_required": [
+      "Aadhaar Card / OTR ID",
+      "Previous Year Marksheet",
+      "Family Income Certificate",
+      "Bank Account Passbook (Aadhaar seeded)",
+      "Institute Bonafide / Fee Receipt"
+    ],
+    "application_process": [
+      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
+      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
+      "Upload required documents and submit for Institute & State/Ministry verification."
+    ],
+    "application_mode": "Online",
+    "status": "Open",
+    "is_discontinued": false,
+    "discontinued_reason": null,
+    "replaced_by": null,
+    "deadline": "31-12-2026",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
+    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Icar+Post+Graduate+Scholarship%28Pgs%29+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
+    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Icar+Post+Graduate+Scholarship%28Pgs%29+online+apply+eligibility+documents&sp=EgQIBRAB",
+    "sources": [
+      "National Scholarship Portal (NSP)"
+    ],
+    "source_urls": [
+      "https://scholarships.gov.in/All-Scholarships",
+      "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
+      "https://scholarships.gov.in/public/FAQ/FAQsforICAR _PGS_Scholarship_3105.pdf"
+    ]
+  },
+  {
     "id": "unfpa-global-internship-roster-2026",
     "title": "UNFPA Global Internship Roster 2026",
     "short_title": null,
@@ -30619,63 +30724,6 @@
       "https://scholarships.gov.in/All-Scholarships",
       "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
       "https://scholarships.gov.in/public/FAQ/FAQsforICAR_JRF(PGS)_SRF(PGS)forPh.Dstudents_3106.pdf"
-    ]
-  },
-  {
-    "id": "icar-post-graduate-scholarship-pgs",
-    "title": "Icar Post Graduate Scholarship(Pgs)",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "SC / ST / OBC / Minority",
-      "Merit Based",
-      "NSP"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Department of Agriculture Research and Education",
-    "summary": "Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme) offered by Department of Agriculture Research and Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
-    "benefits": [
-      "acknowl edged by the fellow in the thesis / research papers",
-      "6.6 ICAR will have the intellectual property rights/proprietary right on research outputs of the ICAR-JRF (PGS) and ICAR-SRF (PGS) made during the period of working in the ICAR as per the provisions of \"ICAR Guidelines for Intellectual",
-      "Property Management and Technology Transfer/Commercialization\" mutatis mutandis. However, in case the candidate has done some research work, his/her name can accordingly be acknowledged/ included appropriately in the research paper(s) as solely decided by the Guide. No right in this regard can be claimed.",
-      "ICAR-JRF(PGS)/ICAR-SRF (PGS) will be governed by the extant rules of the concerned AU as applicable to the other students."
-    ],
-    "eligibility": [
-      "Only those candidates having passed their Bachelor's degree or appearing at the Final Examination of the Bachelor's Degree in the concerned field, under 10+6, requirement laid down by the respective AUs including tenure will be treated as final). Candidates must have obtained 60% marks or Overall Grade Point Average",
-      "(OGPA) of 6.60/10.00 or 3.25/5.00 or 2.6/4.00 for General, OBC and Under",
-      "Privileged States (UPS) categories whereas for SC/ST /Physically Challenged (PC) categories, the candidates must have obtained 55% marks or an OGPA of 5.5/10.00 or 2.75/5.00 or 2.20/4.00. The equivalence of OGPA to percent marks, where needed, will be certified by the Registrar of the concerned University. For admission in",
-      "M.V.Sc., candidates must have completed B.V.Sc. & A.H . with internship before the"
-    ],
-    "documents_required": [
-      "Domicile"
-    ],
-    "application_process": [
-      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
-      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
-      "Upload required documents and submit for Institute & State/Ministry verification."
-    ],
-    "application_mode": "Online",
-    "status": "Open",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "31-12-2026",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Icar+Post+Graduate+Scholarship%28Pgs%29+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Icar+Post+Graduate+Scholarship%28Pgs%29+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "National Scholarship Portal (NSP)"
-    ],
-    "source_urls": [
-      "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
-      "https://scholarships.gov.in/public/FAQ/FAQsforICAR _PGS_Scholarship_3105.pdf"
     ]
   },
   {
@@ -32383,6 +32431,7 @@
       "Helpline: 0172-3968400"
     ],
     "application_process": [
+      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office.",
       "Click on the given link https://pmmvy.wcd.gov.in/",
       "Enter your 10 digit mobile number.",
       "Click on verify.",
@@ -32391,8 +32440,7 @@
       "Govt. Charges — Kendra Service Charges — Atal Seva Kendra (CSC) Service Charges",
       "No Fee — Rs. 10/‐ — Rs. 10/‐",
       "All Pregnant Women (PW) and Lactating Mothers (LM), excluding PW&LM who are in regular employment with the Central Government or the State Government or PSUs or those who are in receipt of similar benefits under any law for the time being in force.",
-      "All eligible Pregnant Women and Lactating Mothers who have their pregnancy on or after 01.01.2017 for first child in family.",
-      "The date and stage of pregnancy for a beneficiary would be counted with respect to her LMP date as mentioned in the LMP card."
+      "All eligible Pregnant Women and Lactating Mothers who have their pregnancy on or after 01.01.2017 for first child in family."
     ],
     "application_mode": "Online & Offline",
     "status": "Ongoing",
@@ -32400,23 +32448,23 @@
     "discontinued_reason": null,
     "replaced_by": null,
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/pradhan-mantri-matru-vandhana-yojna",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao",
     "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Click+to+view+Haryana+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
     "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Click+to+view+Haryana+online+apply+eligibility+documents&sp=EgQIBRAB",
     "sources": [
       "Haryana WCD Portal"
     ],
     "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/pradhan-mantri-matru-vandhana-yojna",
-      "https://wcdhry.gov.in/schemes-for-women/onestop-centre",
-      "https://wcdhry.gov.in/schemes-for-women/women-helpline-number-181",
       "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao",
-      "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women",
+      "https://wcdhry.gov.in/schemes-for-women/women-helpline-number-181",
+      "https://wcdhry.gov.in/schemes-for-women/pradhan-mantri-matru-vandhana-yojna",
       "https://wcdhry.gov.in/schemes-for-women/working-women-hostel",
-      "https://wcdhry.gov.in/schemes-for-women/scheme-for-relief-and-rehabilitation-of-women-acid-victims",
+      "https://wcdhry.gov.in/schemes-for-women/onestop-centre",
+      "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women",
+      "https://wcdhry.gov.in/schemes-for-women/compensation-scheme-for-women-victims-survivors-of-sexual-assault-other-crimes-2018",
       "https://wcdhry.gov.in/schemes-for-women/haryana-kanya-kosh",
-      "https://wcdhry.gov.in/schemes-for-women/improving-infant-young-child-feeding",
-      "https://wcdhry.gov.in/schemes-for-women/protection-against-domestic-violence"
+      "https://wcdhry.gov.in/schemes-for-women/scheme-for-relief-and-rehabilitation-of-women-acid-victims",
+      "https://wcdhry.gov.in/schemes-for-women/improving-infant-young-child-feeding"
     ]
   },
   {
@@ -40634,7 +40682,7 @@
   },
   {
     "id": "udiyaman-swanirbhar-karmasansthan-prakalpa-uskp",
-    "title": "Udiyaman Swanirbhar Karmasansthan Prakalpa (USKP)",
+    "title": "Udiyaman Swanirbhar Karmasansthan Prakalpa(USKP)",
     "short_title": null,
     "type": "Scheme",
     "target_gender": "Open to All (Includes Women)",
@@ -40647,10 +40695,10 @@
       "Low Income / BPL / EWS",
       "Entrepreneurship & Loan",
       "Rural Women",
-      "Candidates Belonging",
-      "Belonging",
-      "1St Day Of April",
-      "Registered Unemployed"
+      "Micro And Small Business",
+      "Individual Or Group Of Women",
+      "Rural Areas",
+      "Women’S Livelihoods"
     ],
     "level": "Central",
     "state": "All India",
@@ -40660,16 +40708,16 @@
       "The maximum limit of loan available under the scheme is usually Rs. 50,000/- per individual, including the margin money or subsidy provided by the state government. The margin money or subsidy would be @ 25% of the loan amount per person, subject to a maximum of Rs 12,500/-."
     ],
     "eligibility": [
+      "He has completed his 18th year but not the 45th year of age as on 1st day of April of the year in which he has applied. The upper age limit is relaxable by five years in case of physically handicapped persons as well as belonging to SC /ST /OBC.",
       "Age - 18 - 45 years, as on 1st day of April of the year in which s/he has applied. The upper age limit is relaxable by five years in case of physically handicapped persons as well as belonging to SC /ST /OBC",
       "Registered at any Employment Exchange of West Bengal for more than one year as on the 1st day of April of the year for which s/he has applied for the scheme; provided that no waiting period as a registered unemployed shall be required for the candidates belonging to physically challenged category or Women, candidates belonging to the scheduled cast",
       "S/He is not a defaulter in any financial organization or Banks.",
-      "S?He is not avail benefits of Self Employment Scheme for the Registered Unemployed (SESRU) in West Bengal",
-      "He has completed his 18th year but not the 45th year of age as on 1st day of April of the year in which he has applied. The upper age limit is relaxable by five years in case of physically handicapped persons as well as belonging to SC /ST /OBC."
+      "S?He is not avail benefits of Self Employment Scheme for the Registered Unemployed (SESRU) in West Bengal"
     ],
     "documents_required": [],
     "application_process": [
-      "An eligible candidate may apply for assistance under this scheme in a prescribed form to the local Employment Exchange at any time of the year. To access the application form, click here .",
-      "Application form at Udiyaman Swanirbhar Karmasansthan Prakalpa(USKP)"
+      "Application form at Udiyaman Swanirbhar Karmasansthan Prakalpa(USKP)",
+      "An eligible candidate may apply for assistance under this scheme in a prescribed form to the local Employment Exchange at any time of the year. To access the application form, click here ."
     ],
     "application_mode": "Online",
     "status": "Ongoing",
@@ -40678,14 +40726,14 @@
     "replaced_by": null,
     "deadline": "Ongoing / Check Official Portal",
     "official_url": "https://www.wblabour.gov.in/forms-directorate-of-employment",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Udiyaman+Swanirbhar+Karmasansthan+Prakalpa+%28USKP%29+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Udiyaman+Swanirbhar+Karmasansthan+Prakalpa+%28USKP%29+online+apply+eligibility+documents&sp=EgQIBRAB",
+    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Udiyaman+Swanirbhar+Karmasansthan+Prakalpa%28USKP%29+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
+    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Udiyaman+Swanirbhar+Karmasansthan+Prakalpa%28USKP%29+online+apply+eligibility+documents&sp=EgQIBRAB",
     "sources": [
       "Vikaspedia (Govt. of India)"
     ],
     "source_urls": [
-      "https://en.vikaspedia.in/viewcontent/schemesall/schemes-for-unemployed-and-poor/udiyaman-swanirbhar-karmasansthan-prakalpa-uskp?lgn=en",
-      "https://en.vikaspedia.in/viewcontent/schemesall/schemes-for-unemployed/schemes-for-unemployed-womens-schemes-for-unemployed/udiyaman-swanirbhar-karmasansthan-prakalpauskp?lgn=en"
+      "https://en.vikaspedia.in/viewcontent/schemesall/schemes-for-unemployed/schemes-for-unemployed-womens-schemes-for-unemployed/udiyaman-swanirbhar-karmasansthan-prakalpauskp?lgn=en",
+      "https://en.vikaspedia.in/viewcontent/schemesall/schemes-for-unemployed-and-poor/udiyaman-swanirbhar-karmasansthan-prakalpa-uskp?lgn=en"
     ]
   },
   {
@@ -43675,23 +43723,23 @@
     "discontinued_reason": null,
     "replaced_by": null,
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/gazette-notification-delhi-lakhpati-bitiya-scheme",
+    "official_url": "https://wcd.delhi.gov.in/wcd/notification-delhi-pension-scheme-women-distress",
     "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+View+Delhi+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
     "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+View+Delhi+online+apply+eligibility+documents&sp=EgQIBRAB",
     "sources": [
       "Delhi WCD Portal"
     ],
     "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/gazette-notification-delhi-lakhpati-bitiya-scheme",
       "https://wcd.delhi.gov.in/wcd/notification-delhi-pension-scheme-women-distress",
-      "https://wcd.delhi.gov.in/wcd/required-documents-widow-pension-during-apply-e-district-portal",
+      "https://wcd.delhi.gov.in/wcd/gazette-notification-delhi-lakhpati-bitiya-scheme",
       "https://wcd.delhi.gov.in/wcd/gazette-amendments-notification-ro-maximum-income-applicant-under-delhi-pension-scheme-women",
+      "https://wcd.delhi.gov.in/wcd/required-documents-widow-pension-during-apply-e-district-portal",
       "https://wcd.delhi.gov.in/wcd/flowchart-delhi-pension-scheme-women-distress-widow-pension-scheme-0",
       "https://wcd.delhi.gov.in/wcd/faq-delhi-pension-scheme-women-distress-widow-pension-scheme",
-      "https://wcd.delhi.gov.in/wcd/faq-widow-daughter-marriage-wdm-scheme",
-      "https://wcd.delhi.gov.in/wcd/self-declaration-format-scheme-widow-daughter-marriage-wdm-scheme",
+      "https://wcd.delhi.gov.in/wcd/flowchart-widow-daughter-marriage-wdm-scheme",
       "https://wcd.delhi.gov.in/wcd/required-documents-widow-daughter-marriage-wdm-scheme-during-apply-e-district-portal",
-      "https://wcd.delhi.gov.in/wcd/flowchart-widow-daughter-marriage-wdm-scheme"
+      "https://wcd.delhi.gov.in/wcd/faq-widow-daughter-marriage-wdm-scheme",
+      "https://wcd.delhi.gov.in/wcd/self-declaration-format-scheme-widow-daughter-marriage-wdm-scheme"
     ]
   },
   {
