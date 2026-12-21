@@ -1,25 +1,27 @@
 {
-  "checked_at_utc": "2026-12-20T07:05:45.915604+00:00",
+  "checked_at_utc": "2026-12-21T07:56:50.224547+00:00",
   "has_changes": true,
-  "total_existing": 833,
-  "total_staged": 834,
-  "added_count": 2,
-  "updated_count": 6,
-  "unchanged_count": 826,
-  "removed_count": 1,
+  "total_existing": 834,
+  "total_staged": 833,
+  "added_count": 1,
+  "updated_count": 8,
+  "unchanged_count": 824,
+  "removed_count": 2,
   "added_ids": [
-    "biju-yuva-sashaktikaran-yojana",
-    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric"
+    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric"
   ],
   "updated_ids": [
-    "women-in-lac-cultivation-a-pathway-to-empowerment-and-sustainable-livelihoods-in-jharkhand",
+    "sof-international-hindi-olympiad-iho-2026-27",
+    "nsp-pre-matric-sc-scholarship-class-9-and-10-tripura-2026-27-tripura",
+    "water-audit-jal-shakti-abhiyan-linkage",
     "mukhyamantri-kanya-utthan-yojana-bihar-2026-27-bihar",
     "icar-post-graduate-scholarship-pgs",
+    "ishan-uday-special-scholarship-scheme-for-ner",
     "click-to-view-haryana",
-    "udiyaman-swanirbhar-karmasansthan-prakalpa-uskp",
     "view-delhi"
   ],
   "removed_ids": [
-    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric"
+    "biju-yuva-sashaktikaran-yojana",
+    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric"
   ]
 }
