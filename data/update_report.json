@@ -1,27 +1,31 @@
 {
-  "checked_at_utc": "2026-12-21T07:56:50.224547+00:00",
+  "checked_at_utc": "2026-12-22T08:00:42.329091+00:00",
   "has_changes": true,
-  "total_existing": 834,
-  "total_staged": 833,
-  "added_count": 1,
+  "total_existing": 833,
+  "total_staged": 832,
+  "added_count": 3,
   "updated_count": 8,
-  "unchanged_count": 824,
-  "removed_count": 2,
+  "unchanged_count": 821,
+  "removed_count": 4,
   "added_ids": [
-    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric"
+    "state-merit-scholarship-for-ug-girls-students-haryana-2026-27-haryana",
+    "new-swarnim-yojana-for-women-only-gntdnt",
+    "zero-ticket-bus-travel-scheme-for-women"
   ],
   "updated_ids": [
     "sof-international-hindi-olympiad-iho-2026-27",
     "nsp-pre-matric-sc-scholarship-class-9-and-10-tripura-2026-27-tripura",
-    "water-audit-jal-shakti-abhiyan-linkage",
-    "mukhyamantri-kanya-utthan-yojana-bihar-2026-27-bihar",
-    "icar-post-graduate-scholarship-pgs",
+    "nsp-pre-matric-scholarship-for-st-students-class-9-10-manipur-2026-manipur",
+    "women-in-lac-cultivation-a-pathway-to-empowerment-and-sustainable-livelihoods-in-jharkhand",
+    "e-medhabruti-scholarship-scheme-technical-and-professional-odisha-2026-27-odisha",
     "ishan-uday-special-scholarship-scheme-for-ner",
     "click-to-view-haryana",
     "view-delhi"
   ],
   "removed_ids": [
-    "biju-yuva-sashaktikaran-yojana",
-    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric"
+    "30-percent-concession-in-travel-fare-for-women-girls",
+    "subsidized-scheme-for-widows-haryana-women-development-corporation-haryana",
+    "vocational-training-of-destitute-women-and-adolescent-girls",
+    "anbu-karangal-scheme-tamil-nadu"
   ]
 }
