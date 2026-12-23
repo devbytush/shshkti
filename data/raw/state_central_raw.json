@@ -1,5 +1,53 @@
 [
   {
+    "id": "haryana-state-resource-centre-for-women",
+    "title": "State Resource Centre for Women",
+    "type": "Scheme",
+    "target_gender": "Women & Girls Only",
+    "category": "Skill Development & Training",
+    "subcategories": [
+      "Financial Assistance & Welfare",
+      "Safety, Legal & Protection"
+    ],
+    "tags": [
+      "Girl Child",
+      "Women Empowerment",
+      "STEM & Technical",
+      "Skill Training",
+      "Safety & Legal Aid",
+      "Haryana",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Haryana",
+    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
+    "summary": "Women Schemes State Resource Centre for Women",
+    "benefits": [
+      "60:40 (Centre : State)",
+      "Research Study on Child Sex ratio (PDF 588 KB)",
+      "Name — Email — Mobile",
+      "Dr. Puneet Kaur Grewal (State Project Coordinator) — spcwcdhry[at]gmail[dot]com — 8968068092",
+      "Dr. Promila Kanwar (Specialist Gender) — sgwcdhry[at]gmail[dot]com — 7888849664",
+      "Ms. Sanchita Sharma (Specialist Training) — stwcdhry[at]gmail[dot]com — 7888554232",
+      "Mr. Nitesh Sharma (Assistant Training & Documentation) — assistantwcd.pkl[at]gmail[dot]com — 7015755719"
+    ],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women/",
+    "sources": [
+      "Haryana WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women/"
+    ]
+  },
+  {
     "id": "haryana-one-stop-centre",
     "title": "One Stop Centre",
     "type": "Scheme",
@@ -122,43 +170,6 @@
     ]
   },
   {
-    "id": "haryana-beti-bachao-beti-padhao",
-    "title": "Beti Bachao Beti Padhao",
-    "type": "Scheme",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Housing, Agriculture & Rural"
-    ],
-    "tags": [
-      "Girl Child",
-      "Maternity & Motherhood",
-      "Rural Women",
-      "Haryana",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Haryana",
-    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
-    "summary": "Women Schemes Beti Bachao Beti Padhao",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao/",
-    "sources": [
-      "Haryana WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao/"
-    ]
-  },
-  {
     "id": "haryana-pradhan-mantri-matru-vandhana-yojna",
     "title": "Pradhan Mantri Matru Vandhana Yojna",
     "type": "Scheme",
@@ -211,69 +222,25 @@
     ]
   },
   {
-    "id": "haryana-state-resource-centre-for-women",
-    "title": "State Resource Centre for Women",
+    "id": "haryana-beti-bachao-beti-padhao",
+    "title": "Beti Bachao Beti Padhao",
     "type": "Scheme",
     "target_gender": "Women & Girls Only",
-    "category": "Skill Development & Training",
+    "category": "Education & Scholarships",
     "subcategories": [
-      "Financial Assistance & Welfare",
-      "Safety, Legal & Protection"
+      "Housing, Agriculture & Rural"
     ],
     "tags": [
       "Girl Child",
-      "Women Empowerment",
-      "STEM & Technical",
-      "Skill Training",
-      "Safety & Legal Aid",
+      "Maternity & Motherhood",
+      "Rural Women",
       "Haryana",
       "State WCD"
     ],
     "level": "State",
     "state": "Haryana",
     "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
-    "summary": "Women Schemes State Resource Centre for Women",
-    "benefits": [
-      "60:40 (Centre : State)",
-      "Research Study on Child Sex ratio (PDF 588 KB)",
-      "Name — Email — Mobile",
-      "Dr. Puneet Kaur Grewal (State Project Coordinator) — spcwcdhry[at]gmail[dot]com — 8968068092",
-      "Dr. Promila Kanwar (Specialist Gender) — sgwcdhry[at]gmail[dot]com — 7888849664",
-      "Ms. Sanchita Sharma (Specialist Training) — stwcdhry[at]gmail[dot]com — 7888554232",
-      "Mr. Nitesh Sharma (Assistant Training & Documentation) — assistantwcd.pkl[at]gmail[dot]com — 7015755719"
-    ],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women/",
-    "sources": [
-      "Haryana WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women/"
-    ]
-  },
-  {
-    "id": "haryana-haryana-kanya-kosh",
-    "title": "Haryana Kanya Kosh",
-    "type": "Scheme",
-    "target_gender": "Women & Girls Only",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Girl Child",
-      "Haryana",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Haryana",
-    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
-    "summary": "Women Schemes Haryana Kanya Kosh",
+    "summary": "Women Schemes Beti Bachao Beti Padhao",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -283,12 +250,12 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/haryana-kanya-kosh/",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao/",
     "sources": [
       "Haryana WCD Portal"
     ],
     "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/haryana-kanya-kosh/"
+      "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao/"
     ]
   },
   {
@@ -382,6 +349,39 @@
     ]
   },
   {
+    "id": "haryana-haryana-kanya-kosh",
+    "title": "Haryana Kanya Kosh",
+    "type": "Scheme",
+    "target_gender": "Women & Girls Only",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Girl Child",
+      "Haryana",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Haryana",
+    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
+    "summary": "Women Schemes Haryana Kanya Kosh",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/haryana-kanya-kosh/",
+    "sources": [
+      "Haryana WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcdhry.gov.in/schemes-for-women/haryana-kanya-kosh/"
+    ]
+  },
+  {
     "id": "haryana-click-to-view",
     "title": "Click to view",
     "type": "Scheme",
@@ -418,6 +418,41 @@
     ],
     "source_urls": [
       "https://wcdhry.gov.in/schemes-for-women/women-helpline-number-181"
+    ]
+  },
+  {
+    "id": "haryana-click-to-view",
+    "title": "Click to view",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Housing, Agriculture & Rural",
+    "subcategories": [],
+    "tags": [
+      "Girl Child",
+      "Maternity & Motherhood",
+      "Rural Women",
+      "Haryana",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Haryana",
+    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
+    "summary": "Women Schemes Beti Bachao Beti Padhao",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao",
+    "sources": [
+      "Haryana WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao"
     ]
   },
   {
@@ -477,19 +512,23 @@
     "title": "Click to view",
     "type": "Scheme",
     "target_gender": "Open to All (Includes Women)",
-    "category": "Housing, Agriculture & Rural",
-    "subcategories": [],
+    "category": "Safety, Legal & Protection",
+    "subcategories": [
+      "Health, Maternity & Nutrition",
+      "Skill Development & Training"
+    ],
     "tags": [
-      "Girl Child",
-      "Maternity & Motherhood",
-      "Rural Women",
+      "STEM & Technical",
+      "Skill Training",
+      "Safety & Legal Aid",
+      "Health & Nutrition",
       "Haryana",
       "State WCD"
     ],
     "level": "State",
     "state": "Haryana",
     "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
-    "summary": "Women Schemes Beti Bachao Beti Padhao",
+    "summary": "Women Schemes One Stop Centre",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -499,60 +538,12 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/onestop-centre",
     "sources": [
       "Haryana WCD Portal"
     ],
     "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao"
-    ]
-  },
-  {
-    "id": "haryana-click-to-view",
-    "title": "Click to view",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Skill Development & Training",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Safety, Legal & Protection"
-    ],
-    "tags": [
-      "Girl Child",
-      "Women Empowerment",
-      "STEM & Technical",
-      "Skill Training",
-      "Safety & Legal Aid",
-      "Haryana",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Haryana",
-    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
-    "summary": "Women Schemes State Resource Centre for Women",
-    "benefits": [
-      "60:40 (Centre : State)",
-      "Research Study on Child Sex ratio (PDF 588 KB)",
-      "Name — Email — Mobile",
-      "Dr. Puneet Kaur Grewal (State Project Coordinator) — spcwcdhry[at]gmail[dot]com — 8968068092",
-      "Dr. Promila Kanwar (Specialist Gender) — sgwcdhry[at]gmail[dot]com — 7888849664",
-      "Ms. Sanchita Sharma (Specialist Training) — stwcdhry[at]gmail[dot]com — 7888554232",
-      "Mr. Nitesh Sharma (Assistant Training & Documentation) — assistantwcd.pkl[at]gmail[dot]com — 7015755719"
-    ],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women",
-    "sources": [
-      "Haryana WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women"
+      "https://wcdhry.gov.in/schemes-for-women/onestop-centre"
     ]
   },
   {
@@ -610,23 +601,65 @@
     "title": "Click to view",
     "type": "Scheme",
     "target_gender": "Open to All (Includes Women)",
-    "category": "Safety, Legal & Protection",
+    "category": "Skill Development & Training",
     "subcategories": [
-      "Health, Maternity & Nutrition",
-      "Skill Development & Training"
+      "Financial Assistance & Welfare",
+      "Safety, Legal & Protection"
     ],
     "tags": [
+      "Girl Child",
+      "Women Empowerment",
       "STEM & Technical",
       "Skill Training",
       "Safety & Legal Aid",
-      "Health & Nutrition",
       "Haryana",
       "State WCD"
     ],
     "level": "State",
     "state": "Haryana",
     "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
-    "summary": "Women Schemes One Stop Centre",
+    "summary": "Women Schemes State Resource Centre for Women",
+    "benefits": [
+      "60:40 (Centre : State)",
+      "Research Study on Child Sex ratio (PDF 588 KB)",
+      "Name — Email — Mobile",
+      "Dr. Puneet Kaur Grewal (State Project Coordinator) — spcwcdhry[at]gmail[dot]com — 8968068092",
+      "Dr. Promila Kanwar (Specialist Gender) — sgwcdhry[at]gmail[dot]com — 7888849664",
+      "Ms. Sanchita Sharma (Specialist Training) — stwcdhry[at]gmail[dot]com — 7888554232",
+      "Mr. Nitesh Sharma (Assistant Training & Documentation) — assistantwcd.pkl[at]gmail[dot]com — 7015755719"
+    ],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women",
+    "sources": [
+      "Haryana WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women"
+    ]
+  },
+  {
+    "id": "haryana-click-to-view",
+    "title": "Click to view",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Safety & Legal Aid",
+      "Haryana",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Haryana",
+    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
+    "summary": "Women Schemes Compensation Scheme for Women Victims/survivors of sexual assault/other crimes -2018",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -636,12 +669,12 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/onestop-centre",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/compensation-scheme-for-women-victims-survivors-of-sexual-assault-other-crimes-2018",
     "sources": [
       "Haryana WCD Portal"
     ],
     "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/onestop-centre"
+      "https://wcdhry.gov.in/schemes-for-women/compensation-scheme-for-women-victims-survivors-of-sexual-assault-other-crimes-2018"
     ]
   },
   {
@@ -682,17 +715,24 @@
     "title": "Click to view",
     "type": "Scheme",
     "target_gender": "Open to All (Includes Women)",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
+    "category": "Safety, Legal & Protection",
+    "subcategories": [
+      "Financial Assistance & Welfare",
+      "Health, Maternity & Nutrition"
+    ],
     "tags": [
+      "Women Empowerment",
+      "STEM & Technical",
+      "Marriage Assistance",
       "Safety & Legal Aid",
+      "Health & Nutrition",
       "Haryana",
       "State WCD"
     ],
     "level": "State",
     "state": "Haryana",
     "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
-    "summary": "Women Schemes Compensation Scheme for Women Victims/survivors of sexual assault/other crimes -2018",
+    "summary": "Women Schemes Protection Against Domestic Violence",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -702,12 +742,48 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/compensation-scheme-for-women-victims-survivors-of-sexual-assault-other-crimes-2018",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/protection-against-domestic-violence",
     "sources": [
       "Haryana WCD Portal"
     ],
     "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/compensation-scheme-for-women-victims-survivors-of-sexual-assault-other-crimes-2018"
+      "https://wcdhry.gov.in/schemes-for-women/protection-against-domestic-violence"
+    ]
+  },
+  {
+    "id": "haryana-click-to-view",
+    "title": "Click to view",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Safety, Legal & Protection",
+    "subcategories": [
+      "Health, Maternity & Nutrition"
+    ],
+    "tags": [
+      "Safety & Legal Aid",
+      "Health & Nutrition",
+      "Haryana",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Haryana",
+    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
+    "summary": "Children Schemes Improving Infant & Young Child feeding",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/improving-infant-young-child-feeding",
+    "sources": [
+      "Haryana WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcdhry.gov.in/schemes-for-women/improving-infant-young-child-feeding"
     ]
   },
   {
@@ -769,118 +845,6 @@
     "title": "Click to view",
     "type": "Scheme",
     "target_gender": "Open to All (Includes Women)",
-    "category": "Safety, Legal & Protection",
-    "subcategories": [
-      "Health, Maternity & Nutrition"
-    ],
-    "tags": [
-      "Safety & Legal Aid",
-      "Health & Nutrition",
-      "Haryana",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Haryana",
-    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
-    "summary": "Children Schemes Improving Infant & Young Child feeding",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/improving-infant-young-child-feeding",
-    "sources": [
-      "Haryana WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/improving-infant-young-child-feeding"
-    ]
-  },
-  {
-    "id": "haryana-click-to-view",
-    "title": "Click to view",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Safety, Legal & Protection",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Health, Maternity & Nutrition"
-    ],
-    "tags": [
-      "Women Empowerment",
-      "STEM & Technical",
-      "Marriage Assistance",
-      "Safety & Legal Aid",
-      "Health & Nutrition",
-      "Haryana",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Haryana",
-    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
-    "summary": "Women Schemes Protection Against Domestic Violence",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/protection-against-domestic-violence",
-    "sources": [
-      "Haryana WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/protection-against-domestic-violence"
-    ]
-  },
-  {
-    "id": "haryana-click-to-view",
-    "title": "Click to view",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Skill Development & Training",
-    "subcategories": [],
-    "tags": [
-      "Women Empowerment",
-      "Skill Training",
-      "Merit Based",
-      "Rural Women",
-      "Haryana",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Haryana",
-    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
-    "summary": "Women Schemes State Level Award for women",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/state-level-award-for-women",
-    "sources": [
-      "Haryana WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/state-level-award-for-women"
-    ]
-  },
-  {
-    "id": "haryana-click-to-view",
-    "title": "Click to view",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
     "category": "Health, Maternity & Nutrition",
     "subcategories": [
       "Financial Assistance & Welfare",
@@ -930,20 +894,63 @@
     ]
   },
   {
-    "id": "delhi-branches-services-schemes",
-    "title": "Branches/Services/Schemes",
+    "id": "haryana-click-to-view",
+    "title": "Click to view",
     "type": "Scheme",
     "target_gender": "Open to All (Includes Women)",
-    "category": "Financial Assistance & Welfare",
+    "category": "Skill Development & Training",
     "subcategories": [],
     "tags": [
+      "Women Empowerment",
+      "Skill Training",
+      "Merit Based",
+      "Rural Women",
+      "Haryana",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Haryana",
+    "ministry_or_provider": "Women & Child Development Dept., Govt. of Haryana",
+    "summary": "Women Schemes State Level Award for women",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/state-level-award-for-women",
+    "sources": [
+      "Haryana WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcdhry.gov.in/schemes-for-women/state-level-award-for-women"
+    ]
+  },
+  {
+    "id": "delhi-scheme-of-financial-assistance-to-widows-pension-to-widows",
+    "title": "Scheme of Financial Assistance to Widows ( Pension to Widows )",
+    "type": "Scheme",
+    "target_gender": "Women & Girls Only",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [
+      "Social Security & Pension"
+    ],
+    "tags": [
+      "STEM & Technical",
+      "Widow & Destitute",
+      "Financial Aid / DBT",
+      "Marriage Assistance",
+      "Pension & Insurance",
       "Delhi",
       "State WCD"
     ],
     "level": "State",
     "state": "Delhi",
     "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
-    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
+    "summary": "Know Your Pension Detail Department of WCD, Delhi Government is implementing various Financial Assistance Schemes of Govt. of India and Govt. of Delhi for the benefit of different sections through Financial Assistance Cell.",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -953,12 +960,48 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/services",
+    "official_url": "https://wcd.delhi.gov.in/wcd/delhi-pension-scheme-women-distress-widows-divorced-separated-destitute-abandoned-women",
     "sources": [
       "Delhi WCD Portal"
     ],
     "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/services"
+      "https://wcd.delhi.gov.in/wcd/delhi-pension-scheme-women-distress-widows-divorced-separated-destitute-abandoned-women"
+    ]
+  },
+  {
+    "id": "delhi-delhi-grants-rules-vac-gia",
+    "title": "Delhi Grants Rules / VAC / GIA",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [
+      "Entrepreneurship & Employment",
+      "Skill Development & Training"
+    ],
+    "tags": [
+      "Skill Training",
+      "Delhi",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Delhi",
+    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
+    "summary": "Voluntary Organisation for women and child View Support Training and Employment for Women View",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcd.delhi.gov.in/wcd/delhi-grants-rules-vac-gia",
+    "sources": [
+      "Delhi WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcd.delhi.gov.in/wcd/delhi-grants-rules-vac-gia"
     ]
   },
   {
@@ -1003,24 +1046,20 @@
     ]
   },
   {
-    "id": "delhi-delhi-grants-rules-vac-gia",
-    "title": "Delhi Grants Rules / VAC / GIA",
+    "id": "delhi-branches-services-schemes",
+    "title": "Branches/Services/Schemes",
     "type": "Scheme",
     "target_gender": "Open to All (Includes Women)",
     "category": "Financial Assistance & Welfare",
-    "subcategories": [
-      "Entrepreneurship & Employment",
-      "Skill Development & Training"
-    ],
+    "subcategories": [],
     "tags": [
-      "Skill Training",
       "Delhi",
       "State WCD"
     ],
     "level": "State",
     "state": "Delhi",
     "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
-    "summary": "Voluntary Organisation for women and child View Support Training and Employment for Women View",
+    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -1030,12 +1069,12 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/delhi-grants-rules-vac-gia",
+    "official_url": "https://wcd.delhi.gov.in/wcd/services",
     "sources": [
       "Delhi WCD Portal"
     ],
     "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/delhi-grants-rules-vac-gia"
+      "https://wcd.delhi.gov.in/wcd/services"
     ]
   },
   {
@@ -1074,174 +1113,6 @@
     ],
     "source_urls": [
       "https://wcd.delhi.gov.in/wcd/saksham-aw-services-scheme-icds-branch"
-    ]
-  },
-  {
-    "id": "delhi-scheme-of-financial-assistance-to-widows-pension-to-widows",
-    "title": "Scheme of Financial Assistance to Widows ( Pension to Widows )",
-    "type": "Scheme",
-    "target_gender": "Women & Girls Only",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [
-      "Social Security & Pension"
-    ],
-    "tags": [
-      "STEM & Technical",
-      "Widow & Destitute",
-      "Financial Aid / DBT",
-      "Marriage Assistance",
-      "Pension & Insurance",
-      "Delhi",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Delhi",
-    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
-    "summary": "Know Your Pension Detail Department of WCD, Delhi Government is implementing various Financial Assistance Schemes of Govt. of India and Govt. of Delhi for the benefit of different sections through Financial Assistance Cell.",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/delhi-pension-scheme-women-distress-widows-divorced-separated-destitute-abandoned-women",
-    "sources": [
-      "Delhi WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/delhi-pension-scheme-women-distress-widows-divorced-separated-destitute-abandoned-women"
-    ]
-  },
-  {
-    "id": "delhi-grant-in-aid-schemes",
-    "title": "Grant In Aid Schemes",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Financial Aid / DBT",
-      "Delhi",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Delhi",
-    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
-    "summary": "Under the scheme financial assistance is extended to various agencies for undertaking those activities for the welfare and development of women and children which are not covered under any programme of the Department. To encourage innovative projects in the field of women and child development. Implementing Agencies Voluntary Organizations/Institutions, Universities, Research Institutes, including those set up and funded by Central Government/Sta",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/grant-aid-schemes-0",
-    "sources": [
-      "Delhi WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/grant-aid-schemes-0"
-    ]
-  },
-  {
-    "id": "delhi-view",
-    "title": "View",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Delhi",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Delhi",
-    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
-    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/gazette-notification-delhi-lakhpati-bitiya-scheme",
-    "sources": [
-      "Delhi WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/gazette-notification-delhi-lakhpati-bitiya-scheme"
-    ]
-  },
-  {
-    "id": "delhi-view",
-    "title": "View",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Delhi",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Delhi",
-    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
-    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/notification-delhi-pension-scheme-women-distress",
-    "sources": [
-      "Delhi WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/notification-delhi-pension-scheme-women-distress"
-    ]
-  },
-  {
-    "id": "delhi-view",
-    "title": "View",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Delhi",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Delhi",
-    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
-    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/required-documents-widow-pension-during-apply-e-district-portal",
-    "sources": [
-      "Delhi WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/required-documents-widow-pension-during-apply-e-district-portal"
     ]
   },
   {
@@ -1339,12 +1210,109 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/flowchart-delhi-pension-scheme-women-distress-widow-pension-scheme-0",
+    "official_url": "https://wcd.delhi.gov.in/wcd/notification-delhi-pension-scheme-women-distress",
     "sources": [
       "Delhi WCD Portal"
     ],
     "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/flowchart-delhi-pension-scheme-women-distress-widow-pension-scheme-0"
+      "https://wcd.delhi.gov.in/wcd/notification-delhi-pension-scheme-women-distress"
+    ]
+  },
+  {
+    "id": "delhi-view",
+    "title": "View",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Delhi",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Delhi",
+    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
+    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcd.delhi.gov.in/wcd/gazette-notification-delhi-lakhpati-bitiya-scheme",
+    "sources": [
+      "Delhi WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcd.delhi.gov.in/wcd/gazette-notification-delhi-lakhpati-bitiya-scheme"
+    ]
+  },
+  {
+    "id": "delhi-grant-in-aid-schemes",
+    "title": "Grant In Aid Schemes",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Financial Aid / DBT",
+      "Delhi",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Delhi",
+    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
+    "summary": "Under the scheme financial assistance is extended to various agencies for undertaking those activities for the welfare and development of women and children which are not covered under any programme of the Department. To encourage innovative projects in the field of women and child development. Implementing Agencies Voluntary Organizations/Institutions, Universities, Research Institutes, including those set up and funded by Central Government/Sta",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcd.delhi.gov.in/wcd/grant-aid-schemes-0",
+    "sources": [
+      "Delhi WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcd.delhi.gov.in/wcd/grant-aid-schemes-0"
+    ]
+  },
+  {
+    "id": "delhi-view",
+    "title": "View",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Delhi",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Delhi",
+    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
+    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcd.delhi.gov.in/wcd/required-documents-widow-pension-during-apply-e-district-portal",
+    "sources": [
+      "Delhi WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcd.delhi.gov.in/wcd/required-documents-widow-pension-during-apply-e-district-portal"
     ]
   },
   {
@@ -1377,6 +1345,102 @@
     ],
     "source_urls": [
       "https://wcd.delhi.gov.in/wcd/faq-delhi-pension-scheme-women-distress-widow-pension-scheme"
+    ]
+  },
+  {
+    "id": "delhi-view",
+    "title": "View",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Delhi",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Delhi",
+    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
+    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcd.delhi.gov.in/wcd/flowchart-widow-daughter-marriage-wdm-scheme",
+    "sources": [
+      "Delhi WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcd.delhi.gov.in/wcd/flowchart-widow-daughter-marriage-wdm-scheme"
+    ]
+  },
+  {
+    "id": "delhi-view",
+    "title": "View",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Delhi",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Delhi",
+    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
+    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcd.delhi.gov.in/wcd/self-declaration-format-scheme-widow-daughter-marriage-wdm-scheme",
+    "sources": [
+      "Delhi WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcd.delhi.gov.in/wcd/self-declaration-format-scheme-widow-daughter-marriage-wdm-scheme"
+    ]
+  },
+  {
+    "id": "delhi-view",
+    "title": "View",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Delhi",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Delhi",
+    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
+    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcd.delhi.gov.in/wcd/flowchart-delhi-pension-scheme-women-distress-widow-pension-scheme-0",
+    "sources": [
+      "Delhi WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcd.delhi.gov.in/wcd/flowchart-delhi-pension-scheme-women-distress-widow-pension-scheme-0"
     ]
   },
   {
@@ -1437,108 +1501,12 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/self-declaration-format-scheme-widow-daughter-marriage-wdm-scheme",
-    "sources": [
-      "Delhi WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/self-declaration-format-scheme-widow-daughter-marriage-wdm-scheme"
-    ]
-  },
-  {
-    "id": "delhi-view",
-    "title": "View",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Delhi",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Delhi",
-    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
-    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/flowchart-widow-daughter-marriage-wdm-scheme",
-    "sources": [
-      "Delhi WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/flowchart-widow-daughter-marriage-wdm-scheme"
-    ]
-  },
-  {
-    "id": "delhi-view",
-    "title": "View",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Delhi",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Delhi",
-    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
-    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
     "official_url": "https://wcd.delhi.gov.in/wcd/faq-widow-daughter-marriage-wdm-scheme",
     "sources": [
       "Delhi WCD Portal"
     ],
     "source_urls": [
       "https://wcd.delhi.gov.in/wcd/faq-widow-daughter-marriage-wdm-scheme"
-    ]
-  },
-  {
-    "id": "delhi-view",
-    "title": "View",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Delhi",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Delhi",
-    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
-    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcd.delhi.gov.in/wcd/amendment-notification-widow-daughter-marriage-wdm-scheme",
-    "sources": [
-      "Delhi WCD Portal"
-    ],
-    "source_urls": [
-      "https://wcd.delhi.gov.in/wcd/amendment-notification-widow-daughter-marriage-wdm-scheme"
     ]
   },
   {
@@ -1573,6 +1541,38 @@
     ],
     "source_urls": [
       "https://wcd.delhi.gov.in/wcd/gazette-notification-using-adhaar-delhi-pension-scheme-women-distress-and-scheme-financial"
+    ]
+  },
+  {
+    "id": "delhi-view",
+    "title": "View",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Delhi",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Delhi",
+    "ministry_or_provider": "Dept. of Women & Child Development, Govt. of NCT of Delhi",
+    "summary": "Department of Women and Child Development Maharana Pratap ISBT Building, Kashmere Gate, Delhi - 110006 +91-11-23070378, +91-11-23380513",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Dept. of Women & Child Development, Govt. of NCT of Delhi portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://wcd.delhi.gov.in/wcd/amendment-notification-widow-daughter-marriage-wdm-scheme",
+    "sources": [
+      "Delhi WCD Portal"
+    ],
+    "source_urls": [
+      "https://wcd.delhi.gov.in/wcd/amendment-notification-widow-daughter-marriage-wdm-scheme"
     ]
   },
   {
@@ -1614,24 +1614,30 @@
     ]
   },
   {
-    "id": "tamil-nadu-beti-bachao-beti-padhao",
-    "title": "Beti Bachao Beti Padhao",
+    "id": "tamil-nadu-woman-welfare",
+    "title": "Woman welfare",
     "type": "Scheme",
     "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
+    "category": "Financial Assistance & Welfare",
     "subcategories": [
-      "Housing, Agriculture & Rural"
+      "Education & Scholarships"
     ],
     "tags": [
-      "Girl Child",
+      "Higher Education",
       "School Education",
+      "STEM & Technical",
+      "Widow & Destitute",
+      "SC / ST / OBC / Minority",
+      "Low Income / BPL / EWS",
+      "Financial Aid / DBT",
+      "Marriage Assistance",
       "Tamil Nadu",
       "State WCD"
     ],
     "level": "State",
     "state": "Tamil Nadu",
     "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "The BBBP Scheme was launched on 22 nd January, 2015 at Panipat, Haryana State by Hon’ble Prime Minister to protect the interest of the girl children and ensure their education. Ministry of Women and Child Development is the Nodal Ministry for implementing the Scheme. The census 2011, reveals the extensive and significant decline in Child Sex ratio ( CSR) recording an all- time low of 918 girls for every 1000 boys. 13 out of 35 states and UTs have",
+    "summary": "Free Travel for Women in Government Buses Free travel facilities have been provided for all women including working women, Transgender and girls who are pursuing higher education in ordinary fare city buses operated under the control of the Tamil Nadu State Transport Corporation since 2021.",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -1641,12 +1647,12 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisationschild-welfare/beti-bachao-beti-padhao",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisations/women-welfare",
     "sources": [
       "Tamil Nadu WCD Portal"
     ],
     "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/specilisationschild-welfare/beti-bachao-beti-padhao"
+      "https://tnsocialwelfare.tn.gov.in/en/specilisations/women-welfare"
     ]
   },
   {
@@ -1720,48 +1726,6 @@
     ]
   },
   {
-    "id": "tamil-nadu-woman-welfare",
-    "title": "Woman welfare",
-    "type": "Scheme",
-    "target_gender": "Women & Girls Only",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [
-      "Education & Scholarships"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "STEM & Technical",
-      "Widow & Destitute",
-      "SC / ST / OBC / Minority",
-      "Low Income / BPL / EWS",
-      "Financial Aid / DBT",
-      "Marriage Assistance",
-      "Tamil Nadu",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Tamil Nadu",
-    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "Free Travel for Women in Government Buses Free travel facilities have been provided for all women including working women, Transgender and girls who are pursuing higher education in ordinary fare city buses operated under the control of the Tamil Nadu State Transport Corporation since 2021.",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisations/women-welfare",
-    "sources": [
-      "Tamil Nadu WCD Portal"
-    ],
-    "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/specilisations/women-welfare"
-    ]
-  },
-  {
     "id": "tamil-nadu-pudhumai-penn",
     "title": "PUDHUMAI PENN",
     "type": "Scheme",
@@ -1801,20 +1765,24 @@
     ]
   },
   {
-    "id": "tamil-nadu-free-travel-for-women-in-government-buses",
-    "title": "Free travel for women in Government Buses",
+    "id": "tamil-nadu-beti-bachao-beti-padhao",
+    "title": "Beti Bachao Beti Padhao",
     "type": "Scheme",
     "target_gender": "Women & Girls Only",
-    "category": "Entrepreneurship & Employment",
-    "subcategories": [],
+    "category": "Education & Scholarships",
+    "subcategories": [
+      "Housing, Agriculture & Rural"
+    ],
     "tags": [
+      "Girl Child",
+      "School Education",
       "Tamil Nadu",
       "State WCD"
     ],
     "level": "State",
     "state": "Tamil Nadu",
     "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "Free travel facilities have been provided for all women including working women, Transgender and girls who are pursuing higher education in ordinary fare city buses operated under the control of the Tamil Nadu State Transport Corporation since 2021.",
+    "summary": "The BBBP Scheme was launched on 22 nd January, 2015 at Panipat, Haryana State by Hon’ble Prime Minister to protect the interest of the girl children and ensure their education. Ministry of Women and Child Development is the Nodal Ministry for implementing the Scheme. The census 2011, reveals the extensive and significant decline in Child Sex ratio ( CSR) recording an all- time low of 918 girls for every 1000 boys. 13 out of 35 states and UTs have",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -1824,12 +1792,12 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisationswomen-welfare/free-travel-for-women-in-government-buses",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisationschild-welfare/beti-bachao-beti-padhao",
     "sources": [
       "Tamil Nadu WCD Portal"
     ],
     "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/specilisationswomen-welfare/free-travel-for-women-in-government-buses"
+      "https://tnsocialwelfare.tn.gov.in/en/specilisationschild-welfare/beti-bachao-beti-padhao"
     ]
   },
   {
@@ -1916,22 +1884,20 @@
     ]
   },
   {
-    "id": "tamil-nadu-family-counseling-centre",
-    "title": "Family Counseling Centre",
+    "id": "tamil-nadu-free-travel-for-women-in-government-buses",
+    "title": "Free travel for women in Government Buses",
     "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Financial Assistance & Welfare",
+    "target_gender": "Women & Girls Only",
+    "category": "Entrepreneurship & Employment",
     "subcategories": [],
     "tags": [
-      "Financial Aid / DBT",
-      "Safety & Legal Aid",
       "Tamil Nadu",
       "State WCD"
     ],
     "level": "State",
     "state": "Tamil Nadu",
     "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "The Women, children and family members especially who are the victims of domestic violence are provided counseling, referral and rehabilitative services through concerned departments with help of two qualified counselors in each of 5 family counseling centres run by Non Governmental Organisations in Chennai, Thiruvarur, Villupuram, Theni and Sivaga",
+    "summary": "Free travel facilities have been provided for all women including working women, Transgender and girls who are pursuing higher education in ordinary fare city buses operated under the control of the Tamil Nadu State Transport Corporation since 2021.",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -1941,12 +1907,12 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisationsstate-resource-centre-for-women/family-counseling-centre",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisationswomen-welfare/free-travel-for-women-in-government-buses",
     "sources": [
       "Tamil Nadu WCD Portal"
     ],
     "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/specilisationsstate-resource-centre-for-women/family-counseling-centre"
+      "https://tnsocialwelfare.tn.gov.in/en/specilisationswomen-welfare/free-travel-for-women-in-government-buses"
     ]
   },
   {
@@ -2001,20 +1967,22 @@
     ]
   },
   {
-    "id": "tamil-nadu-state-awards",
-    "title": "State Awards",
+    "id": "tamil-nadu-family-counseling-centre",
+    "title": "Family Counseling Centre",
     "type": "Scheme",
     "target_gender": "Open to All (Includes Women)",
     "category": "Financial Assistance & Welfare",
     "subcategories": [],
     "tags": [
+      "Financial Aid / DBT",
+      "Safety & Legal Aid",
       "Tamil Nadu",
       "State WCD"
     ],
     "level": "State",
     "state": "Tamil Nadu",
     "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "The Avvaiyar Award is given to one eminent woman who has rendered excellent service in any one field such as Social Reform, Women Development, Communal harmony, Service for Language, etc., on the International Women’s Day which is being celebrated on March 8th, every year. Best Institution and Best Social Worker Award",
+    "summary": "The Women, children and family members especially who are the victims of domestic violence are provided counseling, referral and rehabilitative services through concerned departments with help of two qualified counselors in each of 5 family counseling centres run by Non Governmental Organisations in Chennai, Thiruvarur, Villupuram, Theni and Sivaga",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -2024,12 +1992,44 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisationswomen-welfare/state-awards",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisationsstate-resource-centre-for-women/family-counseling-centre",
     "sources": [
       "Tamil Nadu WCD Portal"
     ],
     "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/specilisationswomen-welfare/state-awards"
+      "https://tnsocialwelfare.tn.gov.in/en/specilisationsstate-resource-centre-for-women/family-counseling-centre"
+    ]
+  },
+  {
+    "id": "tamil-nadu-women-industrial-cooperative-societies",
+    "title": "Women Industrial Cooperative Societies",
+    "type": "Scheme",
+    "target_gender": "Women & Girls Only",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Tamil Nadu",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Tamil Nadu",
+    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
+    "summary": "To avail benefit under this scheme, the annual income of the family should not exceed Rs.1,20,000.",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisationsspecial-programme-sectionwomen-industrial-cooperative-societies/women-industrial",
+    "sources": [
+      "Tamil Nadu WCD Portal"
+    ],
+    "source_urls": [
+      "https://tnsocialwelfare.tn.gov.in/en/specilisationsspecial-programme-sectionwomen-industrial-cooperative-societies/women-industrial"
     ]
   },
   {
@@ -2063,38 +2063,6 @@
     ],
     "source_urls": [
       "https://tnsocialwelfare.tn.gov.in/en/specilisationswomen-welfare/gender-budget"
-    ]
-  },
-  {
-    "id": "tamil-nadu-women-industrial-cooperative-societies",
-    "title": "Women Industrial Cooperative Societies",
-    "type": "Scheme",
-    "target_gender": "Women & Girls Only",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Tamil Nadu",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Tamil Nadu",
-    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "To avail benefit under this scheme, the annual income of the family should not exceed Rs.1,20,000.",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisationsspecial-programme-sectionwomen-industrial-cooperative-societies/women-industrial",
-    "sources": [
-      "Tamil Nadu WCD Portal"
-    ],
-    "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/specilisationsspecial-programme-sectionwomen-industrial-cooperative-societies/women-industrial"
     ]
   },
   {
@@ -2132,6 +2100,38 @@
     ]
   },
   {
+    "id": "tamil-nadu-state-awards",
+    "title": "State Awards",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Tamil Nadu",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Tamil Nadu",
+    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
+    "summary": "The Avvaiyar Award is given to one eminent woman who has rendered excellent service in any one field such as Social Reform, Women Development, Communal harmony, Service for Language, etc., on the International Women’s Day which is being celebrated on March 8th, every year. Best Institution and Best Social Worker Award",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/specilisationswomen-welfare/state-awards",
+    "sources": [
+      "Tamil Nadu WCD Portal"
+    ],
+    "source_urls": [
+      "https://tnsocialwelfare.tn.gov.in/en/specilisationswomen-welfare/state-awards"
+    ]
+  },
+  {
     "id": "tamil-nadu-women-helpline-scheme-181",
     "title": "WOMEN HELPLINE SCHEME - 181",
     "type": "Scheme",
@@ -2166,82 +2166,6 @@
     ]
   },
   {
-    "id": "tamil-nadu-one-stop-crisis-centre",
-    "title": "One-stop-crisis-centre",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Safety, Legal & Protection",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "STEM & Technical",
-      "Financial Aid / DBT",
-      "Safety & Legal Aid",
-      "Tamil Nadu",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Tamil Nadu",
-    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "The Government of India has proposed a Special Scheme named “SAKHI”, which is a One Stop Crisis Centre (OSCC), intended to support women affected by violence, in private and public spaces, within the family, community and at the workplace. Women facing physical, sexual, emotional, psychological and economic abuse, irrespective of age, class, caste, The objectives of the Scheme are to provide integrated support and assistance to women affected by ",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/state-resource-centre-for-women/one-stop-crisis-centre",
-    "sources": [
-      "Tamil Nadu WCD Portal"
-    ],
-    "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/state-resource-centre-for-women/one-stop-crisis-centre"
-    ]
-  },
-  {
-    "id": "tamil-nadu-prohibition-of-child-marriage-act",
-    "title": "Prohibition of Child Marriage Act",
-    "type": "Scheme",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Skill Development & Training",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Safety, Legal & Protection"
-    ],
-    "tags": [
-      "Girl Child",
-      "Skill Training",
-      "Marriage Assistance",
-      "Rural Women",
-      "Tamil Nadu",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Tamil Nadu",
-    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "THE PROHIBITION OF CHILD MARRIAGE ACT 2006 Child marriage, according to the Indian law, is a marriage where either the woman is below age 18 or the man is below age 21. Most child marriages involve underage women, many of whom are in poor socio-economic conditions & lack of awareness.",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/social-legislations/prohibition-of-child-marriage-act",
-    "sources": [
-      "Tamil Nadu WCD Portal"
-    ],
-    "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/social-legislations/prohibition-of-child-marriage-act"
-    ]
-  },
-  {
     "id": "tamil-nadu-protection-of-women-s-from-dv-act",
     "title": "Protection of women’s from DV ACT",
     "type": "Scheme",
@@ -2272,78 +2196,6 @@
     ],
     "source_urls": [
       "https://tnsocialwelfare.tn.gov.in/en/social-legislations/protection-of-womens-from-domestic-violence-act"
-    ]
-  },
-  {
-    "id": "tamil-nadu-working-women-hostels",
-    "title": "WORKING WOMEN HOSTELS",
-    "type": "Scheme",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Entrepreneurship & Employment",
-      "Housing, Agriculture & Rural"
-    ],
-    "tags": [
-      "STEM & Technical",
-      "Financial Aid / DBT",
-      "Tamil Nadu",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Tamil Nadu",
-    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "Opening up of new avenues of employment in urban areas has motivated many young women to take up employment away from their homes to cities. Due to the rise in prices and high rentals, the cost of living has gone up. Girls from poor and middle class families find it difficult to manage financially in their new places of employment with the meagre i Land to be identified and handed over to Tamil Nadu Working Women Hostel Corporation Ltd for develo",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/state-resource-centre-for-women/working-women-hostels",
-    "sources": [
-      "Tamil Nadu WCD Portal"
-    ],
-    "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/state-resource-centre-for-women/working-women-hostels"
-    ]
-  },
-  {
-    "id": "tamil-nadu-hostels-and-homes-for-women-and-children-regulation-act",
-    "title": "Hostels and Homes for Women and Children (Regulation) Act",
-    "type": "Scheme",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Housing, Agriculture & Rural"
-    ],
-    "tags": [
-      "Women Empowerment",
-      "Tamil Nadu",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Tamil Nadu",
-    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "As Women and Children belong to vulnerable section of Society, it is very vital that appropriate care and protection should be providedin the homes, hostels for women and children. They should be protected from any form of abuse and they should be provided with an conducive environment equivalent to their own home.The Rights of women and children n As per the Section 4 of above said act, no working women hostel and homes should function without l",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/social-legislations/hostels-and-homes-for-women-and-children-regulation-act",
-    "sources": [
-      "Tamil Nadu WCD Portal"
-    ],
-    "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/social-legislations/hostels-and-homes-for-women-and-children-regulation-act"
     ]
   },
   {
@@ -2384,20 +2236,25 @@
     ]
   },
   {
-    "id": "tamil-nadu-tamil-nadu-state-policy-for-women-2024-tamil",
-    "title": "Tamil Nadu State Policy for Women 2024 (Tamil)",
+    "id": "tamil-nadu-working-women-hostels",
+    "title": "WORKING WOMEN HOSTELS",
     "type": "Scheme",
     "target_gender": "Women & Girls Only",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
+    "category": "Education & Scholarships",
+    "subcategories": [
+      "Entrepreneurship & Employment",
+      "Housing, Agriculture & Rural"
+    ],
     "tags": [
+      "STEM & Technical",
+      "Financial Aid / DBT",
       "Tamil Nadu",
       "State WCD"
     ],
     "level": "State",
     "state": "Tamil Nadu",
     "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "Tamil Nadu State Policy for Women 2024 (Tamil) Click here to view the document",
+    "summary": "Opening up of new avenues of employment in urban areas has motivated many young women to take up employment away from their homes to cities. Due to the rise in prices and high rentals, the cost of living has gone up. Girls from poor and middle class families find it difficult to manage financially in their new places of employment with the meagre i Land to be identified and handed over to Tamil Nadu Working Women Hostel Corporation Ltd for develo",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -2407,61 +2264,34 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/tamil-nadu-state-policy-for-women-2024-tamil",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/state-resource-centre-for-women/working-women-hostels",
     "sources": [
       "Tamil Nadu WCD Portal"
     ],
     "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/tamil-nadu-state-policy-for-women-2024-tamil"
+      "https://tnsocialwelfare.tn.gov.in/en/state-resource-centre-for-women/working-women-hostels"
     ]
   },
   {
-    "id": "tamil-nadu-tamil-nadu-state-policy-for-women-2024-english",
-    "title": "Tamil Nadu State Policy for Women 2024 (English)",
+    "id": "tamil-nadu-one-stop-crisis-centre",
+    "title": "One-stop-crisis-centre",
     "type": "Scheme",
-    "target_gender": "Women & Girls Only",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Tamil Nadu",
-      "State WCD"
-    ],
-    "level": "State",
-    "state": "Tamil Nadu",
-    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "Tamil Nadu State Policy for Women 2024 (English) Click here to view the document",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/tamil-nadu-state-policy-for-women-2024-english",
-    "sources": [
-      "Tamil Nadu WCD Portal"
-    ],
-    "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/tamil-nadu-state-policy-for-women-2024-english"
-    ]
-  },
-  {
-    "id": "tamil-nadu-sexual-harassments-of-women-at-work-place-rules",
-    "title": "Sexual Harassments of women at work place Rules",
-    "type": "Scheme",
-    "target_gender": "Women & Girls Only",
+    "target_gender": "Open to All (Includes Women)",
     "category": "Safety, Legal & Protection",
-    "subcategories": [],
+    "subcategories": [
+      "Financial Assistance & Welfare"
+    ],
     "tags": [
+      "STEM & Technical",
+      "Financial Aid / DBT",
+      "Safety & Legal Aid",
       "Tamil Nadu",
       "State WCD"
     ],
     "level": "State",
     "state": "Tamil Nadu",
     "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
-    "summary": "Sexual Harassments of women at work place Rules November 18, 2022 Documents Sexual Harassments of women at work place Rules Format: PDF Size: 4.28 MB Language: Hindi",
+    "summary": "The Government of India has proposed a Special Scheme named “SAKHI”, which is a One Stop Crisis Centre (OSCC), intended to support women affected by violence, in private and public spaces, within the family, community and at the workplace. Women facing physical, sexual, emotional, psychological and economic abuse, irrespective of age, class, caste, The objectives of the Scheme are to provide integrated support and assistance to women affected by ",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
@@ -2471,12 +2301,12 @@
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://tnsocialwelfare.tn.gov.in/en/sexual-harassments-of-women-at-work-place-rules",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/state-resource-centre-for-women/one-stop-crisis-centre",
     "sources": [
       "Tamil Nadu WCD Portal"
     ],
     "source_urls": [
-      "https://tnsocialwelfare.tn.gov.in/en/sexual-harassments-of-women-at-work-place-rules"
+      "https://tnsocialwelfare.tn.gov.in/en/state-resource-centre-for-women/one-stop-crisis-centre"
     ]
   },
   {
@@ -2521,6 +2351,176 @@
     ],
     "source_urls": [
       "https://tnsocialwelfare.tn.gov.in/en/social-legislations/sexual-harassments-of-women-at-work-place-act"
+    ]
+  },
+  {
+    "id": "tamil-nadu-prohibition-of-child-marriage-act",
+    "title": "Prohibition of Child Marriage Act",
+    "type": "Scheme",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Skill Development & Training",
+    "subcategories": [
+      "Financial Assistance & Welfare",
+      "Safety, Legal & Protection"
+    ],
+    "tags": [
+      "Girl Child",
+      "Skill Training",
+      "Marriage Assistance",
+      "Rural Women",
+      "Tamil Nadu",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Tamil Nadu",
+    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
+    "summary": "THE PROHIBITION OF CHILD MARRIAGE ACT 2006 Child marriage, according to the Indian law, is a marriage where either the woman is below age 18 or the man is below age 21. Most child marriages involve underage women, many of whom are in poor socio-economic conditions & lack of awareness.",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/social-legislations/prohibition-of-child-marriage-act",
+    "sources": [
+      "Tamil Nadu WCD Portal"
+    ],
+    "source_urls": [
+      "https://tnsocialwelfare.tn.gov.in/en/social-legislations/prohibition-of-child-marriage-act"
+    ]
+  },
+  {
+    "id": "tamil-nadu-hostels-and-homes-for-women-and-children-regulation-act",
+    "title": "Hostels and Homes for Women and Children (Regulation) Act",
+    "type": "Scheme",
+    "target_gender": "Women & Girls Only",
+    "category": "Education & Scholarships",
+    "subcategories": [
+      "Housing, Agriculture & Rural"
+    ],
+    "tags": [
+      "Women Empowerment",
+      "Tamil Nadu",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Tamil Nadu",
+    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
+    "summary": "As Women and Children belong to vulnerable section of Society, it is very vital that appropriate care and protection should be providedin the homes, hostels for women and children. They should be protected from any form of abuse and they should be provided with an conducive environment equivalent to their own home.The Rights of women and children n As per the Section 4 of above said act, no working women hostel and homes should function without l",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/social-legislations/hostels-and-homes-for-women-and-children-regulation-act",
+    "sources": [
+      "Tamil Nadu WCD Portal"
+    ],
+    "source_urls": [
+      "https://tnsocialwelfare.tn.gov.in/en/social-legislations/hostels-and-homes-for-women-and-children-regulation-act"
+    ]
+  },
+  {
+    "id": "tamil-nadu-tamil-nadu-state-policy-for-women-2024-english",
+    "title": "Tamil Nadu State Policy for Women 2024 (English)",
+    "type": "Scheme",
+    "target_gender": "Women & Girls Only",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Tamil Nadu",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Tamil Nadu",
+    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
+    "summary": "Tamil Nadu State Policy for Women 2024 (English) Click here to view the document",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/tamil-nadu-state-policy-for-women-2024-english",
+    "sources": [
+      "Tamil Nadu WCD Portal"
+    ],
+    "source_urls": [
+      "https://tnsocialwelfare.tn.gov.in/en/tamil-nadu-state-policy-for-women-2024-english"
+    ]
+  },
+  {
+    "id": "tamil-nadu-tamil-nadu-state-policy-for-women-2024-tamil",
+    "title": "Tamil Nadu State Policy for Women 2024 (Tamil)",
+    "type": "Scheme",
+    "target_gender": "Women & Girls Only",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Tamil Nadu",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Tamil Nadu",
+    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
+    "summary": "Tamil Nadu State Policy for Women 2024 (Tamil) Click here to view the document",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/tamil-nadu-state-policy-for-women-2024-tamil",
+    "sources": [
+      "Tamil Nadu WCD Portal"
+    ],
+    "source_urls": [
+      "https://tnsocialwelfare.tn.gov.in/en/tamil-nadu-state-policy-for-women-2024-tamil"
+    ]
+  },
+  {
+    "id": "tamil-nadu-sexual-harassments-of-women-at-work-place-rules",
+    "title": "Sexual Harassments of women at work place Rules",
+    "type": "Scheme",
+    "target_gender": "Women & Girls Only",
+    "category": "Safety, Legal & Protection",
+    "subcategories": [],
+    "tags": [
+      "Tamil Nadu",
+      "State WCD"
+    ],
+    "level": "State",
+    "state": "Tamil Nadu",
+    "ministry_or_provider": "Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu",
+    "summary": "Sexual Harassments of women at work place Rules November 18, 2022 Documents Sexual Harassments of women at work place Rules Format: PDF Size: 4.28 MB Language: Hindi",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Apply through Social Welfare & Women Empowerment Dept., Govt. of Tamil Nadu portal or nearest district WCD office."
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check State Portal",
+    "official_url": "https://tnsocialwelfare.tn.gov.in/en/sexual-harassments-of-women-at-work-place-rules",
+    "sources": [
+      "Tamil Nadu WCD Portal"
+    ],
+    "source_urls": [
+      "https://tnsocialwelfare.tn.gov.in/en/sexual-harassments-of-women-at-work-place-rules"
     ]
   },
   {
@@ -2576,6 +2576,38 @@
     ]
   },
   {
+    "id": "mahila-samman-savings-certificate-mssc",
+    "title": "Mahila Samman Savings Certificate (MSSC)",
+    "type": "Financial / Loan",
+    "target_gender": "Women & Girls Only",
+    "category": "Financial Assistance & Welfare",
+    "subcategories": [],
+    "tags": [
+      "Women Empowerment",
+      "Finance"
+    ],
+    "level": "Central",
+    "state": "All India",
+    "ministry_or_provider": "—",
+    "summary": "MSSC Scheme was launched by the Government of India in Budget 2023 for women and girls in India.",
+    "benefits": [],
+    "eligibility": [],
+    "documents_required": [],
+    "application_process": [
+      "Check official scheme guidelines and apply via https://www.indiapost.gov.in/"
+    ],
+    "application_mode": "Online & Offline",
+    "status": "Ongoing",
+    "deadline": "Ongoing / Check Official Portal",
+    "official_url": "https://www.indiapost.gov.in/",
+    "sources": [
+      "Wikipedia Central Schemes Index"
+    ],
+    "source_urls": [
+      "https://www.indiapost.gov.in/"
+    ]
+  },
+  {
     "id": "pm-matritva-vandana-yojana-pm-maternity-support-scheme",
     "title": "PM Matritva Vandana Yojana (PM Maternity Support Scheme)",
     "type": "Scheme",
@@ -2608,35 +2640,34 @@
     ]
   },
   {
-    "id": "mahila-samman-savings-certificate-mssc",
-    "title": "Mahila Samman Savings Certificate (MSSC)",
+    "id": "sukanya-samridhi-yojana-girl-child-prosperity-scheme",
+    "title": "Sukanya Samridhi Yojana (Girl Child Prosperity Scheme)",
     "type": "Financial / Loan",
     "target_gender": "Women & Girls Only",
     "category": "Financial Assistance & Welfare",
     "subcategories": [],
     "tags": [
-      "Women Empowerment",
-      "Finance"
+      "Girl Child"
     ],
     "level": "Central",
     "state": "All India",
-    "ministry_or_provider": "—",
-    "summary": "MSSC Scheme was launched by the Government of India in Budget 2023 for women and girls in India.",
+    "ministry_or_provider": "MoWCD",
+    "summary": "The scheme under Beti Bachao Beti Padhao primarily ensures equitable share to a girl child in resources and savings of a family in which she is generally discriminated as against a male child. [ 79 ]",
     "benefits": [],
     "eligibility": [],
     "documents_required": [],
     "application_process": [
-      "Check official scheme guidelines and apply via https://www.indiapost.gov.in/"
+      "Check official scheme guidelines and apply via https://www.nsiindia.gov.in/"
     ],
     "application_mode": "Online & Offline",
     "status": "Ongoing",
     "deadline": "Ongoing / Check Official Portal",
-    "official_url": "https://www.indiapost.gov.in/",
+    "official_url": "https://www.nsiindia.gov.in/",
     "sources": [
       "Wikipedia Central Schemes Index"
     ],
     "source_urls": [
-      "https://www.indiapost.gov.in/"
+      "https://www.nsiindia.gov.in/"
     ]
   },
   {
@@ -2737,37 +2768,6 @@
     ],
     "source_urls": [
       "https://pmposhan.education.gov.in/"
-    ]
-  },
-  {
-    "id": "sukanya-samridhi-yojana-girl-child-prosperity-scheme",
-    "title": "Sukanya Samridhi Yojana (Girl Child Prosperity Scheme)",
-    "type": "Financial / Loan",
-    "target_gender": "Women & Girls Only",
-    "category": "Financial Assistance & Welfare",
-    "subcategories": [],
-    "tags": [
-      "Girl Child"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "MoWCD",
-    "summary": "The scheme under Beti Bachao Beti Padhao primarily ensures equitable share to a girl child in resources and savings of a family in which she is generally discriminated as against a male child. [ 79 ]",
-    "benefits": [],
-    "eligibility": [],
-    "documents_required": [],
-    "application_process": [
-      "Check official scheme guidelines and apply via https://www.nsiindia.gov.in/"
-    ],
-    "application_mode": "Online & Offline",
-    "status": "Ongoing",
-    "deadline": "Ongoing / Check Official Portal",
-    "official_url": "https://www.nsiindia.gov.in/",
-    "sources": [
-      "Wikipedia Central Schemes Index"
-    ],
-    "source_urls": [
-      "https://www.nsiindia.gov.in/"
     ]
   },
   {
