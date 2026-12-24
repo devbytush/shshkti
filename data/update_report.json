@@ -1,28 +1,25 @@
 {
-  "checked_at_utc": "2026-12-23T07:55:13.336057+00:00",
+  "checked_at_utc": "2026-12-24T07:57:23.724529+00:00",
   "has_changes": true,
-  "total_existing": 832,
-  "total_staged": 833,
-  "added_count": 3,
-  "updated_count": 7,
+  "total_existing": 833,
+  "total_staged": 828,
+  "added_count": 0,
+  "updated_count": 5,
   "unchanged_count": 823,
-  "removed_count": 2,
-  "added_ids": [
-    "sof-girl-child-scholarship-scheme-gcss-2026-27",
-    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric",
-    "anbu-karangal-scheme-tamil-nadu"
-  ],
+  "removed_count": 5,
+  "added_ids": [],
   "updated_ids": [
-    "sof-international-hindi-olympiad-iho-2026-27",
+    "water-audit-jal-shakti-abhiyan-linkage",
     "women-in-lac-cultivation-a-pathway-to-empowerment-and-sustainable-livelihoods-in-jharkhand",
     "e-medhabruti-scholarship-scheme-technical-and-professional-odisha-2026-27-odisha",
-    "mukhyamantri-kanya-utthan-yojana-bihar-2026-27-bihar",
-    "aicte-yashasvi-young-achievers-scholarship-holistic-academic-skills-venture-initiative-sch",
     "click-to-view-haryana",
     "view-delhi"
   ],
   "removed_ids": [
-    "sof-girl-child-scholarship-scheme-gcss-2025-26",
-    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric"
+    "sof-international-hindi-olympiad-iho-2026-27",
+    "sof-international-mathematics-olympiad-imo-2026-27",
+    "sof-girl-child-scholarship-scheme-gcss-2026-27",
+    "theka-shramik-gharelu-mahila-kamgar-evan-hamaal-shramik-ke-bachcho-hetu-chhaatravrtti-yoja",
+    "aicte-yashasvi-young-achievers-scholarship-holistic-academic-skills-venture-initiative-sch"
   ]
 }
