@@ -1,16 +1,21 @@
 {
-  "checked_at_utc": "2026-12-28T08:48:36.136889+00:00",
+  "checked_at_utc": "2026-12-29T08:51:02.674996+00:00",
   "has_changes": true,
   "total_existing": 796,
   "total_staged": 796,
-  "added_count": 0,
-  "updated_count": 2,
-  "unchanged_count": 794,
-  "removed_count": 0,
-  "added_ids": [],
+  "added_count": 1,
+  "updated_count": 3,
+  "unchanged_count": 792,
+  "removed_count": 1,
+  "added_ids": [
+    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric"
+  ],
   "updated_ids": [
     "click-to-view-haryana",
-    "view-delhi"
+    "view-delhi",
+    "jmi-dr-a-p-j-abdul-kalam-scholarship-2024-25"
   ],
-  "removed_ids": []
+  "removed_ids": [
+    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric"
+  ]
 }

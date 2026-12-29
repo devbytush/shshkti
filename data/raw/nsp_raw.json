@@ -1,5 +1,155 @@
 [
   {
+    "id": "nsp-aicte-saksham-scholarship-scheme-for-specially-abled-student-technical-diploma-welfare",
+    "title": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma)",
+    "type": "Scholarship",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Education & Scholarships",
+    "subcategories": [
+      "Financial Assistance & Welfare"
+    ],
+    "tags": [
+      "Higher Education",
+      "STEM & Technical",
+      "Low Income / BPL / EWS",
+      "Financial Aid / DBT",
+      "Differently Abled",
+      "NSP"
+    ],
+    "level": "Central",
+    "state": "All India",
+    "ministry_or_provider": "All India Council For Technical Education",
+    "summary": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme) offered by All India Council For Technical Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
+    "benefits": [
+      "1) Rs. 50,000/- per annum for every year of study i.e. maximum 3 years for first year",
+      "admitted students and maximum 2 years second year admitted students through lateral",
+      "entry as lump sum amount towards payment of college fee, purchase of computer,",
+      "stationeries, books, equipments, softwares etc. No other additional grant will be payable",
+      "in lieu of hostel charges and medical charges etc.",
+      "5.0 MODE OF PAYMENT:",
+      "After selection, the awardee will be paid scholarship through DBT mode on annual basis.",
+      "other source during her/ his course of study in the Institute. In case of receipt of any financial",
+      "assistance from any other sources, the scholarship shall be discontinued and the entire",
+      "“Member Secretary, AICTE” payable at New Delhi."
+    ],
+    "eligibility": [
+      "1) The candidate should be admitted to First year of Diploma level course OR Second year",
+      "of Diploma level course through lateral entry in any of the AICTE approved Institution of",
+      "respective year.",
+      "2) Specially-abled student, having disability of not less than 40%.",
+      "3) Family income from all sources should not be more than Rs. 8 lakh per annum during the",
+      "current financial year. A valid income certificate issued by State/UT Government need to",
+      "3.0 NUMBER OF SCHOLARSHIPS:",
+      "All eligible specially-abled student admitted to First year of Diploma level course OR Second",
+      "year of Diploma level course through lateral entry in any of the AICTE approved Institution will",
+      "get the scholarship."
+    ],
+    "documents_required": [
+      "Ans: Yes,Aadhaar card and Aadhaar seeded bank account in the name of candidate is mandatory for submitting online",
+      "application under SAKSHAM scheme.",
+      "Ans: Followings may be the reasons:",
+      "• Annual family income certificate of current year is not submitted.",
+      "• Annual family income certificate is not in the name of applicant or any his/her family member.",
+      "• Submitted Annual family income certificate issued by other than competent authority (Tehshildar,",
+      "Magistrate, Revenue officer/Block Development officer etc.).",
+      "• Annual family income certificate submitted without signature/stamp of the competent authority.",
+      "Ans: Followings may be the reasons",
+      "• Incomplete or blank promotion certificate submitted."
+    ],
+    "application_process": [
+      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
+      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
+      "Upload required documents and submit for Institute & State/Ministry verification."
+    ],
+    "application_mode": "Online",
+    "status": "Open",
+    "deadline": "31-12-2026",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
+    "sources": [
+      "National Scholarship Portal (NSP)"
+    ],
+    "source_urls": [
+      "https://scholarships.gov.in/All-Scholarships",
+      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
+      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_F.pdf"
+    ]
+  },
+  {
+    "id": "nsp-aicte-saksham-scholarship-scheme-for-specially-abled-student-technical-degree-welfare-",
+    "title": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Degree)",
+    "type": "Scholarship",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Education & Scholarships",
+    "subcategories": [
+      "Financial Assistance & Welfare"
+    ],
+    "tags": [
+      "Higher Education",
+      "STEM & Technical",
+      "Low Income / BPL / EWS",
+      "Financial Aid / DBT",
+      "Differently Abled",
+      "NSP"
+    ],
+    "level": "Central",
+    "state": "All India",
+    "ministry_or_provider": "All India Council For Technical Education",
+    "summary": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Degree) (Welfare Based Scheme) offered by All India Council For Technical Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
+    "benefits": [
+      "1) Rs. 50,000/- per annum for every year of study i.e. maximum 4 years for first year",
+      "admitted students and maximum 3 years for second year admitted students through lateral",
+      "entry as lump sum amount towards payment of college fee, purchase of computer,",
+      "stationeries, books, equipments, softwares etc. No other additional grant will be payable",
+      "in lieu of hostel charges and medical charges etc.",
+      "5.0 MODE OF PAYMENT:",
+      "After selection, the awardee will be paid scholarship through DBT mode on annual basis.",
+      "other source during her/ his course of study in the Institute. In case of receipt of any",
+      "favour of “Member Secretary, AICTE” payable at New Delhi.",
+      "6) Scheme will be implemented and monitored by the AICTE."
+    ],
+    "eligibility": [
+      "1) The candidate should be admitted to First year of Degree level course OR Second year of",
+      "Degree level course through lateral entry in any of the AICTE approved Institution of",
+      "respective year.",
+      "2) Specially-abled student, having disability of not less than 40%.",
+      "3) Family income from all sources should not be more than Rs. 8 lakh per annum during the",
+      "current financial year. A valid income certificate issued by State /UT Government need to",
+      "3.0 NUMBER OF SCHOLARSHIPS:",
+      "All eligible specially-abled student admitted to First year of Degree level course OR Second year",
+      "of Degree level course through lateral entry in any of the AICTE approved Institution will get the",
+      "Scholarship Portal (NSP) after initiation of application process and notice to be published"
+    ],
+    "documents_required": [
+      "Ans: Yes,Aadhaar card and Aadhaar seeded bank account in the name of candidate is mandatory for submitting online",
+      "application under SAKSHAM scheme.",
+      "Ans: Followings may be the reasons:",
+      "• Annual family income certificate of current year is not submitted.",
+      "• Annual family income certificate is not in the name of applicant or any his/her family member.",
+      "• Submitted Annual family income certificate issued by other than competent authority (Tehshildar,",
+      "Magistrate, Revenue officer/Block Development officer etc.).",
+      "• Annual family income certificate submitted without signature/stamp of the competent authority.",
+      "Ans: Followings may be the reasons",
+      "• Incomplete or blank promotion certificate submitted."
+    ],
+    "application_process": [
+      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
+      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
+      "Upload required documents and submit for Institute & State/Ministry verification."
+    ],
+    "application_mode": "Online",
+    "status": "Open",
+    "deadline": "31-12-2026",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf",
+    "sources": [
+      "National Scholarship Portal (NSP)"
+    ],
+    "source_urls": [
+      "https://scholarships.gov.in/All-Scholarships",
+      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf",
+      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_F.pdf"
+    ]
+  },
+  {
     "id": "nsp-aicte-swanath-scholarship-scheme-technical-degree-welfare-based-scheme",
     "title": "AICTE - Swanath Scholarship Scheme ( Technical Degree)",
     "type": "Scholarship",
@@ -72,6 +222,83 @@
       "https://scholarships.gov.in/All-Scholarships",
       "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf",
       "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_F.pdf"
+    ]
+  },
+  {
+    "id": "nsp-aicte-pragati-scholarship-scheme-for-girl-students-technical-diploma-merit-based-schem",
+    "title": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma)",
+    "type": "Scholarship",
+    "target_gender": "Women & Girls Only",
+    "category": "Education & Scholarships",
+    "subcategories": [
+      "Financial Assistance & Welfare",
+      "Skill Development & Training"
+    ],
+    "tags": [
+      "Higher Education",
+      "STEM & Technical",
+      "Low Income / BPL / EWS",
+      "Skill Training",
+      "Financial Aid / DBT",
+      "Merit Based",
+      "NSP"
+    ],
+    "level": "Central",
+    "state": "All India",
+    "ministry_or_provider": "All India Council For Technical Education",
+    "summary": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme) offered by All India Council For Technical Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
+    "benefits": [
+      "1) Rs. 50,000/- per annum for every year of study i.e. maximum 3 years for first year",
+      "admitted students and maximum 2 years for second year admitted students through",
+      "lateral entry as lump sum amount towards payment of college fee, purchase of",
+      "computer, stationeries, books, equipments, softwares etc. No other additional grant",
+      "will be payable in lieu of hostel charges and medical charges etc.",
+      "5.0 MODE OF PAYMENT:",
+      "After selection, the awardee will be paid scholarship through DBT mode on annual basis.",
+      "any other source during her course of study in the Institute. In case of receipt of any",
+      "in favour of “Member Secretary, AICTE” payable at New Delhi.",
+      "7) Scheme will be implemented and monitored by the AICTE."
+    ],
+    "eligibility": [
+      "1) The girl candidate should be admitted to First year of Diploma level course",
+      "Second year of Diploma level course through lateral entry in any of the AICTE",
+      "approved Institution of respective year.",
+      "2) Maximum two girls child per family are eligible.",
+      "3) Family income from all sources should not be more than Rs. 8 lakh per annum during",
+      "the current financial year. A valid income certificate issued by State/ UT Government",
+      "need to be enclosed.",
+      "3.0 NUMBER OF SCHOLARSHIPS:",
+      "1) A total of 5,000 scholarships are earmarked per annum under this scheme for pursuing",
+      "First year of Diploma level course OR Second year of Diploma level course through"
+    ],
+    "documents_required": [
+      "Ans: Yes,Aadhaar card and Aadhaar seeded bank account in the name of candidate is mandatory for submitting online",
+      "application under PRAGATI scheme.",
+      "Ans: Followings may be the reasons:",
+      "• Annual family income certificate of current year is not submitted.",
+      "• Annual family income certificate is not in the name of applicant or any his/her family member.",
+      "• Submitted Annual family income certificate issued by other than competent authority (Tehshildar,",
+      "Magistrate, Revenue officer/Block Development Officer etc.).",
+      "• Annual family income certificate submitted without signature/stamp of the competent authority.",
+      "Ans: Followings may be the reasons:",
+      "• Incomplete or blank promotion certificate submitted."
+    ],
+    "application_process": [
+      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
+      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
+      "Upload required documents and submit for Institute & State/Ministry verification."
+    ],
+    "application_mode": "Online",
+    "status": "Open",
+    "deadline": "31-12-2026",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
+    "sources": [
+      "National Scholarship Portal (NSP)"
+    ],
+    "source_urls": [
+      "https://scholarships.gov.in/All-Scholarships",
+      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
+      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_F.pdf"
     ]
   },
   {
@@ -227,230 +454,75 @@
     ]
   },
   {
-    "id": "nsp-aicte-saksham-scholarship-scheme-for-specially-abled-student-technical-degree-welfare-",
-    "title": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Degree)",
+    "id": "nsp-national-scholarship-for-post-graduate-studies-merit-based-scheme",
+    "title": "National Scholarship For Post Graduate Studies",
     "type": "Scholarship",
     "target_gender": "Open to All (Includes Women)",
     "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
+    "subcategories": [],
     "tags": [
+      "Girl Child",
       "Higher Education",
-      "STEM & Technical",
-      "Low Income / BPL / EWS",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "NSP"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "All India Council For Technical Education",
-    "summary": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Degree) (Welfare Based Scheme) offered by All India Council For Technical Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
-    "benefits": [
-      "1) Rs. 50,000/- per annum for every year of study i.e. maximum 4 years for first year",
-      "admitted students and maximum 3 years for second year admitted students through lateral",
-      "entry as lump sum amount towards payment of college fee, purchase of computer,",
-      "stationeries, books, equipments, softwares etc. No other additional grant will be payable",
-      "in lieu of hostel charges and medical charges etc.",
-      "5.0 MODE OF PAYMENT:",
-      "After selection, the awardee will be paid scholarship through DBT mode on annual basis.",
-      "other source during her/ his course of study in the Institute. In case of receipt of any",
-      "favour of “Member Secretary, AICTE” payable at New Delhi.",
-      "6) Scheme will be implemented and monitored by the AICTE."
-    ],
-    "eligibility": [
-      "1) The candidate should be admitted to First year of Degree level course OR Second year of",
-      "Degree level course through lateral entry in any of the AICTE approved Institution of",
-      "respective year.",
-      "2) Specially-abled student, having disability of not less than 40%.",
-      "3) Family income from all sources should not be more than Rs. 8 lakh per annum during the",
-      "current financial year. A valid income certificate issued by State /UT Government need to",
-      "3.0 NUMBER OF SCHOLARSHIPS:",
-      "All eligible specially-abled student admitted to First year of Degree level course OR Second year",
-      "of Degree level course through lateral entry in any of the AICTE approved Institution will get the",
-      "Scholarship Portal (NSP) after initiation of application process and notice to be published"
-    ],
-    "documents_required": [
-      "Ans: Yes,Aadhaar card and Aadhaar seeded bank account in the name of candidate is mandatory for submitting online",
-      "application under SAKSHAM scheme.",
-      "Ans: Followings may be the reasons:",
-      "• Annual family income certificate of current year is not submitted.",
-      "• Annual family income certificate is not in the name of applicant or any his/her family member.",
-      "• Submitted Annual family income certificate issued by other than competent authority (Tehshildar,",
-      "Magistrate, Revenue officer/Block Development officer etc.).",
-      "• Annual family income certificate submitted without signature/stamp of the competent authority.",
-      "Ans: Followings may be the reasons",
-      "• Incomplete or blank promotion certificate submitted."
-    ],
-    "application_process": [
-      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
-      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
-      "Upload required documents and submit for Institute & State/Ministry verification."
-    ],
-    "application_mode": "Online",
-    "status": "Open",
-    "deadline": "31-12-2026",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf",
-    "sources": [
-      "National Scholarship Portal (NSP)"
-    ],
-    "source_urls": [
-      "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf",
-      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_F.pdf"
-    ]
-  },
-  {
-    "id": "nsp-aicte-pragati-scholarship-scheme-for-girl-students-technical-diploma-merit-based-schem",
-    "title": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma)",
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Skill Development & Training"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Low Income / BPL / EWS",
-      "Skill Training",
-      "Financial Aid / DBT",
+      "Single Girl Child",
       "Merit Based",
+      "UGC",
       "NSP"
     ],
     "level": "Central",
     "state": "All India",
-    "ministry_or_provider": "All India Council For Technical Education",
-    "summary": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme) offered by All India Council For Technical Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
+    "ministry_or_provider": "UGC",
+    "summary": "National Scholarship For Post Graduate Studies (Merit Based Scheme) offered by UGC via National Scholarship Portal (NSP). Application window: 16-09-2026 to 31-12-2026.",
     "benefits": [
-      "1) Rs. 50,000/- per annum for every year of study i.e. maximum 3 years for first year",
-      "admitted students and maximum 2 years for second year admitted students through",
-      "lateral entry as lump sum amount towards payment of college fee, purchase of",
-      "computer, stationeries, books, equipments, softwares etc. No other additional grant",
-      "will be payable in lieu of hostel charges and medical charges etc.",
-      "5.0 MODE OF PAYMENT:",
-      "After selection, the awardee will be paid scholarship through DBT mode on annual basis.",
-      "any other source during her course of study in the Institute. In case of receipt of any",
-      "in favour of “Member Secretary, AICTE” payable at New Delhi.",
-      "7) Scheme will be implemented and monitored by the AICTE."
+      "of the fellowship, he/she is not required to obtain NOC from UGC, however, in case",
+      "of selection, he/she would be required to tender his/her resignation from the UGC",
+      "(iii) In case a student is already in receipt of any scholarship/fellowship, he/she is",
+      "still eligible to apply under the scheme subject to the condition that it is declared in",
+      "his/her application. If the student is selected under this scheme, he/she shall have to",
+      "relinquish either the previous scholarship/fellowship/any other monetary benefitor to cancel",
+      "the selection under these schemes.",
+      "(iv) AADHAAR SEEDING: The scholarship is directly paid to the students into their",
+      "bank accounts. For this their bank account numbers are required to be Aadhaar",
+      "linked and verified. As per the instructions of Government of India, the Aadhaar has"
     ],
     "eligibility": [
-      "1) The girl candidate should be admitted to First year of Diploma level course",
-      "Second year of Diploma level course through lateral entry in any of the AICTE",
-      "approved Institution of respective year.",
-      "2) Maximum two girls child per family are eligible.",
-      "3) Family income from all sources should not be more than Rs. 8 lakh per annum during",
-      "the current financial year. A valid income certificate issued by State/ UT Government",
-      "need to be enclosed.",
-      "3.0 NUMBER OF SCHOLARSHIPS:",
-      "1) A total of 5,000 scholarships are earmarked per annum under this scheme for pursuing",
-      "First year of Diploma level course OR Second year of Diploma level course through"
+      "1. The scholarship is available to the students for the first PG Degree programme",
+      "only. Students, who have already acquired any postgraduate degree, are not eligible",
+      "2. Only the students, who are already admitted in the first year of PG degree",
+      "programme in an eligible university/college/institution, (hereinafter referred to as",
+      "the ‘Institution’), are eligible to apply.",
+      "3. In case of integrated programmes, the scholarship shall be given for PG",
+      "component only.",
+      "4. Only students who are below the age of 30 years of age as on the date of",
+      "admission in the first semester/year of a PG programme are eligible to apply under",
+      "these schemes."
     ],
     "documents_required": [
-      "Ans: Yes,Aadhaar card and Aadhaar seeded bank account in the name of candidate is mandatory for submitting online",
-      "application under PRAGATI scheme.",
-      "Ans: Followings may be the reasons:",
-      "• Annual family income certificate of current year is not submitted.",
-      "• Annual family income certificate is not in the name of applicant or any his/her family member.",
-      "• Submitted Annual family income certificate issued by other than competent authority (Tehshildar,",
-      "Magistrate, Revenue officer/Block Development Officer etc.).",
-      "• Annual family income certificate submitted without signature/stamp of the competent authority.",
-      "Ans: Followings may be the reasons:",
-      "• Incomplete or blank promotion certificate submitted."
+      "Aadhaar",
+      "Bonafide"
     ],
     "application_process": [
-      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
-      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
-      "Upload required documents and submit for Institute & State/Ministry verification."
+      "merit of candidates except in case of 'Single/Twin/Fraternal Girl Child'. The slots",
+      "shall be allocated as per Govt. of India reservation policy. However 30% slots will",
+      "be reserved for the women candidates.",
+      "Further, 50% of slots under each category are earmarked for Arts, Humanities and",
+      "Social Sciences, Law, Management and other 50% are earmarked for Science,",
+      "Engineering & Technology, medical, technical, agriculture, forestry programmes.",
+      "In case of tie/more than one candidate having similar marks in their UG",
+      "examination, at the lowest level of merit list, the list shall be further short",
+      "listed/segregated on the basis of marks obtained by them in Under-graduation",
+      "(UG). In case, there are still more candidates in the merit list as compared to the"
     ],
     "application_mode": "Online",
     "status": "Open",
     "deadline": "31-12-2026",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_NATIONAL_SCHOLARSHIP_FOR_POSTGRADUATE_STUDIES_UGC_2324.pdf",
     "sources": [
       "National Scholarship Portal (NSP)"
     ],
     "source_urls": [
       "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
-      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_F.pdf"
-    ]
-  },
-  {
-    "id": "nsp-aicte-saksham-scholarship-scheme-for-specially-abled-student-technical-diploma-welfare",
-    "title": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma)",
-    "type": "Scholarship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Low Income / BPL / EWS",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "NSP"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "All India Council For Technical Education",
-    "summary": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme) offered by All India Council For Technical Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
-    "benefits": [
-      "1) Rs. 50,000/- per annum for every year of study i.e. maximum 3 years for first year",
-      "admitted students and maximum 2 years second year admitted students through lateral",
-      "entry as lump sum amount towards payment of college fee, purchase of computer,",
-      "stationeries, books, equipments, softwares etc. No other additional grant will be payable",
-      "in lieu of hostel charges and medical charges etc.",
-      "5.0 MODE OF PAYMENT:",
-      "After selection, the awardee will be paid scholarship through DBT mode on annual basis.",
-      "other source during her/ his course of study in the Institute. In case of receipt of any financial",
-      "assistance from any other sources, the scholarship shall be discontinued and the entire",
-      "“Member Secretary, AICTE” payable at New Delhi."
-    ],
-    "eligibility": [
-      "1) The candidate should be admitted to First year of Diploma level course OR Second year",
-      "of Diploma level course through lateral entry in any of the AICTE approved Institution of",
-      "respective year.",
-      "2) Specially-abled student, having disability of not less than 40%.",
-      "3) Family income from all sources should not be more than Rs. 8 lakh per annum during the",
-      "current financial year. A valid income certificate issued by State/UT Government need to",
-      "3.0 NUMBER OF SCHOLARSHIPS:",
-      "All eligible specially-abled student admitted to First year of Diploma level course OR Second",
-      "year of Diploma level course through lateral entry in any of the AICTE approved Institution will",
-      "get the scholarship."
-    ],
-    "documents_required": [
-      "Ans: Yes,Aadhaar card and Aadhaar seeded bank account in the name of candidate is mandatory for submitting online",
-      "application under SAKSHAM scheme.",
-      "Ans: Followings may be the reasons:",
-      "• Annual family income certificate of current year is not submitted.",
-      "• Annual family income certificate is not in the name of applicant or any his/her family member.",
-      "• Submitted Annual family income certificate issued by other than competent authority (Tehshildar,",
-      "Magistrate, Revenue officer/Block Development officer etc.).",
-      "• Annual family income certificate submitted without signature/stamp of the competent authority.",
-      "Ans: Followings may be the reasons",
-      "• Incomplete or blank promotion certificate submitted."
-    ],
-    "application_process": [
-      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
-      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
-      "Upload required documents and submit for Institute & State/Ministry verification."
-    ],
-    "application_mode": "Online",
-    "status": "Open",
-    "deadline": "31-12-2026",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
-    "sources": [
-      "National Scholarship Portal (NSP)"
-    ],
-    "source_urls": [
-      "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
-      "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_F.pdf"
+      "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_NATIONAL_SCHOLARSHIP_FOR_POSTGRADUATE_STUDIES_UGC_2324.pdf",
+      "https://scholarships.gov.in/public/FAQ/FAQ_NSPG.pdf"
     ]
   },
   {
@@ -526,78 +598,6 @@
       "https://scholarships.gov.in/All-Scholarships",
       "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3038_G.pdf",
       "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3038_F.pdf"
-    ]
-  },
-  {
-    "id": "nsp-national-scholarship-for-post-graduate-studies-merit-based-scheme",
-    "title": "National Scholarship For Post Graduate Studies",
-    "type": "Scholarship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Girl Child",
-      "Higher Education",
-      "Single Girl Child",
-      "Merit Based",
-      "UGC",
-      "NSP"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "UGC",
-    "summary": "National Scholarship For Post Graduate Studies (Merit Based Scheme) offered by UGC via National Scholarship Portal (NSP). Application window: 16-09-2026 to 31-12-2026.",
-    "benefits": [
-      "of the fellowship, he/she is not required to obtain NOC from UGC, however, in case",
-      "of selection, he/she would be required to tender his/her resignation from the UGC",
-      "(iii) In case a student is already in receipt of any scholarship/fellowship, he/she is",
-      "still eligible to apply under the scheme subject to the condition that it is declared in",
-      "his/her application. If the student is selected under this scheme, he/she shall have to",
-      "relinquish either the previous scholarship/fellowship/any other monetary benefitor to cancel",
-      "the selection under these schemes.",
-      "(iv) AADHAAR SEEDING: The scholarship is directly paid to the students into their",
-      "bank accounts. For this their bank account numbers are required to be Aadhaar",
-      "linked and verified. As per the instructions of Government of India, the Aadhaar has"
-    ],
-    "eligibility": [
-      "1. The scholarship is available to the students for the first PG Degree programme",
-      "only. Students, who have already acquired any postgraduate degree, are not eligible",
-      "2. Only the students, who are already admitted in the first year of PG degree",
-      "programme in an eligible university/college/institution, (hereinafter referred to as",
-      "the ‘Institution’), are eligible to apply.",
-      "3. In case of integrated programmes, the scholarship shall be given for PG",
-      "component only.",
-      "4. Only students who are below the age of 30 years of age as on the date of",
-      "admission in the first semester/year of a PG programme are eligible to apply under",
-      "these schemes."
-    ],
-    "documents_required": [
-      "Aadhaar",
-      "Bonafide"
-    ],
-    "application_process": [
-      "merit of candidates except in case of 'Single/Twin/Fraternal Girl Child'. The slots",
-      "shall be allocated as per Govt. of India reservation policy. However 30% slots will",
-      "be reserved for the women candidates.",
-      "Further, 50% of slots under each category are earmarked for Arts, Humanities and",
-      "Social Sciences, Law, Management and other 50% are earmarked for Science,",
-      "Engineering & Technology, medical, technical, agriculture, forestry programmes.",
-      "In case of tie/more than one candidate having similar marks in their UG",
-      "examination, at the lowest level of merit list, the list shall be further short",
-      "listed/segregated on the basis of marks obtained by them in Under-graduation",
-      "(UG). In case, there are still more candidates in the merit list as compared to the"
-    ],
-    "application_mode": "Online",
-    "status": "Open",
-    "deadline": "31-12-2026",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_NATIONAL_SCHOLARSHIP_FOR_POSTGRADUATE_STUDIES_UGC_2324.pdf",
-    "sources": [
-      "National Scholarship Portal (NSP)"
-    ],
-    "source_urls": [
-      "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_NATIONAL_SCHOLARSHIP_FOR_POSTGRADUATE_STUDIES_UGC_2324.pdf",
-      "https://scholarships.gov.in/public/FAQ/FAQ_NSPG.pdf"
     ]
   },
   {
@@ -776,8 +776,8 @@
     ]
   },
   {
-    "id": "nsp-prime-minister-s-scholarship-scheme-for-central-armed-police-forces-and-assam-rifles-m",
-    "title": "Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles",
+    "id": "nsp-prime-minister-s-scholarship-scheme-for-wards-of-states-uts-police-personnel-martyred-",
+    "title": "Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks",
     "type": "Scholarship",
     "target_gender": "Open to All (Includes Women)",
     "category": "Education & Scholarships",
@@ -797,9 +797,9 @@
       "NSP"
     ],
     "level": "Central",
-    "state": "Assam",
+    "state": "All India",
     "ministry_or_provider": "Ministry of Home Affairs",
-    "summary": "Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles (Merit Based Scheme) offered by Ministry of Home Affairs via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
+    "summary": "Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks (Merit Based Scheme) offered by Ministry of Home Affairs via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
     "benefits": [
       "₹3,000/month for girls and ₹2,500/month for boys (paid annually)",
       "rs. 6"
@@ -836,6 +836,72 @@
       "https://scholarships.gov.in/All-Scholarships",
       "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
       "https://scholarships.gov.in/public/FAQ/FAQonPMSSS.pdf"
+    ]
+  },
+  {
+    "id": "nsp-financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric-wel",
+    "title": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric",
+    "type": "Scholarship",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Education & Scholarships",
+    "subcategories": [
+      "Financial Assistance & Welfare"
+    ],
+    "tags": [
+      "School Education",
+      "Financial Aid / DBT",
+      "Ministry of Labour & Employment",
+      "NSP"
+    ],
+    "level": "Central",
+    "state": "All India",
+    "ministry_or_provider": "Ministry of Labour & Employment",
+    "summary": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric (Welfare Based Scheme) offered by Ministry of Labour & Employment via National Scholarship Portal (NSP).",
+    "benefits": [
+      "student’s class or level of education, as follows:",
+      "Class/Category Scholarship Amount per Annum",
+      "Class I to IV (for books/dress) ₹1,000",
+      "Class V to VIII ₹1,500",
+      "Class IX ₹2,000",
+      "Class X ₹2,000",
+      "Class XI to XII ₹3,000",
+      "Polytechnic ₹6,000",
+      "Degree Courses (including B.Sc. Agriculture) ₹6,000",
+      "Professional Courses ₹25,000"
+    ],
+    "eligibility": [
+      " Either of the parents of the applicant must be a Beedi, Iron Ore, Manganese Ore, Chrome Ore Mines,",
+      "Limestone, Dolomite Mines, or Cine worker with at least six months of service. This also includes",
+      "Contract/Gharkhata (Home-Based) workers.",
+      " The total monthly income of the worker’s family must not exceed:",
+      " Beedi Workers: ₹10,000",
+      " Mine Workers:",
+      " Those performing manual, unskilled, highly skilled, and clerical work are eligible",
+      "irrespective of their wages.",
+      " Supervisory and managerial employees are eligible if their wages do not exceed ₹10,000",
+      " Cine Workers: Monthly income not exceeding ₹8,000, or ₹1,00,000 if paid by way of a"
+    ],
+    "documents_required": [
+      "Aadhaar",
+      "Income Certificate",
+      "Domicile"
+    ],
+    "application_process": [
+      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
+      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
+      "Upload required documents and submit for Institute & State/Ministry verification."
+    ],
+    "application_mode": "Online",
+    "status": "Check Official Portal",
+    "deadline": "Check NSP Portal",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips schemes.pdf",
+    "sources": [
+      "National Scholarship Portal (NSP)"
+    ],
+    "source_urls": [
+      "https://scholarships.gov.in/All-Scholarships",
+      "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips schemes.pdf",
+      "https://scholarships.gov.in/public/FAQ/MinistryofLabour_FAQ.pdf"
     ]
   },
   {
@@ -964,55 +1030,49 @@
     ]
   },
   {
-    "id": "nsp-icar-national-talent-scholarship-nts-ug-merit-based-scheme",
-    "title": "Icar National Talent Scholarship(Nts-Ug)",
+    "id": "nsp-prime-minister-s-scholarship-scheme-for-central-armed-police-forces-and-assam-rifles-m",
+    "title": "Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles",
     "type": "Scholarship",
     "target_gender": "Open to All (Includes Women)",
     "category": "Education & Scholarships",
     "subcategories": [
-      "Financial Assistance & Welfare"
+      "Financial Assistance & Welfare",
+      "Social Security & Pension"
     ],
     "tags": [
       "Higher Education",
+      "STEM & Technical",
+      "Widow & Destitute",
+      "SC / ST / OBC / Minority",
       "Financial Aid / DBT",
+      "Differently Abled",
       "Merit Based",
+      "Ministry of Home Affairs",
       "NSP"
     ],
     "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Department of Agriculture Research and Education",
-    "summary": "Icar National Talent Scholarship(Nts-Ug) (Merit Based Scheme) offered by Department of Agriculture Research and Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
+    "state": "Assam",
+    "ministry_or_provider": "Ministry of Home Affairs",
+    "summary": "Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles (Merit Based Scheme) offered by Ministry of Home Affairs via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
     "benefits": [
-      "Rs. 2,0001·",
-      "Rs. 30001· per month per student for Bachelor's (Under Graduate) and",
-      "Rs.2,000I",
-      "Rs 3,000/",
-      "Rs.2,000/· per month per",
-      "Rs 3,000/· per month per student at postgraduate level as"
+      "₹3,000/month for girls and ₹2,500/month for boys (paid annually)",
+      "rs. 6"
     ],
     "eligibility": [
-      "Answer: Securing admission in undergraduate programme in any non-domicile state.",
-      "Q. No. 2: Who is eligible to get ICAR NTS UG Scholarship?",
-      "Answer: National Talent Scholarship (NTS) of the Indian Council of Agricultural Research is",
-      "available to a student pursuing Bachelor degree programme admitted through CUET (ICAR-UG)",
-      "under ICAR All India Quota (AIQ) seats in the Agricultural Universities located outside of his State",
-      "Q. No. 3: What is the amount and duration of ICAR NTS-UG Scholarship?",
-      "Answer: NTS-UG is awarded @ Rs.3000/- per month to UG students for entire duration of",
-      "degree programme subject to minimum qualifying CGPA.",
-      "Q. No. 4: Is there any evaluation process for continuation of ICAR NTS-UG Scholarship?",
-      "Answer: The continuation of the NTS-UG scholarship is subject to good conduct, punctuality and"
+      "grace period of one year is allowed in case of delay in applying.",
+      "21. What happens if my application is rejected or marked as defective?",
+      "If your application is rejected or marked defective due to any issue, you must correct and",
+      "resubmit it before the verification deadline. If the application is withdrawn, you may reapply",
+      "within the open window of NSP.",
+      "22. How can I track the status of my application?",
+      "You can track the status using your NSP registration ID and password on",
+      "www.scholarship.gov.in.",
+      "23. When will the scholarship amount be credited to my account?",
+      "After final verification and merit selection, the amount will be directly credited into your"
     ],
     "documents_required": [
-      "• The payment of scholarship shall not be made directly to the student by the ICAR.",
-      "• The scholarship shllil commence from the month a student joins the ColielC , Univcnity '",
-      "lnslilution and shall conlintIC upto the end of the degree programme.",
-      "• The unhcrsity lOOiII pa) the scholarship through bank account of student u a Direct Benefit",
-      "S. The College ' University ' Institute shall be paid the scholarship in lumpsum in advance for a",
-      "t()(al period of 12 months. The awardee shllll ho\\OiC\\'er get hislher scholarship on a monthly basis",
-      "at the end Or each month and clear prom()(ion to the next elMS and secure an OGPAlCGPA of",
-      "minimum HlO OUI of 10.00 (6.50110.00 for SClST).",
-      "The scholarship shall be discontinued if minimum required QGPAlCGPA is not maintained at",
-      "the end cf first year of study and no relaxation shall be provided. The awardee must clear all"
+      "Aadhaar",
+      "Bonafide"
     ],
     "application_process": [
       "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
@@ -1022,80 +1082,14 @@
     "application_mode": "Online",
     "status": "Open",
     "deadline": "31-12-2026",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
     "sources": [
       "National Scholarship Portal (NSP)"
     ],
     "source_urls": [
       "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
-      "https://scholarships.gov.in/public/FAQ/FAQsforICAR_NTS-UG_3103.pdf"
-    ]
-  },
-  {
-    "id": "nsp-financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric-wel",
-    "title": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric",
-    "type": "Scholarship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "School Education",
-      "Financial Aid / DBT",
-      "Ministry of Labour & Employment",
-      "NSP"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Ministry of Labour & Employment",
-    "summary": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric (Welfare Based Scheme) offered by Ministry of Labour & Employment via National Scholarship Portal (NSP).",
-    "benefits": [
-      "student’s class or level of education, as follows:",
-      "Class/Category Scholarship Amount per Annum",
-      "Class I to IV (for books/dress) ₹1,000",
-      "Class V to VIII ₹1,500",
-      "Class IX ₹2,000",
-      "Class X ₹2,000",
-      "Class XI to XII ₹3,000",
-      "Polytechnic ₹6,000",
-      "Degree Courses (including B.Sc. Agriculture) ₹6,000",
-      "Professional Courses ₹25,000"
-    ],
-    "eligibility": [
-      " Either of the parents of the applicant must be a Beedi, Iron Ore, Manganese Ore, Chrome Ore Mines,",
-      "Limestone, Dolomite Mines, or Cine worker with at least six months of service. This also includes",
-      "Contract/Gharkhata (Home-Based) workers.",
-      " The total monthly income of the worker’s family must not exceed:",
-      " Beedi Workers: ₹10,000",
-      " Mine Workers:",
-      " Those performing manual, unskilled, highly skilled, and clerical work are eligible",
-      "irrespective of their wages.",
-      " Supervisory and managerial employees are eligible if their wages do not exceed ₹10,000",
-      " Cine Workers: Monthly income not exceeding ₹8,000, or ₹1,00,000 if paid by way of a"
-    ],
-    "documents_required": [
-      "Aadhaar",
-      "Income Certificate",
-      "Domicile"
-    ],
-    "application_process": [
-      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
-      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
-      "Upload required documents and submit for Institute & State/Ministry verification."
-    ],
-    "application_mode": "Online",
-    "status": "Check Official Portal",
-    "deadline": "Check NSP Portal",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips schemes.pdf",
-    "sources": [
-      "National Scholarship Portal (NSP)"
-    ],
-    "source_urls": [
-      "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips schemes.pdf",
-      "https://scholarships.gov.in/public/FAQ/MinistryofLabour_FAQ.pdf"
+      "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
+      "https://scholarships.gov.in/public/FAQ/FAQonPMSSS.pdf"
     ]
   },
   {
@@ -1242,49 +1236,55 @@
     ]
   },
   {
-    "id": "nsp-prime-minister-s-scholarship-scheme-for-wards-of-states-uts-police-personnel-martyred-",
-    "title": "Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks",
+    "id": "nsp-icar-national-talent-scholarship-nts-ug-merit-based-scheme",
+    "title": "Icar National Talent Scholarship(Nts-Ug)",
     "type": "Scholarship",
     "target_gender": "Open to All (Includes Women)",
     "category": "Education & Scholarships",
     "subcategories": [
-      "Financial Assistance & Welfare",
-      "Social Security & Pension"
+      "Financial Assistance & Welfare"
     ],
     "tags": [
       "Higher Education",
-      "STEM & Technical",
-      "Widow & Destitute",
-      "SC / ST / OBC / Minority",
       "Financial Aid / DBT",
-      "Differently Abled",
       "Merit Based",
-      "Ministry of Home Affairs",
       "NSP"
     ],
     "level": "Central",
     "state": "All India",
-    "ministry_or_provider": "Ministry of Home Affairs",
-    "summary": "Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks (Merit Based Scheme) offered by Ministry of Home Affairs via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
+    "ministry_or_provider": "Department of Agriculture Research and Education",
+    "summary": "Icar National Talent Scholarship(Nts-Ug) (Merit Based Scheme) offered by Department of Agriculture Research and Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
     "benefits": [
-      "₹3,000/month for girls and ₹2,500/month for boys (paid annually)",
-      "rs. 6"
+      "Rs. 2,0001·",
+      "Rs. 30001· per month per student for Bachelor's (Under Graduate) and",
+      "Rs.2,000I",
+      "Rs 3,000/",
+      "Rs.2,000/· per month per",
+      "Rs 3,000/· per month per student at postgraduate level as"
     ],
     "eligibility": [
-      "grace period of one year is allowed in case of delay in applying.",
-      "21. What happens if my application is rejected or marked as defective?",
-      "If your application is rejected or marked defective due to any issue, you must correct and",
-      "resubmit it before the verification deadline. If the application is withdrawn, you may reapply",
-      "within the open window of NSP.",
-      "22. How can I track the status of my application?",
-      "You can track the status using your NSP registration ID and password on",
-      "www.scholarship.gov.in.",
-      "23. When will the scholarship amount be credited to my account?",
-      "After final verification and merit selection, the amount will be directly credited into your"
+      "Answer: Securing admission in undergraduate programme in any non-domicile state.",
+      "Q. No. 2: Who is eligible to get ICAR NTS UG Scholarship?",
+      "Answer: National Talent Scholarship (NTS) of the Indian Council of Agricultural Research is",
+      "available to a student pursuing Bachelor degree programme admitted through CUET (ICAR-UG)",
+      "under ICAR All India Quota (AIQ) seats in the Agricultural Universities located outside of his State",
+      "Q. No. 3: What is the amount and duration of ICAR NTS-UG Scholarship?",
+      "Answer: NTS-UG is awarded @ Rs.3000/- per month to UG students for entire duration of",
+      "degree programme subject to minimum qualifying CGPA.",
+      "Q. No. 4: Is there any evaluation process for continuation of ICAR NTS-UG Scholarship?",
+      "Answer: The continuation of the NTS-UG scholarship is subject to good conduct, punctuality and"
     ],
     "documents_required": [
-      "Aadhaar",
-      "Bonafide"
+      "• The payment of scholarship shall not be made directly to the student by the ICAR.",
+      "• The scholarship shllil commence from the month a student joins the ColielC , Univcnity '",
+      "lnslilution and shall conlintIC upto the end of the degree programme.",
+      "• The unhcrsity lOOiII pa) the scholarship through bank account of student u a Direct Benefit",
+      "S. The College ' University ' Institute shall be paid the scholarship in lumpsum in advance for a",
+      "t()(al period of 12 months. The awardee shllll ho\\OiC\\'er get hislher scholarship on a monthly basis",
+      "at the end Or each month and clear prom()(ion to the next elMS and secure an OGPAlCGPA of",
+      "minimum HlO OUI of 10.00 (6.50110.00 for SClST).",
+      "The scholarship shall be discontinued if minimum required QGPAlCGPA is not maintained at",
+      "the end cf first year of study and no relaxation shall be provided. The awardee must clear all"
     ],
     "application_process": [
       "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
@@ -1294,60 +1294,14 @@
     "application_mode": "Online",
     "status": "Open",
     "deadline": "31-12-2026",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
     "sources": [
       "National Scholarship Portal (NSP)"
     ],
     "source_urls": [
       "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
-      "https://scholarships.gov.in/public/FAQ/FAQonPMSSS.pdf"
-    ]
-  },
-  {
-    "id": "nsp-stipend-scheme-for-under-graduate-and-post-graduate-studies-in-indian-statistical-inst",
-    "title": "Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata",
-    "type": "Scholarship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Entrepreneurship & Loan",
-      "Financial Aid / DBT",
-      "Merit Based",
-      "NSP"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Ministry of Statistics and Programme Implementation",
-    "summary": "Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata (Merit Based Scheme) offered by Ministry of Statistics and Programme Implementation via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
-    "benefits": [
-      "rs, web cam, adapter, data cable, router etc"
-    ],
-    "eligibility": [
-      "Eligible Indian students meeting Ministry of Statistics and Programme Implementation scheme criteria."
-    ],
-    "documents_required": [
-      "Domicile"
-    ],
-    "application_process": [
-      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
-      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
-      "Upload required documents and submit for Institute & State/Ministry verification."
-    ],
-    "application_mode": "Online",
-    "status": "Open",
-    "deadline": "31-12-2026",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/STIPEND_STATICAL_GUIDLLINES.pdf",
-    "sources": [
-      "National Scholarship Portal (NSP)"
-    ],
-    "source_urls": [
-      "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/STIPEND_STATICAL_GUIDLLINES.pdf",
-      "https://scholarships.gov.in/public/schemeGuidelines/not_available.pdf"
+      "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
+      "https://scholarships.gov.in/public/FAQ/FAQsforICAR_NTS-UG_3103.pdf"
     ]
   },
   {
@@ -1417,6 +1371,52 @@
       "https://scholarships.gov.in/All-Scholarships",
       "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
       "https://scholarships.gov.in/public/FAQ/FAQsforICAR_NTS-PG_3104.pdf"
+    ]
+  },
+  {
+    "id": "nsp-stipend-scheme-for-under-graduate-and-post-graduate-studies-in-indian-statistical-inst",
+    "title": "Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata",
+    "type": "Scholarship",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Education & Scholarships",
+    "subcategories": [],
+    "tags": [
+      "Higher Education",
+      "STEM & Technical",
+      "Entrepreneurship & Loan",
+      "Financial Aid / DBT",
+      "Merit Based",
+      "NSP"
+    ],
+    "level": "Central",
+    "state": "All India",
+    "ministry_or_provider": "Ministry of Statistics and Programme Implementation",
+    "summary": "Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata (Merit Based Scheme) offered by Ministry of Statistics and Programme Implementation via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
+    "benefits": [
+      "rs, web cam, adapter, data cable, router etc"
+    ],
+    "eligibility": [
+      "Eligible Indian students meeting Ministry of Statistics and Programme Implementation scheme criteria."
+    ],
+    "documents_required": [
+      "Domicile"
+    ],
+    "application_process": [
+      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
+      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
+      "Upload required documents and submit for Institute & State/Ministry verification."
+    ],
+    "application_mode": "Online",
+    "status": "Open",
+    "deadline": "31-12-2026",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/STIPEND_STATICAL_GUIDLLINES.pdf",
+    "sources": [
+      "National Scholarship Portal (NSP)"
+    ],
+    "source_urls": [
+      "https://scholarships.gov.in/All-Scholarships",
+      "https://scholarships.gov.in/public/schemeGuidelines/STIPEND_STATICAL_GUIDLLINES.pdf",
+      "https://scholarships.gov.in/public/schemeGuidelines/not_available.pdf"
     ]
   },
   {
@@ -1552,68 +1552,6 @@
     ]
   },
   {
-    "id": "nsp-icar-post-graduate-scholarship-pgs-merit-based-scheme",
-    "title": "Icar Post Graduate Scholarship(Pgs)",
-    "type": "Scholarship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Merit Based",
-      "NSP"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Department of Agriculture Research and Education",
-    "summary": "Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme) offered by Department of Agriculture Research and Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
-    "benefits": [
-      "acknowl edged by the fellow in the thesis / research papers",
-      "6.6 ICAR will have the intellectual property rights/proprietary right on research",
-      "outputs of the ICAR-JRF (PGS) and ICAR-SRF (PGS) made during the period of",
-      "working in the ICAR as per the provisions of \"ICAR Guidelines for Intellectual",
-      "Property Management and Technology Transfer/Commercialization\" mutatis",
-      "mutandis. However, in case the candidate has done some research work, his/her",
-      "name can accordingly be acknowledged/ included appropriately in the research",
-      "paper(s) as solely decided by the Guide. No right in this regard can be claimed.",
-      "ICAR-JRF(PGS)/ICAR-SRF (PGS) will be governed by the extant rules of the",
-      "concerned AU as applicable to the other students."
-    ],
-    "eligibility": [
-      "Only those candidates having passed their Bachelor's degree or appearing at the",
-      "Final Examination of the Bachelor's Degree in the concerned field, under 10+6,",
-      "requirement laid down by the respective AUs including tenure will be treated as",
-      "final). Candidates must have obtained 60% marks or Overall Grade Point Average",
-      "(OGPA) of 6.60/10.00 or 3.25/5.00 or 2.6/4.00 for General, OBC and Under",
-      "Privileged States (UPS) categories whereas for SC/ST /Physically Challenged (PC)",
-      "categories, the candidates must have obtained 55% marks or an OGPA of 5.5/10.00",
-      "or 2.75/5.00 or 2.20/4.00. The equivalence of OGPA to percent marks, where needed,",
-      "will be certified by the Registrar of the concerned University. For admission in",
-      "M.V.Sc., candidates must have completed B.V.Sc. & A.H . with internship before the"
-    ],
-    "documents_required": [
-      "Domicile"
-    ],
-    "application_process": [
-      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
-      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
-      "Upload required documents and submit for Institute & State/Ministry verification."
-    ],
-    "application_mode": "Online",
-    "status": "Open",
-    "deadline": "31-12-2026",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
-    "sources": [
-      "National Scholarship Portal (NSP)"
-    ],
-    "source_urls": [
-      "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
-      "https://scholarships.gov.in/public/FAQ/FAQsforICAR _PGS_Scholarship_3105.pdf"
-    ]
-  },
-  {
     "id": "nsp-pm-usp-central-sector-scheme-of-scholarship-for-college-and-university-students-csss-m",
     "title": "PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS)",
     "type": "Scholarship",
@@ -1683,6 +1621,131 @@
       "https://scholarships.gov.in/All-Scholarships",
       "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
       "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf"
+    ]
+  },
+  {
+    "id": "nsp-financial-support-to-the-students-of-ner-for-higher-professional-courses-nec-merit-sch",
+    "title": "Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship)",
+    "type": "Scholarship",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Education & Scholarships",
+    "subcategories": [],
+    "tags": [
+      "Merit Based",
+      "North Eastern Council(NEC),DoNER",
+      "NSP"
+    ],
+    "level": "Central",
+    "state": "All India",
+    "ministry_or_provider": "North Eastern Council(NEC),DoNER",
+    "summary": "Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship) (Merit Based Scheme) offered by North Eastern Council(NEC),DoNER via National Scholarship Portal (NSP).",
+    "benefits": [
+      "employment during the period of study or working/in-service candidates shall not be eligible",
+      "to receive the scholarship.",
+      "3.5 A student shall only be considered for scholarship in the year of commencement of",
+      "his/her course. For subsequent year of course, only renewal will be allowed.",
+      "3.6 Scholarship shall be admissible to students who get admission in Diploma, Degree,",
+      "Post-graduate or registration in M.Phil. / Ph.D courses of any institute recognized by the",
+      "Government. The grant of scholarship for M.Phil and Ph.D would be after the registration of",
+      "the students with the University. The Scholarship will not be available for internship or any",
+      "practical training.",
+      "3.7 The scholarship shall be admissible to the students whose parent / guardian’s annual"
+    ],
+    "eligibility": [
+      "3.1 The scholarship is open only to a student who is a permanent resident of any of the",
+      "North Eastern States.",
+      "3.2 For candidates belonging to Academic Year 2020-21 and onwards, the scholarship",
+      "under this scheme shall be disbursed only through National Scholarship Portal (NSP).",
+      "However, the students, who already have been receiving scholarship before these rules",
+      "coming into force, shall continue to receive their scholarships as per the prevailing procedure",
+      "till end of their scholarships tenure.",
+      "3.3 Once selected, the scholarship shall be available to a selected student for the",
+      "prescribed duration of a course subject to fulfillment of renewal conditions, as specified",
+      "under Para 6 of these rules. Extension of scholarship beyond the prescribed period of study"
+    ],
+    "documents_required": [
+      "Aadhaar",
+      "Income Certificate",
+      "Domicile"
+    ],
+    "application_process": [
+      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
+      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
+      "Upload required documents and submit for Institute & State/Ministry verification."
+    ],
+    "application_mode": "Online",
+    "status": "Check Official Portal",
+    "deadline": "Check NSP Portal",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_G.pdf",
+    "sources": [
+      "National Scholarship Portal (NSP)"
+    ],
+    "source_urls": [
+      "https://scholarships.gov.in/All-Scholarships",
+      "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_G.pdf",
+      "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_F.pdf"
+    ]
+  },
+  {
+    "id": "nsp-icar-post-graduate-scholarship-pgs-merit-based-scheme",
+    "title": "Icar Post Graduate Scholarship(Pgs)",
+    "type": "Scholarship",
+    "target_gender": "Open to All (Includes Women)",
+    "category": "Education & Scholarships",
+    "subcategories": [],
+    "tags": [
+      "Higher Education",
+      "STEM & Technical",
+      "Merit Based",
+      "NSP"
+    ],
+    "level": "Central",
+    "state": "All India",
+    "ministry_or_provider": "Department of Agriculture Research and Education",
+    "summary": "Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme) offered by Department of Agriculture Research and Education via National Scholarship Portal (NSP). Application window: 01-06-2026 to 31-12-2026.",
+    "benefits": [
+      "acknowl edged by the fellow in the thesis / research papers",
+      "6.6 ICAR will have the intellectual property rights/proprietary right on research",
+      "outputs of the ICAR-JRF (PGS) and ICAR-SRF (PGS) made during the period of",
+      "working in the ICAR as per the provisions of \"ICAR Guidelines for Intellectual",
+      "Property Management and Technology Transfer/Commercialization\" mutatis",
+      "mutandis. However, in case the candidate has done some research work, his/her",
+      "name can accordingly be acknowledged/ included appropriately in the research",
+      "paper(s) as solely decided by the Guide. No right in this regard can be claimed.",
+      "ICAR-JRF(PGS)/ICAR-SRF (PGS) will be governed by the extant rules of the",
+      "concerned AU as applicable to the other students."
+    ],
+    "eligibility": [
+      "Only those candidates having passed their Bachelor's degree or appearing at the",
+      "Final Examination of the Bachelor's Degree in the concerned field, under 10+6,",
+      "requirement laid down by the respective AUs including tenure will be treated as",
+      "final). Candidates must have obtained 60% marks or Overall Grade Point Average",
+      "(OGPA) of 6.60/10.00 or 3.25/5.00 or 2.6/4.00 for General, OBC and Under",
+      "Privileged States (UPS) categories whereas for SC/ST /Physically Challenged (PC)",
+      "categories, the candidates must have obtained 55% marks or an OGPA of 5.5/10.00",
+      "or 2.75/5.00 or 2.20/4.00. The equivalence of OGPA to percent marks, where needed,",
+      "will be certified by the Registrar of the concerned University. For admission in",
+      "M.V.Sc., candidates must have completed B.V.Sc. & A.H . with internship before the"
+    ],
+    "documents_required": [
+      "Domicile"
+    ],
+    "application_process": [
+      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
+      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
+      "Upload required documents and submit for Institute & State/Ministry verification."
+    ],
+    "application_mode": "Online",
+    "status": "Open",
+    "deadline": "31-12-2026",
+    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
+    "sources": [
+      "National Scholarship Portal (NSP)"
+    ],
+    "source_urls": [
+      "https://scholarships.gov.in/All-Scholarships",
+      "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
+      "https://scholarships.gov.in/public/FAQ/FAQsforICAR _PGS_Scholarship_3105.pdf"
     ]
   },
   {
@@ -1825,69 +1888,6 @@
       "https://scholarships.gov.in/All-Scholarships",
       "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
       "https://scholarships.gov.in/public/FAQ/FAQsforICAR_JRF(PGS)_SRF(PGS)forPh.Dstudents_3106.pdf"
-    ]
-  },
-  {
-    "id": "nsp-financial-support-to-the-students-of-ner-for-higher-professional-courses-nec-merit-sch",
-    "title": "Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship)",
-    "type": "Scholarship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Merit Based",
-      "North Eastern Council(NEC),DoNER",
-      "NSP"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "North Eastern Council(NEC),DoNER",
-    "summary": "Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship) (Merit Based Scheme) offered by North Eastern Council(NEC),DoNER via National Scholarship Portal (NSP).",
-    "benefits": [
-      "employment during the period of study or working/in-service candidates shall not be eligible",
-      "to receive the scholarship.",
-      "3.5 A student shall only be considered for scholarship in the year of commencement of",
-      "his/her course. For subsequent year of course, only renewal will be allowed.",
-      "3.6 Scholarship shall be admissible to students who get admission in Diploma, Degree,",
-      "Post-graduate or registration in M.Phil. / Ph.D courses of any institute recognized by the",
-      "Government. The grant of scholarship for M.Phil and Ph.D would be after the registration of",
-      "the students with the University. The Scholarship will not be available for internship or any",
-      "practical training.",
-      "3.7 The scholarship shall be admissible to the students whose parent / guardian’s annual"
-    ],
-    "eligibility": [
-      "3.1 The scholarship is open only to a student who is a permanent resident of any of the",
-      "North Eastern States.",
-      "3.2 For candidates belonging to Academic Year 2020-21 and onwards, the scholarship",
-      "under this scheme shall be disbursed only through National Scholarship Portal (NSP).",
-      "However, the students, who already have been receiving scholarship before these rules",
-      "coming into force, shall continue to receive their scholarships as per the prevailing procedure",
-      "till end of their scholarships tenure.",
-      "3.3 Once selected, the scholarship shall be available to a selected student for the",
-      "prescribed duration of a course subject to fulfillment of renewal conditions, as specified",
-      "under Para 6 of these rules. Extension of scholarship beyond the prescribed period of study"
-    ],
-    "documents_required": [
-      "Aadhaar",
-      "Income Certificate",
-      "Domicile"
-    ],
-    "application_process": [
-      "Complete One Time Registration (OTR) on scholarships.gov.in using Aadhaar.",
-      "Log in to NSP Student Portal, select the scheme, and fill academic & bank details.",
-      "Upload required documents and submit for Institute & State/Ministry verification."
-    ],
-    "application_mode": "Online",
-    "status": "Check Official Portal",
-    "deadline": "Check NSP Portal",
-    "official_url": "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_G.pdf",
-    "sources": [
-      "National Scholarship Portal (NSP)"
-    ],
-    "source_urls": [
-      "https://scholarships.gov.in/All-Scholarships",
-      "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_G.pdf",
-      "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_F.pdf"
     ]
   },
   {
