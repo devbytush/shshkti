@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T08:51:02.674996+00:00",
+  "checked_at_utc": "2026-12-30T08:32:40.066232+00:00",
   "has_changes": true,
   "total_existing": 796,
   "total_staged": 796,
@@ -8,7 +8,7 @@
   "unchanged_count": 792,
   "removed_count": 1,
   "added_ids": [
-    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric"
+    "state-technical-scholarship-for-st-students-nagaland-2026-27-nagaland"
   ],
   "updated_ids": [
     "click-to-view-haryana",
@@ -16,6 +16,6 @@
     "jmi-dr-a-p-j-abdul-kalam-scholarship-2024-25"
   ],
   "removed_ids": [
-    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric"
+    "state-technical-scholarship-for-st-students-nagaland-2025-26-nagaland"
   ]
 }
