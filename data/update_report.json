@@ -1,21 +1,24 @@
 {
-  "checked_at_utc": "2026-12-30T08:32:40.066232+00:00",
+  "checked_at_utc": "2026-12-31T08:35:07.259019+00:00",
   "has_changes": true,
   "total_existing": 796,
-  "total_staged": 796,
+  "total_staged": 795,
   "added_count": 1,
-  "updated_count": 3,
-  "unchanged_count": 792,
-  "removed_count": 1,
+  "updated_count": 5,
+  "unchanged_count": 789,
+  "removed_count": 2,
   "added_ids": [
-    "state-technical-scholarship-for-st-students-nagaland-2026-27-nagaland"
+    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric"
   ],
   "updated_ids": [
+    "nsp-pre-matric-sc-cleaning-and-health-hazard-scholarship-tripura-2026-27-tripura",
+    "nsp-pre-matric-sc-scholarship-class-9-and-10-tripura-2026-27-tripura",
+    "e-medhabruti-scholarship-scheme-technical-and-professional-odisha-2026-27-odisha",
     "click-to-view-haryana",
-    "view-delhi",
-    "jmi-dr-a-p-j-abdul-kalam-scholarship-2024-25"
+    "view-delhi"
   ],
   "removed_ids": [
-    "state-technical-scholarship-for-st-students-nagaland-2025-26-nagaland"
+    "state-technical-scholarship-for-st-students-nagaland-2026-27-nagaland",
+    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric"
   ]
 }
