@@ -1,24 +1,46 @@
 {
-  "checked_at_utc": "2026-12-31T08:35:07.259019+00:00",
+  "checked_at_utc": "2027-01-01T08:55:37.792987+00:00",
   "has_changes": true,
-  "total_existing": 796,
+  "total_existing": 795,
   "total_staged": 795,
-  "added_count": 1,
-  "updated_count": 5,
-  "unchanged_count": 789,
-  "removed_count": 2,
-  "added_ids": [
-    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric"
-  ],
+  "added_count": 0,
+  "updated_count": 32,
+  "unchanged_count": 763,
+  "removed_count": 0,
+  "added_ids": [],
   "updated_ids": [
     "nsp-pre-matric-sc-cleaning-and-health-hazard-scholarship-tripura-2026-27-tripura",
     "nsp-pre-matric-sc-scholarship-class-9-and-10-tripura-2026-27-tripura",
+    "pragati-scholarship-scheme-for-girl-students-technical-degree",
+    "pragati-scholarship-scheme-for-girl-students-technical-diploma",
     "e-medhabruti-scholarship-scheme-technical-and-professional-odisha-2026-27-odisha",
+    "mukhyamantri-kanya-utthan-yojana-bihar-2026-27-bihar",
+    "mukhyamantri-kanya-utthan-medhavriti-yojana-for-sc-and-st-bihar-2026-27-bihar",
     "click-to-view-haryana",
-    "view-delhi"
+    "prime-minister-s-scholarship-scheme-for-central-armed-police-forces-and-assam-rifles-assam",
+    "view-delhi",
+    "national-fellowship-and-scholarship-for-higher-education-of-st-students-scholarship-formal",
+    "pm-usp-special-scholarship-scheme-for-jammu-kashmir-and-ladakh-ladakh",
+    "icar-national-talent-scholarship-nts-pg",
+    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-post-matric",
+    "aicte-swanath-scholarship-scheme-technical-degree",
+    "aicte-swanath-scholarship-scheme-technical-diploma",
+    "prime-minister-s-scholarship-scheme-for-ministry-of-railways",
+    "national-means-cum-merit-scholarship",
+    "aicte-saksham-scholarship-scheme-for-specially-abled-student-technical-degree",
+    "aicte-saksham-scholarship-scheme-for-specially-abled-student-technical-diploma",
+    "pm-usp-central-sector-scheme-of-scholarship-for-college-and-university-students-csss",
+    "pm-yasasvi-central-sector-scheme-of-top-class-education-in-schools-for-obc-ebc-and-dnt-stu",
+    "ishan-uday-special-scholarship-scheme-for-ner",
+    "national-scholarship-for-post-graduate-studies",
+    "prime-minister-s-scholarship-scheme-for-wards-of-states-uts-police-personnel-martyred-duri",
+    "free-coaching-for-scs-obcs-and-beneficiaries-of-pm-cares-children-scheme",
+    "icar-junior-research-fellowships-jrf-and-senior-research-fellowships-srf",
+    "icar-post-graduate-scholarship-pgs",
+    "national-renewable-energy-fellowship-scheme",
+    "post-matric-scholarship-for-students-with-disabilities",
+    "scholarship-for-top-class-education-for-students-with-disabilities",
+    "stipend-scheme-for-under-graduate-and-post-graduate-studies-in-indian-statistical-institut"
   ],
-  "removed_ids": [
-    "state-technical-scholarship-for-st-students-nagaland-2026-27-nagaland",
-    "financial-assistance-for-education-to-the-wards-of-beedi-cine-iomc-lsdm-pre-matric"
-  ]
+  "removed_ids": []
 }
