@@ -30,12 +30,17 @@ export default function FloatingHelp() {
         onClick={() => setOpen(!open)}
         aria-label={t('Quick help and helplines')}
         aria-expanded={open}
-        className="fixed bottom-5 right-5 z-50 w-12 h-12 rounded-full bg-[var(--safe)] text-white shadow-[0_10px_24px_rgba(15,118,110,0.38)] flex items-center justify-center hover:scale-105 transition-transform"
+        style={{ bottom: 'calc(16px + env(safe-area-inset-bottom, 0px))' }}
+        className="fixed right-4 z-50 w-11 h-11 sm:w-auto sm:px-4 rounded-full bg-[var(--safe)] text-white ring-2 ring-white/85 shadow-[0_8px_20px_rgba(15,118,110,0.34)] flex items-center justify-center gap-2 hover:scale-[1.03] active:scale-95 transition-transform duration-150 font-semibold text-sm"
       >
-        {open ? <X size={21} /> : <LifeBuoy size={21} />}
+        {open ? <X size={19} /> : <LifeBuoy size={19} />}
+        <span className="hidden sm:inline">{t('Help')}</span>
       </button>
       {open && (
-        <div className="fixed bottom-20 right-5 z-50 w-80 max-w-[92vw] bg-white rounded-[20px] shadow-[0_20px_48px_rgba(59,10,36,0.22)] border border-[var(--line)] p-5">
+        <div
+          style={{ bottom: 'calc(72px + env(safe-area-inset-bottom, 0px))' }}
+          className="sh-popover-pop fixed right-4 z-50 w-80 max-w-[92vw] bg-white rounded-[20px] shadow-[0_20px_48px_rgba(59,10,36,0.22)] border border-[var(--line)] p-5"
+        >
           <h3 className="font-bold text-[var(--plum9)] flex items-center gap-2 mb-1 text-lg">
             <ShieldAlert size={18} className="text-[var(--safe)]" /> {t('Need help right now?')}
           </h3>

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Phone, Shield } from 'lucide-react';
+import { Reveal } from '../components/Reveal';
 import { useLanguage } from '../context/LanguageContext';
 
 const topics = [
@@ -15,41 +16,38 @@ export default function Health() {
   const { t } = useLanguage();
 
   return (
-    <main id="main" className="wrap py-12 md:py-16">
-      <div className="text-center mb-12">
-        <h1 className="text-[clamp(30px,4.2vw,46px)] font-extrabold text-[var(--plum9)] mb-4">
-          {t('Health & Wellness')}
-        </h1>
-        <p className="text-base md:text-lg text-[var(--muted)] max-w-3xl mx-auto">
-          {t('Accessible, verified information on menstrual health, nutrition, maternal health, preventive care and mental wellbeing.')}
-        </p>
-      </div>
+    <main id="main" className="wrap py-8 md:py-12">
+      <header className="sh-page-hero">
+        <h1 className="mb-0">{t('Health & Wellness')}</h1>
+      </header>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-14">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch mb-12">
         {topics.map((topic, idx) => (
-          <article key={topic.title} className={`sh-card ${idx % 2 === 1 ? 'is-gold-accent' : ''}`}>
+          <article key={topic.title} className={`sh-card h-full flex flex-col min-w-0 ${idx % 2 === 1 ? 'is-gold-accent' : ''}`}>
             <h3 className="text-lg font-extrabold text-[var(--plum9)] mb-2">{t(topic.title)}</h3>
             <p className="text-[var(--muted)] text-sm leading-relaxed">{t(topic.text)}</p>
           </article>
         ))}
       </div>
 
-      <section className="sh-safety">
-        <span className="sh-safety-tile">
-          <Shield size={22} aria-hidden="true" />
-        </span>
-        <div>
-          <h2 className="font-display font-extrabold">{t('Need Support Right Now?')}</h2>
-          <p className="text-sm md:text-base mt-1">
-            {t('Emergency:')} <strong>112</strong> · {t('Women Helpline (Mission Shakti, One Stop Centres):')} <strong>181</strong> · {t('Child Helpline:')} <strong>1098</strong>
-          </p>
-        </div>
-        <div className="ml-auto flex gap-2.5 flex-wrap">
-          <a className="sh-btn-safe" href="tel:112"><Phone size={16} aria-hidden="true" /> 112</a>
-          <a className="sh-btn-safe" href="tel:181"><Phone size={16} aria-hidden="true" /> 181</a>
-          <Link to="/rights" className="sh-btn sh-btn-ghost">{t('Know Your Rights')}</Link>
-        </div>
-      </section>
+      <Reveal>
+        <section className="sh-safety">
+          <span className="sh-safety-tile">
+            <Shield size={22} aria-hidden="true" />
+          </span>
+          <div className="min-w-0">
+            <h2 className="font-display font-extrabold">{t('Need Support Right Now?')}</h2>
+            <p className="text-sm md:text-base mt-1 leading-relaxed">
+              {t('Emergency:')} <strong>112</strong> · {t('Women Helpline (Mission Shakti, One Stop Centres):')} <strong>181</strong> · {t('Child Helpline:')} <strong>1098</strong>
+            </p>
+          </div>
+          <div className="sm:ml-auto flex gap-2.5 flex-wrap">
+            <a className="sh-btn-safe min-h-[44px]" href="tel:112"><Phone size={16} aria-hidden="true" /> 112</a>
+            <a className="sh-btn-safe min-h-[44px]" href="tel:181"><Phone size={16} aria-hidden="true" /> 181</a>
+            <Link to="/rights" className="sh-btn sh-btn-ghost min-h-[44px]">{t('Know Your Rights')}</Link>
+          </div>
+        </section>
+      </Reveal>
     </main>
   );
 }

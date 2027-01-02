@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import {
   ArrowLeft,
   Award,
@@ -19,6 +19,7 @@ import {
 import { getStatusBadgeMeta, useSchemeCatalog } from '../data/schemeCatalog';
 import { buildGoogleAiUrl } from '../components/CatalogCard';
 import ReportIssueModal from '../components/ReportIssueModal';
+import { EASE_OUT } from '../components/Reveal';
 import { useBookmarks } from '../utils/bookmarks';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -40,6 +41,7 @@ export default function SchemeDetails() {
   const { id } = useParams();
   const navigate = useNavigate();
   const { t } = useLanguage();
+  const reduced = useReducedMotion();
   const { schemes, loading, error } = useSchemeCatalog();
   const { isBookmarked, toggleBookmark } = useBookmarks();
   const [reportOpen, setReportOpen] = useState(false);
@@ -56,7 +58,7 @@ export default function SchemeDetails() {
             {t('Could not load scraped schemes: {error}', { error: error.message })}
           </p>
         )}
-        <Link to="/schemes" className="sh-btn sh-btn-ghost text-sm">
+        <Link to="/schemes" className="sh-btn sh-btn-ghost text-sm min-h-[44px]">
           {t('← Back to Schemes')}
         </Link>
       </main>
@@ -73,25 +75,26 @@ export default function SchemeDetails() {
   const googleAiUrl = buildGoogleAiUrl(scheme);
 
   return (
-    <main id="main" className="py-12 md:py-16">
+    <main id="main" className="py-8 md:py-14">
       <div className="wrap max-w-5xl">
         <button
           type="button"
           onClick={() => (window.history.length > 1 ? navigate(-1) : navigate('/schemes'))}
-          className="inline-flex items-center gap-2 text-sm font-bold text-[var(--plum7)] hover:underline mb-6 bg-transparent border-0 p-0 cursor-pointer"
+          className="inline-flex items-center gap-2 text-sm font-bold text-[var(--plum7)] hover:underline mb-4 min-h-[44px] bg-transparent border-0 px-0 py-2 cursor-pointer"
         >
           <ArrowLeft size={16} aria-hidden="true" />
           {t('← Back to Schemes').replace('← ', '')}
         </button>
 
         <motion.article
-          initial={{ opacity: 0, y: 18 }}
+          initial={reduced ? false : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          className="sh-card p-6 md:p-10"
+          transition={{ duration: 0.35, ease: EASE_OUT }}
+          className="sh-card p-5 sm:p-7 md:p-10"
         >
           {/* Header */}
           <div className="flex items-start justify-between gap-4 mb-6">
-            <div>
+            <div className="min-w-0">
               <div className="flex flex-wrap gap-2 mb-3">
                 <span className="sh-kind-pill">{scheme.category}</span>
                 <span className={`text-xs font-bold uppercase px-3 py-1 rounded-full ${statusMeta.className}`}>
@@ -101,7 +104,7 @@ export default function SchemeDetails() {
                   {scheme.type}
                 </span>
               </div>
-              <h1 className="text-3xl md:text-4xl font-extrabold text-[var(--plum9)] mb-3">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[var(--plum9)] mb-3 break-words">
                 {scheme.name}
               </h1>
               <p className="text-base md:text-lg text-[var(--muted)] leading-relaxed">
@@ -114,48 +117,48 @@ export default function SchemeDetails() {
               onClick={() => toggleBookmark(scheme.id)}
               aria-pressed={bookmarked}
               aria-label={bookmarked ? t('Remove {name} from saved', { name: scheme.name }) : t('Save {name}', { name: scheme.name })}
-              className="sh-save-btn shrink-0"
+              className="sh-save-btn shrink-0 min-w-[44px] min-h-[44px]"
             >
               <Bookmark size={18} aria-hidden="true" />
             </button>
           </div>
 
           {/* Quick Overview Strip */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-8">
-            <div className="sh-meta-box">
-              <p className="text-xs font-bold uppercase tracking-wide text-[var(--muted)] flex items-center gap-1.5 mb-1">
-                <Users size={14} className="text-[var(--plum6)]" aria-hidden="true" />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 items-stretch mb-8">
+            <div className="sh-meta-box h-full min-w-0">
+              <p className="text-xs font-bold uppercase tracking-wide text-[var(--muted)] flex items-center gap-1.5 mb-1.5">
+                <Users size={14} className="text-[var(--plum6)] shrink-0" aria-hidden="true" />
                 {t('Target Beneficiaries')}
               </p>
-              <p className="text-sm font-semibold text-[var(--plum9)]">{scheme.beneficiaries}</p>
+              <p className="text-sm font-semibold text-[var(--plum9)] break-words">{scheme.beneficiaries}</p>
             </div>
 
             {scheme.provider && (
-              <div className="sh-meta-box">
-                <p className="text-xs font-bold uppercase tracking-wide text-[var(--muted)] flex items-center gap-1.5 mb-1">
-                  <Landmark size={14} className="text-[var(--plum6)]" aria-hidden="true" />
+              <div className="sh-meta-box h-full min-w-0">
+                <p className="text-xs font-bold uppercase tracking-wide text-[var(--muted)] flex items-center gap-1.5 mb-1.5">
+                  <Landmark size={14} className="text-[var(--plum6)] shrink-0" aria-hidden="true" />
                   {t('Provider')}
                 </p>
-                <p className="text-sm font-semibold text-[var(--plum9)]">{scheme.provider}</p>
+                <p className="text-sm font-semibold text-[var(--plum9)] break-words">{scheme.provider}</p>
               </div>
             )}
 
             {scheme.state && (
-              <div className="sh-meta-box">
-                <p className="text-xs font-bold uppercase tracking-wide text-[var(--muted)] flex items-center gap-1.5 mb-1">
-                  <MapPin size={14} className="text-[var(--plum6)]" aria-hidden="true" />
+              <div className="sh-meta-box h-full min-w-0">
+                <p className="text-xs font-bold uppercase tracking-wide text-[var(--muted)] flex items-center gap-1.5 mb-1.5">
+                  <MapPin size={14} className="text-[var(--plum6)] shrink-0" aria-hidden="true" />
                   {t('State / Coverage')}
                 </p>
-                <p className="text-sm font-semibold text-[var(--plum9)]">{scheme.state}</p>
+                <p className="text-sm font-semibold text-[var(--plum9)] break-words">{scheme.state}</p>
               </div>
             )}
 
-            <div className="sh-meta-box">
-              <p className="text-xs font-bold uppercase tracking-wide text-[var(--muted)] flex items-center gap-1.5 mb-1">
-                <Calendar size={14} className="text-[var(--plum6)]" aria-hidden="true" />
+            <div className="sh-meta-box h-full min-w-0">
+              <p className="text-xs font-bold uppercase tracking-wide text-[var(--muted)] flex items-center gap-1.5 mb-1.5">
+                <Calendar size={14} className="text-[var(--plum6)] shrink-0" aria-hidden="true" />
                 {t('Deadline')}
               </p>
-              <p className="text-sm font-bold text-[var(--plum7)]">
+              <p className="text-sm font-bold text-[var(--plum7)] break-words">
                 {scheme.deadline}
                 {scheme.applicationMode ? ` · ${scheme.applicationMode}` : ''}
               </p>
@@ -163,64 +166,64 @@ export default function SchemeDetails() {
           </div>
 
           {/* Detailed Pointer Sections */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-            <section className="bg-[var(--page)] rounded-[18px] p-5 border border-[var(--line)]">
-              <h2 className="text-lg font-extrabold text-[var(--plum9)] mb-3 flex items-center gap-2">
-                <CheckCircle2 size={18} className="text-[var(--plum6)]" aria-hidden="true" />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch mb-8">
+            <section className="bg-[var(--page)] rounded-[18px] p-5 sm:p-6 border border-[var(--line)] h-full flex flex-col min-w-0">
+              <h2 className="text-lg font-extrabold text-[var(--plum9)] mb-3.5 pb-2.5 border-b border-[var(--line)] flex items-center gap-2.5">
+                <CheckCircle2 size={18} className="text-[var(--plum6)] shrink-0" aria-hidden="true" />
                 {t('Eligibility')}
               </h2>
-              <ul className="space-y-2.5 text-sm text-[var(--ink)]">
+              <ul className="space-y-2.5 text-sm text-[var(--ink)] flex-1">
                 {eligibilityPoints.map((point, idx) => (
                   <li key={idx} className="flex items-start gap-2.5 leading-relaxed">
                     <span className="w-1.5 h-1.5 rounded-full bg-[var(--plum6)] shrink-0 mt-2" aria-hidden="true" />
-                    <span>{point}</span>
+                    <span className="min-w-0 break-words">{point}</span>
                   </li>
                 ))}
               </ul>
             </section>
 
-            <section className="bg-[var(--page)] rounded-[18px] p-5 border border-[var(--line)]">
-              <h2 className="text-lg font-extrabold text-[var(--plum9)] mb-3 flex items-center gap-2">
-                <Award size={18} className="text-[var(--gold)]" aria-hidden="true" />
+            <section className="bg-[var(--page)] rounded-[18px] p-5 sm:p-6 border border-[var(--line)] h-full flex flex-col min-w-0">
+              <h2 className="text-lg font-extrabold text-[var(--plum9)] mb-3.5 pb-2.5 border-b border-[var(--line)] flex items-center gap-2.5">
+                <Award size={18} className="text-[var(--gold)] shrink-0" aria-hidden="true" />
                 {t('Benefits')}
               </h2>
-              <ul className="space-y-2.5 text-sm text-[var(--ink)]">
+              <ul className="space-y-2.5 text-sm text-[var(--ink)] flex-1">
                 {benefitPoints.map((point, idx) => (
                   <li key={idx} className="flex items-start gap-2.5 leading-relaxed">
                     <span className="w-1.5 h-1.5 rounded-full bg-[var(--gold)] shrink-0 mt-2" aria-hidden="true" />
-                    <span>{point}</span>
+                    <span className="min-w-0 break-words">{point}</span>
                   </li>
                 ))}
               </ul>
             </section>
 
-            <section className="bg-[var(--page)] rounded-[18px] p-5 border border-[var(--line)]">
-              <h2 className="text-lg font-extrabold text-[var(--plum9)] mb-3 flex items-center gap-2">
-                <FileText size={18} className="text-[var(--safe)]" aria-hidden="true" />
+            <section className="bg-[var(--page)] rounded-[18px] p-5 sm:p-6 border border-[var(--line)] h-full flex flex-col min-w-0">
+              <h2 className="text-lg font-extrabold text-[var(--plum9)] mb-3.5 pb-2.5 border-b border-[var(--line)] flex items-center gap-2.5">
+                <FileText size={18} className="text-[var(--safe)] shrink-0" aria-hidden="true" />
                 {t('Required Documents')}
               </h2>
-              <ul className="space-y-2.5 text-sm text-[var(--ink)]">
+              <ul className="space-y-2.5 text-sm text-[var(--ink)] flex-1">
                 {documentPoints.map((point, idx) => (
                   <li key={idx} className="flex items-start gap-2.5 leading-relaxed">
                     <CheckCircle2 size={15} className="text-[var(--safe)] shrink-0 mt-1" aria-hidden="true" />
-                    <span>{point}</span>
+                    <span className="min-w-0 break-words">{point}</span>
                   </li>
                 ))}
               </ul>
             </section>
 
-            <section className="bg-[var(--page)] rounded-[18px] p-5 border border-[var(--line)]">
-              <h2 className="text-lg font-extrabold text-[var(--plum9)] mb-3 flex items-center gap-2">
-                <ClipboardList size={18} className="text-[var(--plum7)]" aria-hidden="true" />
+            <section className="bg-[var(--page)] rounded-[18px] p-5 sm:p-6 border border-[var(--line)] h-full flex flex-col min-w-0">
+              <h2 className="text-lg font-extrabold text-[var(--plum9)] mb-3.5 pb-2.5 border-b border-[var(--line)] flex items-center gap-2.5">
+                <ClipboardList size={18} className="text-[var(--plum7)] shrink-0" aria-hidden="true" />
                 {t('Application Process')}
               </h2>
-              <ol className="space-y-2.5 text-sm text-[var(--ink)]">
+              <ol className="space-y-2.5 text-sm text-[var(--ink)] flex-1">
                 {processPoints.map((point, idx) => (
                   <li key={idx} className="flex items-start gap-2.5 leading-relaxed">
-                    <span className="w-5 h-5 rounded-full bg-[var(--plum1)] text-[var(--plum9)] font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                    <span className="w-5 h-5 rounded-full bg-[var(--plum1)] text-[var(--plum9)] font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5 tabular-nums">
                       {idx + 1}
                     </span>
-                    <span>{point}</span>
+                    <span className="min-w-0 break-words">{point}</span>
                   </li>
                 ))}
               </ol>
@@ -234,7 +237,7 @@ export default function SchemeDetails() {
                 href={scheme.officialLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="sh-btn sh-btn-primary flex-1 text-center"
+                className="sh-btn sh-btn-primary flex-1 text-center min-h-[44px]"
               >
                 {t('Apply on Official Portal')} <ExternalLink size={16} aria-hidden="true" />
               </a>
@@ -248,7 +251,7 @@ export default function SchemeDetails() {
               href={googleAiUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="sh-btn sh-btn-gold flex-1 text-center"
+              className="sh-btn sh-btn-gold flex-1 text-center min-h-[44px]"
               title="Opens Google AI Mode with a detailed prompt for this scheme"
             >
               <Sparkles size={17} aria-hidden="true" />
@@ -259,7 +262,7 @@ export default function SchemeDetails() {
 
           {/* Report Wrong / Missing Information Note */}
           <div className="mt-6 rounded-[16px] bg-[var(--plum0)] border border-[var(--line)] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <p className="text-sm text-[var(--ink)] flex items-start sm:items-center gap-2.5">
+            <p className="text-sm text-[var(--ink)] flex items-start sm:items-center gap-2.5 min-w-0">
               <Flag size={17} className="text-[var(--plum6)] shrink-0 mt-0.5 sm:mt-0" aria-hidden="true" />
               <span>
                 {t('Found wrong, outdated, or missing information on this page? Kindly contact us.')}
@@ -268,7 +271,7 @@ export default function SchemeDetails() {
             <button
               type="button"
               onClick={() => setReportOpen(true)}
-              className="sh-btn sh-btn-ghost text-sm min-h-[38px] px-4 shrink-0"
+              className="sh-btn sh-btn-ghost text-sm min-h-[44px] px-4 shrink-0"
             >
               <Flag size={15} className="text-[var(--plum6)]" aria-hidden="true" />
               <span>{t('Report an issue')}</span>

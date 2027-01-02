@@ -174,7 +174,7 @@ def infer_category_and_tags(
         "Entrepreneurship & Employment": [
             "entrepreneur", "business", "startup", "mudra", "stand-up", "stand up",
             "msme", "enterprise", "self-employment", "loan", "credit", "shg",
-            "self help group", "lakhpati didi", "drone didi", "uydogini", "udyogini",
+            "self help group", "lakhpati didi", "drone didi", "udyogini",
             "mahila e-haat", "bima sakhi", "employment", "rozgar", "working women",
         ],
         "Health, Maternity & Nutrition": [

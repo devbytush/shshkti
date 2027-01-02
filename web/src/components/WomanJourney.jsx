@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
-import { motion, useReducedMotion } from 'framer-motion';
+import { useReducedMotion } from 'framer-motion';
 import { Sparkles } from 'lucide-react';
 import { lifeStages } from '../data/lifeStages';
 import JourneyTimeline from './JourneyTimeline';
@@ -34,13 +34,7 @@ export default function WomanJourney() {
       </div>
 
       <div className="relative z-10 wrap">
-        <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 18 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.5 }}
-          className="text-center max-w-3xl mx-auto mb-14 md:mb-18"
-        >
+        <div className="text-center max-w-3xl mx-auto mb-14 md:mb-18">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--plum1)] px-4 py-1.5 text-xs font-extrabold uppercase tracking-widest text-[var(--plum7)] mb-4">
             <Sparkles size={13} className="text-[var(--plum6)]" />
             {t("Woman's Age Journey")}
@@ -56,7 +50,7 @@ export default function WomanJourney() {
           <p className="text-base sm:text-lg text-[var(--muted)] leading-relaxed">
             {t('Every stage of her life brings new opportunities, possibilities and independence.')}
           </p>
-        </motion.div>
+        </div>
 
         <JourneyTimeline stages={lifeStages} shouldReduceMotion={shouldReduceMotion} />
 

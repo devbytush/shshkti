@@ -1,0 +1,50 @@
+{
+  "checked_at_utc": "2027-01-02T12:49:52.885172+00:00",
+  "has_changes": false,
+  "aborted": false,
+  "aborted_reason": null,
+  "malformed_dropped": 0,
+  "total_existing": 750,
+  "total_staged": 750,
+  "added_count": 0,
+  "updated_count": 0,
+  "unchanged_count": 750,
+  "removed_count": 0,
+  "added_ids": [],
+  "updated_ids": [],
+  "removed_ids": [],
+  "sources_status": {
+    "vikaspedia": {
+      "status": "skipped",
+      "records": 611,
+      "previous_records": 611,
+      "attempts": 0,
+      "duration_ms": 0,
+      "error": null
+    },
+    "nsp": {
+      "status": "skipped",
+      "records": 31,
+      "previous_records": 31,
+      "attempts": 0,
+      "duration_ms": 0,
+      "error": null
+    },
+    "state_central": {
+      "status": "skipped",
+      "records": 82,
+      "previous_records": 82,
+      "attempts": 0,
+      "duration_ms": 0,
+      "error": null
+    },
+    "buddy4study": {
+      "status": "skipped",
+      "records": 185,
+      "previous_records": 185,
+      "attempts": 0,
+      "duration_ms": 0,
+      "error": null
+    }
+  }
+}

@@ -99,11 +99,11 @@ export default function CatalogCard({
 
       <dl className="sh-meta-box grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm m-0">
         <div>
-          <dt className="text-xs font-bold uppercase tracking-wide text-[var(--muted)]">{t('Who can apply')}</dt>
+          <dt className="text-xs font-bold uppercase tracking-wide text-[var(--muted)]">{t('Eligibility')}</dt>
           <dd className="m-0 font-medium text-[var(--ink)] mt-1 leading-relaxed">{fullEligibility}</dd>
         </div>
         <div>
-          <dt className="text-xs font-bold uppercase tracking-wide text-[var(--muted)]">{t('Amount / Benefit')}</dt>
+          <dt className="text-xs font-bold uppercase tracking-wide text-[var(--muted)]">{t('Benefit')}</dt>
           <dd className="m-0 font-medium text-[var(--ink)] mt-1 leading-relaxed">{fullBenefits}</dd>
         </div>
         <div>
@@ -112,7 +112,7 @@ export default function CatalogCard({
         </div>
       </dl>
 
-      <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+      <div className="flex flex-wrap items-center justify-between gap-3 pt-2.5 mt-0.5 border-t border-[var(--line)]/70">
         {item.officialLink ? (
           <a
             href={item.officialLink}
@@ -136,13 +136,13 @@ export default function CatalogCard({
             href={buildGoogleAiUrl(item)}
             target="_blank"
             rel="noopener noreferrer"
-            className="sh-btn sh-btn-ghost text-sm min-h-[40px] px-4"
+            className="sh-btn sh-btn-ghost text-sm min-h-[44px] sm:min-h-[40px] px-4"
             title="Get a full AI-powered explanation on Google AI Mode"
           >
             <Sparkles size={15} className="text-[var(--gold)]" aria-hidden="true" />
             <span>{t('Learn more')}</span>
           </a>
-          <Link to={`/scheme/${item.id}`} className="sh-btn sh-btn-primary text-sm min-h-[40px] px-5">
+          <Link to={`/scheme/${item.id}`} className="sh-btn sh-btn-primary text-sm min-h-[44px] sm:min-h-[40px] px-5">
             {t('View details')}
           </Link>
         </div>

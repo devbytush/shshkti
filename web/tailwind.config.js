@@ -1,5 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  future: {
+    hoverOnlyWhenSupported: true,
+  },
   content: ['./index.html', './src/**/*.{js,jsx,ts,tsx}'],
   theme: {
     extend: {
@@ -30,8 +33,8 @@ export default {
         page: '#FFF9F5',
       },
       fontFamily: {
-        display: ['"Bricolage Grotesque"', '"Hind"', 'sans-serif'],
-        sans: ['"Hind"', 'system-ui', 'sans-serif'],
+        display: ['"Bricolage Grotesque"', '"Bricolage Fallback"', '"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+        sans: ['"Plus Jakarta Sans"', '"Plus Jakarta Fallback"', '"Noto Sans Devanagari"', 'system-ui', 'sans-serif'],
       },
       borderRadius: {
         control: '12px',

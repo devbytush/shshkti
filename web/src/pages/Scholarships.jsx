@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Award, GraduationCap, Search, ShieldAlert, SlidersHorizontal, X } from 'lucide-react';
+import { GraduationCap, Search, ShieldAlert, SlidersHorizontal, X } from 'lucide-react';
 import CatalogCard from '../components/CatalogCard';
+import CatalogCardSkeleton from '../components/CatalogCardSkeleton';
 import {
   isActiveStatus,
   isScholarshipItem,
@@ -61,6 +62,7 @@ export default function Scholarships() {
     if (paramTab !== null) setActiveTab(paramTab);
     if (paramStage !== null) setSelectedStage(paramStage);
     if (paramState !== null) setSelectedState(paramState);
+    setCurrentPage(1);
   }, [searchParams]);
 
   const allScholarships = useMemo(() => schemes.filter(isScholarshipItem), [schemes]);
@@ -168,9 +170,10 @@ export default function Scholarships() {
   }, [baseForStageCounts, selectedStage, sortBy]);
 
   const pageCount = Math.max(1, Math.ceil(filteredScholarships.length / pageSize));
+  const safePage = Math.min(currentPage, pageCount);
   const visibleScholarships = showAll
     ? filteredScholarships
-    : filteredScholarships.slice((currentPage - 1) * pageSize, currentPage * pageSize);
+    : filteredScholarships.slice((safePage - 1) * pageSize, safePage * pageSize);
 
   const hasFilters = Boolean(
     query ||
@@ -194,29 +197,27 @@ export default function Scholarships() {
   };
 
   return (
-    <main id="main" className="wrap py-12 md:py-16">
+    <main id="main" className="wrap py-8 md:py-12">
       {/* Header */}
-      <div className="mb-8">
-        <span className="sh-kind-pill mb-3">
-          <Award size={14} aria-hidden="true" /> {t('Complete Scholarship & Fellowship Directory')}
-        </span>
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div>
-            <h1 className="text-[clamp(28px,4vw,44px)] font-extrabold text-[var(--plum9)] mb-2 flex items-center gap-3">
-              <GraduationCap className="hidden sm:inline text-[var(--plum6)]" size={34} aria-hidden="true" />
-              {t('All Scholarships')}
-            </h1>
-            <p className="text-[var(--muted)] max-w-3xl text-base md:text-lg">
-              {t('Browse and search all {count} central, state, private/CSR scholarships and research fellowships in one place. Non-repayable grants come first before any loan.', { count: allScholarships.length })}
-            </p>
-            {loading && <p className="text-sm text-[var(--muted)] mt-2">{t('Loading full scholarship catalog…')}</p>}
-            {error && <p className="text-sm text-red-700 mt-2">{t('Could not load scraped scholarships: {error}', { error: error.message })}</p>}
-          </div>
-          <Link to="/education" className="sh-btn sh-btn-ghost text-sm shrink-0">
-            {t('Education & Loans Guide →')}
-          </Link>
+      <header className="sh-page-hero flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div className="min-w-0">
+          <h1 className="flex items-center gap-3">
+            <GraduationCap className="hidden sm:inline text-[var(--gold)]" size={34} aria-hidden="true" />
+            {t('All Scholarships')}
+          </h1>
+          <p className="max-w-3xl">
+            {t('Browse and search all {count} central, state, private/CSR scholarships and research fellowships in one place. Non-repayable grants come first before any loan.', { count: allScholarships.length })}
+          </p>
+          {loading && <p className="sr-only">{t('Loading full scholarship catalog…')}</p>}
+          {error && <p className="text-sm text-[#FFE0E6] font-semibold mt-2">{t('Could not load scraped scholarships: {error}', { error: error.message })}</p>}
         </div>
-      </div>
+        <Link
+          to="/education"
+          className="sh-btn sh-btn-gold text-sm shrink-0 self-start md:self-end whitespace-nowrap h-[44px] px-4"
+        >
+          {t('Education & Loans Guide →')}
+        </Link>
+      </header>
 
       {/* Search & Quick Keywords */}
       <div className="bg-white rounded-[20px] border-[1.5px] border-[var(--line)] p-5 mb-6 shadow-[0_10px_28px_rgba(59,10,36,0.06)]">
@@ -262,7 +263,7 @@ export default function Scholarships() {
                   setQuery(active ? '' : kw);
                   setCurrentPage(1);
                 }}
-                className={`text-xs font-semibold px-3 py-1.5 rounded-full transition-colors border ${
+                className={`text-xs font-semibold px-3 py-1.5 rounded-full transition-colors duration-150 border ${
                   active
                     ? 'bg-[var(--plum7)] text-white border-[var(--plum7)]'
                     : 'bg-[var(--plum0)] text-[var(--plum9)] border-[var(--line)] hover:bg-[var(--plum1)]'
@@ -287,7 +288,7 @@ export default function Scholarships() {
                   setActiveTab(tab.id);
                   setCurrentPage(1);
                 }}
-                className={`sh-btn text-sm min-h-[38px] px-4 ${
+                className={`sh-btn text-sm min-h-[38px] px-4 transition-colors duration-150 ${
                   active ? 'sh-btn-primary' : 'sh-btn-ghost'
                 }`}
               >
@@ -319,7 +320,7 @@ export default function Scholarships() {
       <div className="grid grid-cols-1 lg:grid-cols-[270px_1fr] gap-7 items-start">
         <aside
           aria-label={t('Filters')}
-          className={`sh-filter-panel lg:sticky lg:top-24 space-y-5 ${
+          className={`sh-filter-panel lg:sticky lg:top-24 lg:self-start space-y-5 ${
             mobileFiltersOpen ? 'block' : 'hidden lg:block'
           }`}
         >
@@ -494,7 +495,13 @@ export default function Scholarships() {
             </div>
           </div>
 
-          {visibleScholarships.length > 0 ? (
+          {loading && visibleScholarships.length === 0 ? (
+            <div className="grid grid-cols-1 gap-4 mb-10" aria-label={t('Loading scholarships')}>
+              {[0, 1, 2].map((i) => (
+                <CatalogCardSkeleton key={i} showStages />
+              ))}
+            </div>
+          ) : visibleScholarships.length > 0 ? (
             <div className="grid grid-cols-1 gap-4 mb-10">
               {visibleScholarships.map((item, idx) => (
                 <CatalogCard
@@ -544,25 +551,25 @@ export default function Scholarships() {
               <button
                 type="button"
                 onClick={() => {
-                  setCurrentPage((p) => Math.max(1, p - 1));
+                  setCurrentPage((p) => Math.max(1, Math.min(p, pageCount) - 1));
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                disabled={currentPage === 1}
-                className="sh-btn sh-btn-ghost text-sm min-h-[40px] px-4 disabled:opacity-45"
+                disabled={safePage === 1}
+                className="sh-btn sh-btn-ghost text-sm min-h-[44px] sm:min-h-[40px] px-5 disabled:opacity-45"
               >
                 {t('Previous')}
               </button>
               <span className="text-sm font-semibold text-[var(--muted)]">
-                {t('Page {page} of {total}', { page: currentPage, total: pageCount })}
+                {t('Page {page} of {total}', { page: safePage, total: pageCount })}
               </span>
               <button
                 type="button"
                 onClick={() => {
-                  setCurrentPage((p) => Math.min(pageCount, p + 1));
+                  setCurrentPage((p) => Math.min(pageCount, Math.min(p, pageCount) + 1));
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                disabled={currentPage === pageCount}
-                className="sh-btn sh-btn-ghost text-sm min-h-[40px] px-4 disabled:opacity-45"
+                disabled={safePage === pageCount}
+                className="sh-btn sh-btn-ghost text-sm min-h-[44px] sm:min-h-[40px] px-5 disabled:opacity-45"
               >
                 {t('Next')}
               </button>

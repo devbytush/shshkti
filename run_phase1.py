@@ -64,10 +64,15 @@ def main() -> None:
         action="store_true",
         help="Run fault-tolerant scrape/merge and only write records that changed",
     )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Run incremental diff and print summary without modifying live files or reports",
+    )
     args = parser.parse_args()
 
-    if args.incremental:
-        incremental_update.run(skip_scrape=args.skip_scrape)
+    if args.incremental or args.dry_run:
+        incremental_update.run(skip_scrape=args.skip_scrape, dry_run=args.dry_run)
         return
 
     raw_dir = Path("data/raw")

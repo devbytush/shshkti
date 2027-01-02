@@ -9,9 +9,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: shshkti-scheme-sync
+  cancel-in-progress: false
+
 jobs:
   sync-schemes:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
       - name: Checkout repository
@@ -29,15 +34,75 @@ jobs:
       - name: Run incremental scraper update check
         run: python run_phase1.py --incremental
 
-      - name: Commit and push only if dataset changed
+      - name: Write sync summary
+        if: always()
         run: |
-          if git diff --quiet web/public/scrapedSchemes.json data/shshkti_schemes.json; then
-            echo "No scheme or scholarship changes detected. Skipping commit."
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          report_path = Path("data/update_report.json")
+          if not summary_path:
+              raise SystemExit(0)
+
+          lines = ["## Daily Scheme & Scholarship Sync", ""]
+          if not report_path.exists():
+              lines.append("> `data/update_report.json` was not produced on this run.")
+          else:
+              r = json.loads(report_path.read_text(encoding="utf-8"))
+              lines.extend([
+                  f"- **Checked at (UTC):** `{r.get('checked_at_utc', 'unknown')}`",
+                  f"- **Has changes:** `{r.get('has_changes', False)}`",
+                  f"- **Aborted:** `{r.get('aborted', False)}`",
+              ])
+              if r.get("aborted_reason"):
+                  lines.append(f"- **Aborted reason:** {r['aborted_reason']}")
+              lines.extend([
+                  f"- **Added / Updated / Removed:** `{r.get('added_count', 0)}` / `{r.get('updated_count', 0)}` / `{r.get('removed_count', 0)}`",
+                  f"- **Total staged:** `{r.get('total_staged', r.get('total_after', 'n/a'))}`",
+                  "",
+              ])
+              sources = r.get("sources_status") or {}
+              if sources:
+                  lines.extend([
+                      "### Source Health",
+                      "",
+                      "| Source | Status | Records | Prev | Attempts | Duration (ms) | Error |",
+                      "| --- | --- | ---: | ---: | ---: | ---: | --- |",
+                  ])
+                  for name, info in sources.items():
+                      err = str(info.get("error") or "").replace("|", "\\|").replace("\n", " ")[:120]
+                      lines.append(
+                          f"| `{name}` | `{info.get('status', 'unknown')}` | "
+                          f"{info.get('records', '-')} | {info.get('previous_records', '-')} | "
+                          f"{info.get('attempts', '-')} | {info.get('duration_ms', '-')} | {err} |"
+                      )
+
+          with open(summary_path, "a", encoding="utf-8") as f:
+              f.write("\n".join(lines) + "\n")
+          PY
+
+      - name: Commit and push updated report and dataset changes
+        run: |
+          for path in data/update_report.json web/public/update_report.json data/raw data/shshkti_schemes.json data/dataset_report.json web/public/scrapedSchemes.json; do
+            if [ -e "$path" ]; then
+              git add "$path"
+            fi
+          done
+
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
             exit 0
+          fi
+
+          if git diff --staged --quiet -- web/public/scrapedSchemes.json data/shshkti_schemes.json; then
+            COMMIT_MSG="chore(data): update daily sync check report"
+          else
+            COMMIT_MSG="chore(data): incremental 24h scheme & scholarship update"
           fi
 
           git config user.name "shshkti-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/raw data/shshkti_schemes.json data/update_report.json web/public/scrapedSchemes.json
-          git commit -m "chore(data): incremental 24h scheme & scholarship update"
+          git commit -m "$COMMIT_MSG"
           git push

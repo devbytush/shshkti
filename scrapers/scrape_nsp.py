@@ -225,9 +225,12 @@ def run(output_path: Path, max_workers: int = 8) -> list[dict[str, Any]]:
     with ThreadPoolExecutor(max_workers=max_workers) as pool:
         futs = [pool.submit(_process_nsp_item, it) for it in raw_items]
         for fut in as_completed(futs):
-            rec = fut.result()
-            if rec:
-                records.append(rec)
+            try:
+                rec = fut.result()
+                if rec:
+                    records.append(rec)
+            except Exception as exc:  # noqa: BLE001
+                print(f"[NSP] Warning: skipped item due to parse error ({exc})")
 
     print(f"[NSP] Extracted {len(records)} NSP scholarships.")
     output_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,9 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
-  <rect x="2" y="2" width="44" height="44" rx="14" fill="#5E1239"/>
-  <rect x="2.75" y="2.75" width="42.5" height="42.5" rx="13.25" stroke="#E8A100" stroke-opacity="0.45" stroke-width="1.5"/>
-  <circle cx="24" cy="17.5" r="5.5" fill="#E8A100"/>
-  <path d="M23 36C14.5 34.5 10 27 11.5 19.5C16.5 21.5 20.5 27.5 23 36Z" fill="#D63F7D"/>
-  <path d="M25 36C33.5 34.5 38 27 36.5 19.5C31.5 21.5 27.5 27.5 25 36Z" fill="#D63F7D"/>
-  <path d="M24 36.5C19 30 19.5 22 24 18C28.5 22 29 30 24 36.5Z" fill="#FCE4EC"/>
-  <path d="M15 37.5C18.5 39.2 29.5 39.2 33 37.5" stroke="#E8A100" stroke-width="2.2" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="crest" x1="4" y1="2" x2="44" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#851E50" />
+      <stop offset="55%" stop-color="#521032" />
+      <stop offset="100%" stop-color="#2F071C" />
+    </linearGradient>
+    <linearGradient id="gold" x1="24" y1="8" x2="24" y2="39" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE08A" />
+      <stop offset="100%" stop-color="#D99000" />
+    </linearGradient>
+    <linearGradient id="rose" x1="24" y1="18" x2="24" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F05A97" />
+      <stop offset="100%" stop-color="#B02A63" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="13.5" fill="url(#crest)" />
+  <rect x="2.75" y="2.75" width="42.5" height="42.5" rx="12.75" stroke="#FFD166" stroke-opacity="0.4" stroke-width="1.25" />
+  <circle cx="24" cy="11.6" r="3.1" fill="url(#gold)" />
+  <path d="M22.2 37.8C14.2 37.5 8.8 32.8 8.3 25.4C12.9 26.2 17.6 30.2 22.2 37.8Z" fill="url(#gold)" />
+  <path d="M25.8 37.8C33.8 37.5 39.2 32.8 39.7 25.4C35.1 26.2 30.4 30.2 25.8 37.8Z" fill="url(#gold)" />
+  <path d="M22.8 36C16.3 33.4 13.4 26.2 15.3 18.8C19.5 21.8 21.9 28.4 22.8 36Z" fill="url(#rose)" />
+  <path d="M25.2 36C31.7 33.4 34.6 26.2 32.7 18.8C28.5 21.8 26.1 28.4 25.2 36Z" fill="url(#rose)" />
+  <path d="M24 35.4C19.2 29.8 19.6 21.4 24 16.4C28.4 21.4 28.8 29.8 24 35.4Z" fill="#FFF4F7" />
+  <path d="M17.5 39.3C21.2 40.5 26.8 40.5 30.5 39.3" stroke="#FFD166" stroke-opacity="0.85" stroke-width="1.6" stroke-linecap="round" />
 </svg>

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { Award, Search, SlidersHorizontal, X } from 'lucide-react';
 import CatalogCard from '../components/CatalogCard';
+import CatalogCardSkeleton from '../components/CatalogCardSkeleton';
 import { categories, ageGroups, states } from '../data/schemes';
 import {
   isScholarshipItem,
@@ -50,6 +51,7 @@ export default function Schemes() {
     if (paramQ !== null) setSearchQuery(paramQ);
     if (paramState !== null) setSelectedState(paramState);
     if (paramAge !== null) setSelectedAgeGroup(paramAge);
+    setCurrentPage(1);
   }, [searchParams]);
 
   const matchesTab = (item, tabId) => {
@@ -128,9 +130,10 @@ export default function Schemes() {
   ]);
 
   const pageCount = Math.max(1, Math.ceil(filteredSchemes.length / pageSize));
+  const safePage = Math.min(currentPage, pageCount);
   const visibleSchemes = filteredSchemes.slice(
-    (currentPage - 1) * pageSize,
-    currentPage * pageSize
+    (safePage - 1) * pageSize,
+    safePage * pageSize
   );
 
   const hasFilters = Boolean(
@@ -159,28 +162,29 @@ export default function Schemes() {
   ].filter(Boolean);
 
   return (
-    <main id="main" className="wrap py-12 md:py-16">
+    <main id="main" className="wrap py-8 md:py-12">
       {/* Page Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-        <div>
-          <h1 className="text-[clamp(28px,4vw,42px)] font-extrabold text-[var(--plum9)] mb-2">
-            {t('Explore Schemes & Support')}
-          </h1>
-          <p className="text-[var(--muted)] max-w-2xl text-base md:text-lg">
+      <header className="sh-page-hero flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div className="min-w-0">
+          <h1>{t('Explore Schemes & Support')}</h1>
+          <p className="max-w-2xl">
             {t('Browse government welfare schemes and financial support. Scholarships and fellowships are listed in the dedicated directory.')}
           </p>
-          {loading && <p className="text-sm text-[var(--muted)] mt-2">{t('Loading the full scheme catalog…')}</p>}
+          {loading && <p className="sr-only">{t('Loading the full scheme catalog…')}</p>}
           {error && (
-            <p className="text-sm text-red-700 mt-2">
+            <p className="text-sm text-[#FFE0E6] font-semibold mt-2">
               {t('Could not load scraped schemes: {error}', { error: error.message })}
             </p>
           )}
         </div>
-        <Link to="/scholarships" className="sh-btn sh-btn-ghost text-sm shrink-0">
-          <Award size={17} className="text-[var(--plum6)]" aria-hidden="true" />
-          {t('Browse Scholarships & Fellowships →')}
+        <Link
+          to="/scholarships"
+          className="sh-btn sh-btn-gold text-sm shrink-0 self-start md:self-end whitespace-nowrap h-[44px] px-4"
+        >
+          <Award size={17} className="shrink-0" aria-hidden="true" />
+          <span>{t('Scholarships & Fellowships →')}</span>
         </Link>
-      </div>
+      </header>
 
       {/* Type Tabs */}
       <div role="tablist" aria-label={t('Program types')} className="flex flex-wrap items-center gap-2 mb-6">
@@ -196,7 +200,7 @@ export default function Schemes() {
                 setActiveTab(tab.id);
                 setCurrentPage(1);
               }}
-              className={`sh-btn text-sm min-h-[40px] px-4 ${
+              className={`sh-btn text-sm min-h-[40px] px-4 transition-colors duration-150 ${
                 active ? 'sh-btn-primary' : 'sh-btn-ghost'
               }`}
             >
@@ -228,7 +232,7 @@ export default function Schemes() {
         {/* Left Filter Sidebar */}
         <aside
           aria-label={t('Filters')}
-          className={`sh-filter-panel lg:sticky lg:top-24 space-y-5 ${
+          className={`sh-filter-panel lg:sticky lg:top-24 lg:self-start space-y-5 ${
             mobileFiltersOpen ? 'block' : 'hidden lg:block'
           }`}
         >
@@ -241,7 +245,7 @@ export default function Schemes() {
               <input
                 id="schemes-search"
                 type="search"
-                placeholder={t('Search schemes, benefits, or eligibility...')}
+                placeholder={t('Search schemes...')}
                 value={searchQuery}
                 onChange={(e) => {
                   setSearchQuery(e.target.value);
@@ -377,7 +381,13 @@ export default function Schemes() {
             )}
           </div>
 
-          {visibleSchemes.length > 0 ? (
+          {loading && visibleSchemes.length === 0 ? (
+            <div className="grid grid-cols-1 gap-4" aria-label={t('Loading schemes')}>
+              {[0, 1, 2].map((i) => (
+                <CatalogCardSkeleton key={i} />
+              ))}
+            </div>
+          ) : visibleSchemes.length > 0 ? (
             <div className="grid grid-cols-1 gap-4">
               {visibleSchemes.map((scheme, idx) => (
                 <CatalogCard
@@ -424,25 +434,25 @@ export default function Schemes() {
               <button
                 type="button"
                 onClick={() => {
-                  setCurrentPage((page) => Math.max(1, page - 1));
+                  setCurrentPage((page) => Math.max(1, Math.min(page, pageCount) - 1));
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                disabled={currentPage === 1}
-                className="sh-btn sh-btn-ghost text-sm min-h-[40px] px-4 disabled:opacity-45"
+                disabled={safePage === 1}
+                className="sh-btn sh-btn-ghost text-sm min-h-[44px] sm:min-h-[40px] px-5 disabled:opacity-45"
               >
                 {t('Previous')}
               </button>
               <span className="text-sm font-semibold text-[var(--muted)]">
-                {t('Page {page} of {total}', { page: currentPage, total: pageCount })}
+                {t('Page {page} of {total}', { page: safePage, total: pageCount })}
               </span>
               <button
                 type="button"
                 onClick={() => {
-                  setCurrentPage((page) => Math.min(pageCount, page + 1));
+                  setCurrentPage((page) => Math.min(pageCount, Math.min(page, pageCount) + 1));
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                disabled={currentPage === pageCount}
-                className="sh-btn sh-btn-ghost text-sm min-h-[40px] px-4 disabled:opacity-45"
+                disabled={safePage === pageCount}
+                className="sh-btn sh-btn-ghost text-sm min-h-[44px] sm:min-h-[40px] px-5 disabled:opacity-45"
               >
                 {t('Next')}
               </button>

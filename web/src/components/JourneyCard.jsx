@@ -13,28 +13,26 @@ export default function JourneyCard({ stage, index, isLeft, shouldReduceMotion }
     : {
         initial: {
           opacity: 0,
-          x: isLeft ? -48 : 48,
-          scale: 0.97,
+          y: 16,
         },
         whileInView: {
           opacity: 1,
-          x: 0,
-          scale: 1,
+          y: 0,
         },
         viewport: {
           once: true,
           amount: index === 0 ? 0.1 : 0.18,
         },
         transition: {
-          duration: 0.55,
-          ease: [0.22, 1, 0.36, 1],
+          duration: 0.35,
+          ease: [0.23, 1, 0.32, 1],
         },
       };
 
   return (
     <motion.article
       {...motionProps}
-      className="group relative bg-white rounded-[20px] overflow-hidden border-[1.5px] border-[var(--line)] shadow-[0_12px_30px_-14px_rgba(59,10,36,0.14)] hover:-translate-y-1 hover:border-[var(--plum6)] hover:shadow-[0_20px_42px_-14px_rgba(122,27,73,0.2)] transition-all duration-300"
+      className="group relative bg-white rounded-[20px] overflow-hidden border-[1.5px] border-[var(--line)] shadow-[0_12px_30px_-14px_rgba(59,10,36,0.14)] hover:-translate-y-1 hover:border-[var(--plum6)] hover:shadow-[0_20px_42px_-14px_rgba(122,27,73,0.2)] transition-[transform,border-color,box-shadow] duration-200"
     >
       <div className="relative h-48 sm:h-52 overflow-hidden bg-gradient-to-br from-[#3B0A24] via-[#7A1B49] to-[#B02A63]">
         {!imgError && (

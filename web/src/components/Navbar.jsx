@@ -25,6 +25,7 @@ export default function Navbar() {
   const [openMore, setOpenMore] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState('');
+  const [scrolled, setScrolled] = useState(false);
   const { bookmarks } = useBookmarks();
   const { language, toggleLanguage, t } = useLanguage();
   const { schemes: catalogSchemes, error: catalogError } = useSchemeCatalog(searchOpen);
@@ -39,7 +40,20 @@ export default function Navbar() {
   }, [pathname]);
 
   useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 18);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  useEffect(() => {
     const onKeyDown = (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setSearchOpen((prev) => !prev);
+        setQuery('');
+        return;
+      }
       if (e.key === 'Escape') {
         setOpenMenu(false);
         setOpenMore(false);
@@ -60,15 +74,28 @@ export default function Navbar() {
     };
   }, []);
 
-  const results = query.length > 1 ? [
+  const normalizedQuery = query.trim().toLowerCase();
+  const results = normalizedQuery.length > 1 ? [
     ...catalogSchemes
-      .filter(s => (s.name + ' ' + s.category + ' ' + s.description + ' ' + s.eligibility).toLowerCase().includes(query.toLowerCase()))
+      .filter((s) =>
+        [s.name, s.category, s.description, s.eligibility]
+          .filter(Boolean)
+          .join(' ')
+          .toLowerCase()
+          .includes(normalizedQuery)
+      )
       .slice(0, 5)
-      .map(s => ({ title: s.name, to: `/scheme/${s.id}`, tag: s.category })),
+      .map((s) => ({ title: s.name, to: `/scheme/${s.id}`, tag: s.category })),
     ...rights
-      .filter(r => (r.title + ' ' + r.description).toLowerCase().includes(query.toLowerCase()))
+      .filter((r) =>
+        [r.title, r.description]
+          .filter(Boolean)
+          .join(' ')
+          .toLowerCase()
+          .includes(normalizedQuery)
+      )
       .slice(0, 3)
-      .map(r => ({ title: r.title, to: '/rights', tag: 'Rights' })),
+      .map((r) => ({ title: r.title, to: '/rights', tag: 'Rights' })),
   ] : [];
 
   const linkClass = ({ isActive }) =>
@@ -81,29 +108,33 @@ export default function Navbar() {
   return (
     <header className="sh-header-dock">
       <a className="skip-link" href="#main">Skip to main content</a>
-      <div className="sh-nav-capsule" ref={capsuleRef}>
-        <div className="flex lg:grid lg:grid-cols-[1fr_auto_1fr] items-center gap-2 lg:gap-4 min-h-[38px]">
-          <Link to="/" className="sh-logo-link shrink-0 justify-self-start lg:pl-1 inline-flex items-center" aria-label={t('Shshkti home')}>
+      <div className={`sh-nav-capsule ${scrolled ? 'is-scrolled' : ''}`} ref={capsuleRef}>
+        <div className="flex items-center justify-between gap-2 lg:gap-3 xl:gap-4 min-h-[38px]">
+          <Link to="/" className="sh-logo-link shrink-0 lg:pl-1 inline-flex items-center" aria-label={t('Shshkti home')}>
             <ShshktiLogo size={36} />
           </Link>
 
-          <nav className="hidden lg:flex items-center justify-center gap-0.5 xl:gap-1" aria-label={t('Primary navigation')}>
+          <nav className="hidden lg:flex items-center justify-center flex-nowrap gap-0.5 xl:gap-1 min-w-0" aria-label={t('Primary navigation')}>
             {primaryLinks.map(([label, to]) => (
-              <NavLink key={to + label} to={to} className={linkClass}>
+              <NavLink
+                key={to + label}
+                to={to}
+                className={({ isActive }) => `${linkClass({ isActive })} shrink-0 lg:!px-2.5 xl:!px-3 lg:text-[13.5px] xl:text-[14px]`}
+              >
                 {t(label)}
               </NavLink>
             ))}
-            <div className="relative">
+            <div className="relative shrink-0">
               <button
                 type="button"
                 onClick={() => setOpenMore((open) => !open)}
                 aria-expanded={openMore}
-                className="sh-nav-link inline-flex items-center gap-1"
+                className="sh-nav-link inline-flex items-center gap-1 shrink-0 lg:!px-2.5 xl:!px-3 lg:text-[13.5px] xl:text-[14px]"
               >
                 {t('More')} <ChevronDown size={14} className={openMore ? 'rotate-180 transition-transform' : 'transition-transform'} />
               </button>
               {openMore && (
-                <div className="absolute left-0 top-full mt-3 w-60 rounded-[18px] border border-[var(--line)] bg-white p-2 shadow-[0_16px_34px_rgba(59,10,36,0.14)] z-50">
+                <div className="sh-dropdown-pop absolute left-0 top-full mt-3 w-60 rounded-[18px] border border-[var(--line)] bg-white p-2 shadow-[0_18px_40px_rgba(59,10,36,0.16)] z-50">
                   {moreLinks.map(([label, to]) => (
                     <NavLink
                       key={to}
@@ -125,12 +156,13 @@ export default function Navbar() {
             </div>
           </nav>
 
-          <div className="ml-auto lg:ml-0 lg:justify-self-end flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <div className="ml-auto lg:ml-0 flex items-center gap-1.5 sm:gap-2 shrink-0">
             <button
               type="button"
               onClick={() => { setSearchOpen(!searchOpen); setQuery(''); }}
               aria-label={t('Search')}
               aria-expanded={searchOpen}
+              title="Search (Ctrl+K)"
               className="sh-iconbtn is-search"
             >
               <Search size={18} aria-hidden="true" />
@@ -189,15 +221,29 @@ export default function Navbar() {
                 value={query}
                 onChange={e => setQuery(e.target.value)}
                 placeholder={t('Search schemes, scholarships, rights… e.g. Sukanya, PMMVY, Pragati')}
-                className="w-full border-[1.5px] border-[var(--line)] rounded-full pl-11 pr-10 py-2.5 text-[var(--ink)] bg-[var(--page)] focus:outline-none focus:border-[var(--plum6)]"
+                className="w-full border-[1.5px] border-[var(--line)] rounded-full pl-11 pr-20 py-2.5 text-[var(--ink)] bg-[var(--page)] focus:outline-none focus:border-[var(--plum6)]"
                 aria-label={t('Global search')}
               />
+              <span className="hidden sm:inline-flex items-center gap-1 absolute right-3.5 top-1/2 -translate-y-1/2">
+                {query ? (
+                  <button
+                    type="button"
+                    onClick={() => setQuery('')}
+                    aria-label={t('Clear search')}
+                    className="text-[var(--muted)] hover:text-[var(--plum9)]"
+                  >
+                    <X size={16} />
+                  </button>
+                ) : (
+                  <kbd className="sh-kbd">Esc</kbd>
+                )}
+              </span>
               {query && (
                 <button
                   type="button"
                   onClick={() => setQuery('')}
                   aria-label={t('Clear search')}
-                  className="absolute right-3.5 top-1/2 -translate-y-1/2 text-[var(--muted)] hover:text-[var(--plum9)]"
+                  className="sm:hidden absolute right-3.5 top-1/2 -translate-y-1/2 text-[var(--muted)] hover:text-[var(--plum9)]"
                 >
                   <X size={16} />
                 </button>
@@ -208,7 +254,7 @@ export default function Navbar() {
                 {t('Could not load scraped schemes: {error}', { error: catalogError.message })}
               </p>
             )}
-            {query.length > 1 && (
+            {normalizedQuery.length > 1 && (
               <div className="absolute left-0 right-0 top-full mt-2 bg-white shadow-[0_18px_40px_rgba(59,10,36,0.16)] rounded-[20px] border border-[var(--line)] overflow-hidden z-50">
                 {results.length ? results.map((r, i) => (
                   <Link
@@ -234,7 +280,7 @@ export default function Navbar() {
 
         {openMenu && (
           <nav
-            className="lg:hidden mt-3 pt-3 border-t border-[var(--line)] grid grid-cols-1 sm:grid-cols-2 gap-1"
+            className="sh-dropdown-pop lg:hidden mt-3 pt-3 border-t border-[var(--line)] grid grid-cols-1 sm:grid-cols-2 gap-1"
             aria-label={t('Mobile navigation')}
           >
             <NavLink to="/" end onClick={() => setOpenMenu(false)} className={linkClass}>

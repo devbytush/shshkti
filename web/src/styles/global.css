@@ -10,10 +10,19 @@
   --ink: #2A1620;
   --muted: #6B5560;
   --line: #EBD9DE;
+  --line-strong: #DEC3CC;
   --page: #FFF9F5;
+  --surface: #FFFFFF;
   --safe: #0F766E;
   --teal: #2BB3A3;
   --glow: rgba(255, 190, 90, 0.5);
+  --shadow-sm: 0 2px 10px -4px rgba(59, 10, 36, 0.08);
+  --shadow-md: 0 12px 30px -12px rgba(59, 10, 36, 0.14);
+  --shadow-lg: 0 22px 50px -18px rgba(59, 10, 36, 0.22);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-out-expo: var(--ease-out);
 }
 
 * {
@@ -23,30 +32,83 @@
 html {
   scroll-behavior: smooth;
   overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+/* Subtle modern scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--plum7);
+  background-clip: content-box;
+}
+
+/* Metric-adjusted local fallbacks to eliminate CLS during webfont load */
+@font-face {
+  font-family: "Plus Jakarta Fallback";
+  src: local("Arial"), local("Segoe UI"), local("Roboto");
+  size-adjust: 104%;
+  ascent-override: 95%;
+  descent-override: 23%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Bricolage Fallback";
+  src: local("Arial"), local("Segoe UI"), local("Roboto");
+  size-adjust: 102%;
+  ascent-override: 96%;
+  descent-override: 24%;
+  line-gap-override: 0%;
 }
 
 body {
   margin: 0;
-  font-family: "Hind", system-ui, -apple-system, sans-serif;
+  font-family: "Plus Jakarta Sans", "Plus Jakarta Fallback", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
   font-size: 16px;
   line-height: 1.6;
   color: var(--ink);
-  background: var(--page);
+  background:
+    radial-gradient(ellipse 70% 40% at 50% -6%, rgba(252, 228, 236, 0.55), transparent 65%),
+    var(--page);
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 html[lang="hi"] body,
 body[data-language="hi"] {
-  font-family: "Hind", "Noto Sans Devanagari", "Nirmala UI", system-ui, sans-serif;
+  font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", "Plus Jakarta Fallback", "Nirmala UI", system-ui, sans-serif;
   line-height: 1.75;
 }
 
 h1, h2, h3, h4 {
-  font-family: "Bricolage Grotesque", "Hind", sans-serif;
-  line-height: 1.15;
-  letter-spacing: -0.015em;
+  font-family: "Bricolage Grotesque", "Bricolage Fallback", "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
   color: var(--plum9);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }
 
 html[lang="hi"] h1,
@@ -72,8 +134,45 @@ img {
   display: block;
 }
 
-button, select, input {
+button, select, input, textarea {
   font-family: inherit;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+select,
+textarea {
+  transition: border-color 150ms var(--ease-out), box-shadow 150ms var(--ease-out), background-color 150ms var(--ease-out);
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):focus,
+select:focus,
+textarea:focus {
+  border-color: var(--plum6);
+  box-shadow: 0 0 0 3px rgba(176, 42, 99, 0.12);
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  border-color: var(--plum6);
+  box-shadow: 0 0 0 3px rgba(176, 42, 99, 0.12);
+}
+
+button, a, [role="button"] {
+  touch-action: manipulation;
+}
+
+button, [role="button"], .sh-chip, .sh-kind-pill, .sh-nav-link {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+@media (pointer: coarse) {
+  input, textarea, select {
+    font-size: 16px;
+  }
 }
 
 *:focus-visible {
@@ -117,5 +216,19 @@ button, select, input {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .sh-nav-capsule,
+  .sh-nav-capsule.is-scrolled {
+    background: #FFFFFF;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-color: var(--plum7);
+  }
+  .sh-hero-chip {
+    background: #FFFFFF;
+    backdrop-filter: none;
   }
 }

@@ -92,12 +92,12 @@ export default function ReportIssueModal({ schemeName, schemeId, isOpen, onClose
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#3B0A24]/55 backdrop-blur-sm"
+      className="sh-modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#3B0A24]/55 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="report-modal-title"
     >
-      <div className="bg-white rounded-[24px] border-[1.5px] border-[var(--line)] shadow-[0_24px_60px_rgba(59,10,36,0.28)] w-full max-w-lg p-6 md:p-7 relative">
+      <div className="sh-modal-dialog bg-white rounded-[24px] border-[1.5px] border-[var(--line)] shadow-[0_24px_60px_rgba(59,10,36,0.28)] w-full max-w-lg p-6 md:p-7 relative">
         <button
           type="button"
           onClick={handleClose}

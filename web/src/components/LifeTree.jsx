@@ -184,7 +184,7 @@ function BranchLabelCard({ phase, geometry, scrollYProgress, isActive, shouldRed
         onMouseLeave={onLeave}
         onFocus={() => onHover(phase.id)}
         onBlur={onLeave}
-        className={`group block rounded-2xl border px-3.5 py-2.5 transition-all duration-200 backdrop-blur-sm ${
+        className={`group block rounded-2xl border px-3.5 py-2.5 transition-[transform,border-color,background-color,box-shadow] duration-150 backdrop-blur-sm ${
           isLeft ? 'text-right' : 'text-left'
         } ${
           isActive

@@ -7,6 +7,7 @@ import re
 from collections import Counter
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 from scrapers.schema import (
     SchemeRecord,
@@ -151,8 +152,15 @@ def _is_aggregator_url(url: str | None) -> bool:
     return any(d in low for d in AGGREGATOR_DOMAINS)
 
 
+def _is_valid_http_url(url: str | None) -> bool:
+    if not url:
+        return False
+    parsed = urlparse(url.strip())
+    return parsed.scheme in ("http", "https") and bool(parsed.netloc)
+
+
 def _pick_better_url(u1: str | None, u2: str | None) -> str | None:
-    urls = [u for u in (u1, u2) if u and u.startswith("http") and not _is_aggregator_url(u)]
+    urls = [u for u in (u1, u2) if _is_valid_http_url(u) and not _is_aggregator_url(u)]
     if not urls:
         return None
     for u in urls:

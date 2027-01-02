@@ -38,11 +38,14 @@ export function useBookmarks() {
 
   const toggleBookmark = useCallback((id) => {
     const key = String(id);
-    const current = readBookmarks();
-    const next = current.includes(key)
-      ? current.filter((item) => item !== key)
-      : [...current, key];
-    setBookmarks(writeBookmarks(next));
+    setBookmarks((prev) => {
+      const current = readBookmarks();
+      const base = current.length > 0 ? current : prev;
+      const next = base.includes(key)
+        ? base.filter((item) => item !== key)
+        : [...base, key];
+      return writeBookmarks(next);
+    });
   }, []);
 
   const isBookmarked = useCallback(
