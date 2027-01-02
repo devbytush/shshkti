@@ -1,84 +1,5 @@
 [
   {
-    "id": "national-fellowship-scheme-for-scheduled-caste-students-nfsc-2026",
-    "title": "National Fellowship Scheme for Scheduled Caste Students (NFSC) 2026",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Health, Maternity & Nutrition"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Maternity & Motherhood",
-      "SC / ST / OBC / Minority",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "Merit Based",
-      "Research Level"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Ministry of Social Justice and Empowerment Government of India Room No. 637, A-Wing, Shastri Bhawan, New Delhi - 110001",
-    "summary": "National Eligibility Test-Junior Research Fellowship (NET-JRF) of UGC UGC-Council of Scientific and Industrial Research (UGC-CSIR) NET-JRF joint test",
-    "benefits": [
-      "If the institution provides hostel accommodation, the scholar is eligible only for the hostel fee (excluding mess, electricity, water charges, etc.).",
-      "If the scholar refuses the institution's hostel accommodation, they forfeit their claim for House Rent Allowance (HRA).",
-      "If the institution cannot provide hostel accommodation, it may provide single accommodation. In this case, the scholar's actual rent will be reimbursed, subject to the HRA ceiling set by the Government of India.",
-      "If the scholar arranges their own accommodation, they are entitled to HRA based on the government's ceiling and city categorisation.",
-      "To claim HRA, the scholar must submit a monthly confirmation certificate in the prescribed format to their institution.",
-      "Medical facilities, leave (including maternity leave), and other benefits will follow the guidelines of the UGC's fellowship program."
-    ],
-    "eligibility": [
-      "belong to the Scheduled Caste category as per the relevant state government's list be pursuing regular and full-time M.Phil./Ph.D. courses in universities/research institutions recognised by the University Grant Commission (UGC)",
-      "have qualified in either the National Eligibility Test (NET) or the Graduate Aptitude Test in Engineering (GATE) examination",
-      "Scheduled Caste (SC) candidates who have already secured admission and have qualified for the NET examination will be given priority. These candidates must join the fellowship program within three months of receiving the JRF award letter.",
-      "If there are insufficient candidates who have already secured admission, candidates who have not yet secured admission will also be selected in order of merit based on their NET examination scores. These candidates will be eligible for the National Fellowship for SC scheme, subject to admission to an M.Phil/Ph.D program at a university, IIT, or oth",
-      "The UGC should include a field in the application to capture the student's current educational status. Students who have either completed their postgraduate course or are in their final year will be given preference for selection. These students will be allowed up to one year from selection to join the fellowship program. For other students, a peri",
-      "A scholar is eligible to receive only one fellowship at a time. The scholar must declare that they will not accept or receive any other monetary benefit, scholarship, or fellowship from any other source. In other words, a scholar who is awarded a fellowship under this scheme may not accept any other fellowship, scholarship, or appointment (paid or",
-      "If a scholar is already receiving a scholarship or fellowship, they must either relinquish their previous scholarship, fellowship, or any other monetary benefit or forgo selection under this scheme.",
-      "A scholar who does not complete their research work during the fellowship period will not be eligible to reapply under this scheme. Similarly, a scholar who has previously received, in whole or in part, any of these fellowships for a Ph.D. will also be ineligible for a fellowship under this scheme.",
-      "After two years of joining the Junior Research Fellowship (JRF), if the research progress of the awardee is deemed satisfactory, the tenure will be extended for an additional three years as a Senior Research Fellowship (SRF) in accordance with the UGC Fellowship Guidelines, issued periodically for students enrolled in Ph.D. or M.Phil.+Ph.D. program",
-      "For a combined M.Phil and Ph.D. course, the fellowship will be provided initially for two years during the M.Phil, and upon advancement to the Ph.D. course, for an additional three years.",
-      "The fellowship will be payable from the date of the Joint CSIR-UGC NET result (if the candidate is already pursuing an M.Phil/Ph.D.) or from the actual date of joining the M.Phil/Ph.D. program, whichever is later."
-    ],
-    "documents_required": [
-      "Caste certificate issued by a competent authority",
-      "Disability certificate (if required)",
-      "Marksheets/certificates of the previous qualifying examination",
-      "Aadhaar card",
-      "Passport-sized photograph",
-      "Bank account details (passbook/statement)",
-      "PAN card",
-      "Contact information such as address, phone number, and email",
-      "Admission letter for M.Phil/Ph.D. program",
-      "Research proposal",
-      "NET or UGC-CSIR NET scorecard (if applicable)",
-      "Hostel accommodation proof (if applicable)"
-    ],
-    "application_process": [
-      "Eligible applicants can apply by following these steps:- Step 1: Click on the 'Apply Now' button below. Step 2: Click on the 'Register' button and fill in the required registration details ( Note:- If already registered, log in using Gmail/Mobile number/Email ID). Step 3: The selection for the award of fellowship to students will be made by the res"
-    ],
-    "application_mode": "Online",
-    "status": "Open",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2026-12-20",
-    "official_url": "https://socialjustice.gov.in/schemes/29",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+National+Fellowship+Scheme+for+Scheduled+Caste+Students+%28NFSC%29+2026+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+National+Fellowship+Scheme+for+Scheduled+Caste+Students+%28NFSC%29+2026+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/national-fellowship-scheme-for-scheduled-caste-students"
-    ]
-  },
-  {
     "id": "amazon-future-engineer-scholarship-programme-2026",
     "title": "Amazon Future Engineer Scholarship Programme 2026",
     "short_title": null,
@@ -280,8 +201,8 @@
     ]
   },
   {
-    "id": "karm-fellowship-2024-25",
-    "title": "KARM Fellowship 2024-25",
+    "id": "karm-fellowship-2027-30",
+    "title": "KARM Fellowship 2027-30",
     "short_title": null,
     "type": "Fellowship",
     "target_gender": "Women & Girls Only",
@@ -303,7 +224,7 @@
     "level": "Private / Corporate / NGO",
     "state": "All India",
     "ministry_or_provider": "KARM Trust",
-    "summary": "KARM Fellowship 2024-25 is an opportunity offered by KARM Trust (a registered public charitable trust) to provide financial assistance to female students who wish to pursue their undergraduate studies at Delhi University. The KARM Fellowship helps selected fellows build their communication, critical thinking, and other career-related skills to ensu",
+    "summary": "KARM Fellowship 2027-30 is an opportunity offered by KARM Trust (a registered public charitable trust) to provide financial assistance to female students who wish to pursue their undergraduate studies at Delhi University. The KARM Fellowship helps selected fellows build their communication, critical thinking, and other career-related skills to ensu",
     "benefits": [
       "College & exam fees, books & conveyance stipend, Delhi resident allowance, PG allowance (for outstation Fellows), laptop & dongle, and online course fees",
       "Opportunity to get trained for spoken and written English Language curriculum that runs parallel to the degree courses",
@@ -313,7 +234,7 @@
       "A caring support system and wellbeing driven environment"
     ],
     "eligibility": [
-      "be a female student be currently studying in Class 12 be willing to pursue a UG course in one of the colleges of Delhi University have an annual family income below ₹5,00,000 have basic proficiency in English and use of technology be willing to pursue a full-time regular UG course in one of the colleges of Delhi University",
+      "be a female student be currently studying in Class 12 be willing to pursue a full-time regular UG course in one of the colleges of Delhi University have an annual family income below ₹5,00,000 have basic proficiency in English and use of technology",
       "(Note:- Students pursuing applied courses like B.Ed, B.Tech, LL.B. etc. are not eligible for this fellowship.)"
     ],
     "documents_required": [
@@ -325,7 +246,6 @@
     ],
     "application_process": [
       "The selected candidates can apply for the fellowship using the below-mentioned steps:-",
-      "Step 1: Click on the 'Apply Now' button and read the details carefully. Step 2: Click on the 'Register' button and fill in the required details. ( Note - If already registered, log in using Gmail/Mobile number/Email ID). Step 3: Navigate to the 'APPLY NOW' button under the ' Indicative Timeline: KARM Fellowship selection' section and click on it. S",
       "Step 1: Click on the 'Apply Now' button and read the details carefully. Step 2: Click on the 'Register' button and fill in the required details. ( Note - If already registered, log in using Gmail/Mobile number/Email ID). Step 4: Enter all the mentioned details and click on 'REGISTER' Step 5: After successful registration, an OTP will be sent to the"
     ],
     "application_mode": "Online",
@@ -334,14 +254,13 @@
     "discontinued_reason": null,
     "replaced_by": null,
     "deadline": "2026-12-31",
-    "official_url": "https://www.karmtrust.org/karmfellowshipProgram.html",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+KARM+Fellowship+2024-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+KARM+Fellowship+2024-25+online+apply+eligibility+documents&sp=EgQIBRAB",
+    "official_url": "https://karm.net.in/app/",
+    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+KARM+Fellowship+2027-30+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
+    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+KARM+Fellowship+2027-30+online+apply+eligibility+documents&sp=EgQIBRAB",
     "sources": [
       "Buddy4Study"
     ],
     "source_urls": [
-      "https://www.buddy4study.com/scholarship/karm-fellowship-2024-25",
       "https://www.buddy4study.com/scholarship/karm-fellowship"
     ]
   },
@@ -4586,68 +4505,6 @@
     ]
   },
   {
-    "id": "national-commission-for-women-internship-2024",
-    "title": "National Commission for Women Internship 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "SC / ST / OBC / Minority",
-      "Financial Aid / DBT",
-      "Merit Based",
-      "Graduation",
-      "Post Graduation",
-      "Class 12 Passed"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "National Commission for Women Plot-21, Jasola Institutional Area New Delhi - 110025",
-    "summary": "National Commission for Women Internship 2024 is an opportunity provided by the National Commission for Women to female students enrolled in UG and PG degrees in law and other specified courses. The internship programme aims to effectively disseminate knowledge and information on women's issues, with the goal of building a pool of trained personnel",
-    "benefits": [
-      "This stipend amount will be provided for a duration of 60 days.",
-      "Interns who work for less than 60 days will not be eligible for a stipend."
-    ],
-    "eligibility": [
-      "Enrolled in 1st year of 3-year LLB course OR",
-      "Enrolled in 3rd year of 5 years LLB course OR",
-      "1st year postgraduate degree in Sociology/Social Work",
-      "2nd year of 3-year LLB course OR",
-      "4th/ 5th year BA LLB/BBA LLB/ B.Sc. LLB courses OR",
-      "2nd-year postgraduate degree in Sociology/Social Work/Gender Issue/ Women Studies/Gender Studies/LLM/M.Phil/ Ph.D scholars",
-      "2nd year of M.A. degree in Psychology OR",
-      "M.Sc. degree in Clinical Psychology"
-    ],
-    "documents_required": [
-      "A letter of recommendation from the head of the institution/authorised signatory",
-      "Academic transcripts including marksheets and certificates",
-      "Statement of Purpose (SoP)"
-    ],
-    "application_process": [
-      "Eligible female applicants can follow the below steps to apply:- Step 1: Click on the 'Apply Now' button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register'. (Note:- If already registered, log in using the registered email ID.) Step 3: Navigate to the ‘New User Registr"
-    ],
-    "application_mode": "Online",
-    "status": "Ongoing",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "Ongoing / Always Open",
-    "official_url": "https://ncwapps.nic.in/ncwinternship/frmInstructions.aspx",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+National+Commission+for+Women+Internship+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+National+Commission+for+Women+Internship+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/national-commission-for-women-internship"
-    ]
-  },
-  {
     "id": "a-guide-to-the-maternity-benefit-act",
     "title": "A Guide to the Maternity Benefit Act",
     "short_title": null,
@@ -5747,66 +5604,6 @@
     ]
   },
   {
-    "id": "national-aids-control-organisation-naco-internship-programme-2024",
-    "title": "National AIDS Control Organisation (NACO) Internship Programme 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Health, Maternity & Nutrition"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "STEM & Technical",
-      "Financial Aid / DBT",
-      "Health & Nutrition",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "Research Level"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "National AIDS Control Organisation (NACO) Department of Health & Family Welfare Government of India 6th & 9th Floor, Chanderlok Building 36,",
-    "summary": "National AIDS Control Organisation (NACO) Internship Programme 2024 is an opportunity offered by the Ministry of Health & Family Welfare, Government of India, for students pursuing undergraduate, postgraduate, M.Phil., and Ph.D. degree courses in various disciplines. The selected interns will receive a monthly stipend of ₹8,000 upon completion of t",
-    "benefits": [
-      "The selected interns will receive a monthly stipend of ₹8,000 upon completion of the internship along with a certificate of completion.",
-      "Office logistical support will be provided to on-site interns, taking into account their functional requirements such as seating arrangements, stationery, and access to photocopiers/printers. However, candidates will need to arrange laptops and internet connectivity for themselves."
-    ],
-    "eligibility": [
-      "be an Indian national be pursuing undergraduate, postgraduate, M.Phil. and Ph.D. degree courses in various disciplines including Preventive & Social Medicine, Public Health, Health Management, Statistics, Social Sciences, etc. from a recognised and reputed university"
-    ],
-    "documents_required": [
-      "Duly filled in the application form",
-      "Curriculum Vitae (CV)",
-      "Introduction letter from the Head of the Institution on official stationery where the applicant studied/studying",
-      "No-objection certificate from the University/Institution, in case the internship is to be pursued concurrently with an ongoing course",
-      "Self-attested certificates and transcripts for all accomplishments mentioned in the application form for educational qualifications",
-      "Write up not exceeding 500 words on the topic \"How the student’s academic pursuit as well as the National AIDS Control Programme will benefit from this Internship\" ( Note:- Applications without this write-up will not be accepted.)",
-      "Copy of at least three documentary proofs of identity, which should include a copy of the passport and Aadhaar card/Voter ID/PAN Card for Indian nationals, and passport, OCI card, and National Identity Card for OCI card holders"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the position using the steps listed below:- Step 1: Click the ‘Apply Now’ button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register'. (Note:- If already registered, log in using the registered email ID.) Step 3: Read the details carefu",
-      "Note:- An advance copy of the application, along with a cover letter and attachments, may be sent by email to: naco.internship@gmail.com"
-    ],
-    "application_mode": "Online",
-    "status": "Ongoing",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "Ongoing / Always Open",
-    "official_url": "https://naco.gov.in/sites/default/files/NacoInternship%20Programme.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+National+AIDS+Control+Organisation+%28NACO%29+Internship+Programme+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+National+AIDS+Control+Organisation+%28NACO%29+Internship+Programme+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/national-aids-control-organisation-naco-internship-programme"
-    ]
-  },
-  {
     "id": "post-doctoral-fellowship-to-women-candidates",
     "title": "Post Doctoral Fellowship to Women Candidates",
     "short_title": "PDFWC",
@@ -6707,60 +6504,6 @@
     ]
   },
   {
-    "id": "directorate-general-of-trade-remedies-dgtr-internship-program-2024",
-    "title": "Directorate General of Trade Remedies (DGTR) Internship Program 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Skill Development & Training"
-    ],
-    "tags": [
-      "Higher Education",
-      "Skill Training",
-      "Merit Based",
-      "Research Level",
-      "College Level (UG, PG, Masters)",
-      "Graduation",
-      "Post Doctoral",
-      "PhD"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Ministry of Commerce and Industry, Government of India Vanijya Bhawan, New Delhi-110011",
-    "summary": "Directorate General of Trade Remedies (DGTR) Internship Program 2024 is an opportunity offered by the Ministry of Commerce and Industry, Government of India to postgraduate students/research scholars. The objective of this program is to equip interested and motivated students with the knowledge and skills necessary to understand and engage in Trade",
-    "benefits": [
-      "The selected interns will receive a certificate of completion."
-    ],
-    "eligibility": [
-      "be a postgraduate student/research scholar from a recognised university/institution"
-    ],
-    "documents_required": [
-      "A passport-size photograph",
-      "Updated curriculum vitae or CV",
-      "Permission/forwarding letter from the Supervisor or Head of Department of the Institute"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the internship using the steps listed below:- Step 1: Click the ‘ Apply Now ’ button below. Step 2: Click on the ' Register ' button on the right-hand side of the dashboard and fill in the required details to 'Register'. ( Note:- If already registered, log in using the registered email ID.) Step 3: Read the details"
-    ],
-    "application_mode": "Online",
-    "status": "Ongoing",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "Ongoing / Always Open",
-    "official_url": "https://www.dgtr.gov.in/sites/default/files/Intership.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Directorate+General+of+Trade+Remedies+%28DGTR%29+Internship+Program+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Directorate+General+of+Trade+Remedies+%28DGTR%29+Internship+Program+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/directorate-general-of-trade-remedies-dgtr-internship-program"
-    ]
-  },
-  {
     "id": "ministry-of-jal-shakti",
     "title": "Ministry of Jal Shakti",
     "short_title": null,
@@ -6970,57 +6713,6 @@
     ],
     "source_urls": [
       "https://en.vikaspedia.in/viewcontent/education/internship-opportunities-for-students/biotechnology-career-advancement-and-re-orientation-biocare-programme-for-women-researchers?lgn=en"
-    ]
-  },
-  {
-    "id": "icro-amrit-internship-programme-2024",
-    "title": "ICRO Amrit Internship Programme 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "Financial Aid / DBT",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "School Level (Class 1 to 12)",
-      "Class 12 Passed",
-      "Polytechnic/Diploma"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Ministry of Commerce and Industry, Government of India Vanijya Bhawan, New Delhi 110011, India",
-    "summary": "ICRO Amrit Internship Programme 2024 is a joint initiative of the Indian Potash Limited (IPL) and the National Productivity Council (NPC) under the Ministry of Commerce and Industry, Government of India for Class 12 passed, final-year graduation students, graduates, and diploma holders. The main objective of this internship is to promote productivi",
-    "benefits": [
-      "The selected interns will receive a monthly stipend of ₹6,000 along with a completion certificate.",
-      "Note:- No transportation and other allowances etc. shall be paid to the interns."
-    ],
-    "eligibility": [
-      "be an Indian national aged between 18-45 years be a Class 12 passed, final-year graduation student, graduate or a diploma holder have a valid Aadhaar card"
-    ],
-    "documents_required": [
-      "A letter of recommendation in the prescribed format from the institute/college/university/establishment"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the internship using the steps listed below:- Step 1: Click the ‘Apply Now’ button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register'. (Note - If already registered, log in using the registered email ID.) Step 3: Read the details care"
-    ],
-    "application_mode": "Online",
-    "status": "Ongoing",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "Ongoing / Always Open",
-    "official_url": "https://www.icroamrit.npcindia.gov.in/PDFs/Amrit_English.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+ICRO+Amrit+Internship+Programme+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+ICRO+Amrit+Internship+Programme+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/icro-amrit-internship-programme"
     ]
   },
   {
@@ -21461,8 +21153,8 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/mukhyamantri-kanya-utthan-yojana-bihar",
-      "https://www.buddy4study.com/scholarship/mukhyamantri-graduate-kanya-utthan-yojana-bihar",
-      "https://www.buddy4study.com/scholarship/mukhyamantri-graduate-kanya-utthan-yojana"
+      "https://www.buddy4study.com/scholarship/mukhyamantri-graduate-kanya-utthan-yojana",
+      "https://www.buddy4study.com/scholarship/mukhyamantri-graduate-kanya-utthan-yojana-bihar"
     ]
   },
   {
@@ -23962,8 +23654,8 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/mukhyamantri-medhavriti-yojana-bihar",
-      "https://www.buddy4study.com/scholarship/mukhyamantri-kanya-utthan-medhavriti-yojana-for-sc-and-st-bihar",
-      "https://www.buddy4study.com/scholarship/mukhyamantri-kanya-uthhan-medhavriti-yojana-for-sc-and-st-bihar"
+      "https://www.buddy4study.com/scholarship/mukhyamantri-kanya-uthhan-medhavriti-yojana-for-sc-and-st-bihar",
+      "https://www.buddy4study.com/scholarship/mukhyamantri-kanya-utthan-medhavriti-yojana-for-sc-and-st-bihar"
     ]
   },
   {
@@ -24777,141 +24469,6 @@
     ]
   },
   {
-    "id": "drdo-cvrde-chennai-iti-apprenticeship-2024",
-    "title": "DRDO-CVRDE Chennai ITI Apprenticeship 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Skill Development & Training",
-      "Entrepreneurship & Employment"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "STEM & Technical",
-      "SC / ST / OBC / Minority",
-      "Low Income / BPL / EWS",
-      "Entrepreneurship & Loan",
-      "Skill Training",
-      "Financial Aid / DBT"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Defence Research and Development Organisation DRDO Bhawan, Rajaji Marg New Delhi-110011 Combat Vehicles Research & Development Establishment",
-    "summary": "DRDO-CVRDE Chennai ITI Apprenticeship 2024 is an opportunity offered by the Combat Vehicles Research & Development Establishment (CVRDE) under the Defence Research and Development Organisation (DRDO), to Indian citizens having an ITI certificate from the NCVT Board. This apprenticeship programme offers aspiring applicants the chance to gain valuabl",
-    "benefits": [
-      "COPA, Welder and Carpenters: ₹7,700 per month",
-      "For every other trade: ₹8,050 per month",
-      "No other allowances will be paid during the entire period of apprenticeship training.",
-      "No quarters or hostel accommodations will be provided for the duration of their training."
-    ],
-    "eligibility": [
-      "be aged between 18 - 27 years have graduated from the ITI duly recognised by the National Council for Vocational Training (NCVT), following the Gazette Notification of the Ministry of Skill Development and Entrepreneurship in the years 2021, 2022, or 2023 be registered on the NCVT Management Information System (MIS) portal",
-      "have completed the qualifying examination as a regular candidate not have more than one year of work experience not be currently enrolled in an apprenticeship programme under any organisation or previously completed an apprenticeship programme not have a diploma/graduate qualification in any discipline",
-      "Candidates who are applying for trades other than Computer Operator and Programming Assistant (COPA) and Welder must have passed out from the Notification of Ministry of Skill Development and Entrepreneurship, with a minimum of two years duration.",
-      "The age limit for Scheduled Cast/Scheduled Tribes, Other Backward Class (OBC), and Person with Disability (PWD) applicants is relaxed by 30, 32, and 37 years respectively.",
-      "Applicants with pending qualifying exam results will not be considered for this training program. However, upon selection, provisional certificates from the qualifying exam will be accepted for joining. Final NCVT certificates must be submitted as soon as they become available."
-    ],
-    "documents_required": [
-      "ID and address proof Date of Birth proof HRD/NCVT/NAPS/NATS certificate",
-      "Consolidated marksheet of ITI",
-      "ITI certificate",
-      "EWS certificate (if applicable)",
-      "Caste certificate (if applicable)",
-      "PwD certificate (if applicable)",
-      "All documents must be uploaded in either PDF, JPG or JPEG format. The file size should be less than 500KB.",
-      "A copy of Class 10 & 12 marksheets and certificates, ITI marksheets, NCVT certificates, caste certificates (if applicable), Aadhaar card, PAN card, and a printout of the application form are required to be submitted at the time of interview/document verification."
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the opportunity by following the steps mentioned below:- Step 1: Click on the 'Apply Now' button. Step 2: Click the 'Register' button and fill in the required registration details. (Note:- If already registered log in using Gmail/Mobile number/Email ID.) Step 3 : Select the ‘ Register ’ option and enter the necessa",
-      "Note:- For detailed information, kindly refer to ‘Apprenticeship Detail Document’ ."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-04-18",
-    "official_url": "https://rac.gov.in/drdo/public/login",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+DRDO-CVRDE+Chennai+ITI+Apprenticeship+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+DRDO-CVRDE+Chennai+ITI+Apprenticeship+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/drdo-cvrde-chennai-iti-apprenticeship"
-    ]
-  },
-  {
-    "id": "empowerher-scholarship-2024-2025",
-    "title": "EmpowerHER Scholarship 2024-2025",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Skill Development & Training"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "STEM & Technical",
-      "SC / ST / OBC / Minority",
-      "Skill Training",
-      "Marriage Assistance",
-      "Differently Abled",
-      "Merit Based"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Masai School",
-    "summary": "EmpowerHER Scholarship 2024-2025 is a 100% tech scholarship for women in India , in collaboration with KSIF (Korea Social Innovation Fund) and powered by AVPN. The scholarship is open to female students who have completed Class 12, a diploma, or a degree in any stream. The program equips women with digital skills and resources to boost their career Selected female students will receive a 100% tech scholarship for eligible courses and a three-month paid internship.",
-    "benefits": [
-      "Selected students will be awarded a 100% tech scholarship for eligible courses and a three-month paid internship upon successful program completion.",
-      "Students must achieve an 80% attendance rate, complete 80% of assignments, and demonstrate satisfactory performance in course evaluations to be eligible for the internship opportunity."
-    ],
-    "eligibility": [
-      "be an Indian female between the age group of 18 and 30 years have completed Class 12, a diploma, or a degree in any field, including but not limited to BBA, BA, BTech (all disciplines), B.Com., and B.Sc degree programme possess basic English proficiency",
-      "own a laptop or desktop computer with a reliable internet connection ( Note:- A minimum speed of 10 Mbps is recommended.)",
-      "Priority will be given to candidates from rural areas and economically disadvantaged backgrounds, particularly those residing in Tier 2 and Tier 3 cities and towns across India.",
-      "Successful completion of the Masai School Admissions Test (MSAT) is mandatory for enrollment.",
-      "Fresh Graduates: Individuals who face challenges launching their careers after completing their education (Class 12, diploma, or any bachelor's degree) due to a lack of relevant skills.",
-      "Professionals Seeking Reskilling: Individuals who want to re-enter the workforce after a career break due to marriage, childcare, family responsibilities, or other social constraints.",
-      "Career Changers: Professionals with experience in non-tech fields who want to acquire tech skills and transition to careers in the technology industry."
-    ],
-    "documents_required": [
-      "Income certificate",
-      "Aadhaar card (mandatory)",
-      "Academic transcripts, including marksheets and certificates",
-      "Disability certificate (if applicable)",
-      "Caste certificate (if applicable)",
-      "First page of Aadhaar-seeded bank account passbook (if applicable)",
-      "A valid passport (if applicable)"
-    ],
-    "application_process": [
-      "Eligible applicants can enroll for the scholarship by following the below steps: Step 1: Click on the ' Apply Now ' button. Step 2: Click on the ' Register ' button and fill in the required details to register. ( Note:- If already registered, log in using Gmail/Mobile Number/Email ID.) Step 3: Navigate to the ' Enroll Now' button at the left-hand s",
-      "Note:- This enrollment fee payment provides immediate access to the Masai course platform and will be refunded upon successful completion of the program."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-09-20",
-    "official_url": "https://www.masaischool.com/empower-her",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+EmpowerHER+Scholarship+2024-2025+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+EmpowerHER+Scholarship+2024-2025+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/empowerher-scholarship"
-    ]
-  },
-  {
     "id": "helmut-veith-scholarship-2025-26",
     "title": "Helmut Veith Scholarship 2025-26",
     "short_title": null,
@@ -24971,70 +24528,6 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/helmut-veith-scholarship"
-    ]
-  },
-  {
-    "id": "university-of-exeter-india-global-leaders-scholarship-2024-25",
-    "title": "University of Exeter India Global Leaders Scholarship 2024-25",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Safety, Legal & Protection"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Safety & Legal Aid",
-      "Merit Based",
-      "International Level",
-      "College Level (UG, PG, Masters)",
-      "Post Graduation"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "University of Exeter Mail Room, The Old Library Prince of Wales Road Exeter, Devon UK, EX4 4SB",
-    "summary": "University of Exeter India Global Leaders Scholarship 2024-25 is an opportunity offered by the University of Exeter to Indian citizens who are enrolled in a campus-based master's programme at the university. The main objective of this scholarship program is to ensure diversity in the academic and cultural profile by including students from India wh",
-    "benefits": [
-      "Selected candidates will receive a tuition fee reduction of worth £3,000 (approximately ₹3,14,21.41).",
-      "Note:- Students applying for this scholarship can also be considered for the University of Exeter Global Excellence Scholarship, which offers a £7,500 award."
-    ],
-    "eligibility": [
-      "be an Indian citizen with a valid passport be classed as an International student for fee purposes",
-      "hold an offer to study in one of the following campus-based masters degree programme at the University of Exeter commencing in September 2024: The Exeter MBA MRes Global Political Economy MRes Management MRes Economics (Pathway to PhD) MSc Human Resources Management (24 or 30 months) MSc Minerals Processing (e.g., Professional Conversion) MSc Minin",
-      "The Exeter MBA",
-      "MRes Global Political Economy",
-      "MRes Management",
-      "MRes Economics (Pathway to PhD)",
-      "MSc Human Resources Management (24 or 30 months)",
-      "MSc Minerals Processing (e.g., Professional Conversion)",
-      "MSc Mining Engineering (e.g., Professional Practice)",
-      "MSc Island Biodiversity and Conservation",
-      "Legal Practice Course (LPC)"
-    ],
-    "documents_required": [
-      "A valid passport",
-      "Updated Curriculum Vitae (CV)",
-      "Academic transcripts including marksheets, certificates, etc."
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the scholarship by following the steps mentioned below:- Step 1: Click on the 'Apply Now' button. Step 2: Click the 'Register' button and fill in the required registration details. ( Note:- If already registered log in using Gmail/Mobile number/Email ID.) Step 3: This grant will be automatically awarded to eligible"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-07-31",
-    "official_url": "https://www.exeter.ac.uk/study/funding/award/?id=5063",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+University+of+Exeter+India+Global+Leaders+Scholarship+2024-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+University+of+Exeter+India+Global+Leaders+Scholarship+2024-25+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/university-of-exeter-india-global-leaders-scholarship"
     ]
   },
   {
@@ -25170,70 +24663,6 @@
     ]
   },
   {
-    "id": "veena-upendra-scholarship-2024-bihar",
-    "title": "Veena Upendra Scholarship 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "Low Income / BPL / EWS",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "Class 12 Passed"
-    ],
-    "level": "State",
-    "state": "Bihar",
-    "ministry_or_provider": "Youth Dreamers Foundation Head Office: D-31, Second Floor, Flat No-2, Acharya Niketan, Mayur Vihar-1, Delhi – 110091 Email ID: contact-us@yo",
-    "summary": "Veena Upendra Scholarship 2024 is an opportunity offered by the Youth Dreamers Foundation (a non-profit organisation) to students who are domiciled in Bihar and are willing to pursue an undergraduate degree from a recognised institution. The selected candidates will receive financial assistance of up to ₹30,000 depending on the course fees.",
-    "benefits": [
-      "The selected candidates will receive financial assistance of up to ₹30,000 depending on the course fees."
-    ],
-    "eligibility": [
-      "be a domicile of Bihar have passed a recognised high secondary (Class 12)/pre-university/intermediate board examination (e.g., BSEB, CBSE) in 2024 with a minimum of 65% marks have scored a minimum of 60% marks in Class 10 be enrolled in an undergraduate degree at a recognised institution/college/university",
-      "have an annual family income not exceeding ₹3,00,000"
-    ],
-    "documents_required": [
-      "Class 10 marksheet",
-      "Class 12 marksheet",
-      "Family income certificate",
-      "Domicile certificate",
-      "Aadhaar card",
-      "Tuition/hostel/mesh paid receipts",
-      "Bank passbook",
-      "Counselling letter for seat allotments",
-      "A bonafide certificate issued by the college",
-      "Fees structure for the course issued by the college",
-      "Parent(s)/guardian(s) income declaration",
-      "Disability certificate (if applicable)"
-    ],
-    "application_process": [
-      "Eligible applicants can follow these steps to apply:- Step 1: Click on the ' Apply Now ' button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register' . ( Note:- If already registered, log in using the registered email ID.) Step 3: Fill in the required details, attach the"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-06-30",
-    "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSdCBM4KfRrhB4Lxp1NWoxtwQAwARh1OzxTW8lUJnOWY798Mlw/closedform",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Veena+Upendra+Scholarship+2024+Bihar+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Veena+Upendra+Scholarship+2024+Bihar+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/veena-upendra-scholarship"
-    ]
-  },
-  {
     "id": "chevening-gurukul-fellowship-for-leadership-and-excellence-uk-2026-27",
     "title": "Chevening Gurukul Fellowship for Leadership and Excellence, UK 2026-27",
     "short_title": null,
@@ -25296,201 +24725,6 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/chevening-gurukul-fellowship-uk"
-    ]
-  },
-  {
-    "id": "foundation-for-excellence-scholarship-for-law-students-2024-25-bihar",
-    "title": "Foundation For Excellence Scholarship For Law Students 2024-25",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Skill Development & Training"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "Low Income / BPL / EWS",
-      "Skill Training",
-      "Financial Aid / DBT",
-      "College Level (UG, PG, Masters)",
-      "Graduation"
-    ],
-    "level": "State",
-    "state": "Bihar",
-    "ministry_or_provider": "Foundation For Excellence India Office, No. 840, 5th Main Indiranagar 1st Stage Bengaluru - 560 038",
-    "summary": "Foundation For Excellence Scholarship Program for Law Students 2024-25 is an opportunity provided by the Foundation For Excellence to first-year students of integrated law courses. The scholarship aims to provide financial assistance to qualified students alongside training, mentorship, and networking opportunities. Selected students will receive a *Foundation for Excellence is a nonprofit organization dedicated to empowering students and fostering academic excellence. Throug",
-    "benefits": [
-      "The scholarship provides an amount of ₹50,000 annually for up to five years to cover educational expenses.",
-      "In addition to financial support, the program offers mentorship for tech careers, skill-building workshops, and networking events."
-    ],
-    "eligibility": [
-      "be pursuing a professional 5-year integrated law course be currently enrolled in the first year of their studies have passed their higher secondary/pre-university/intermediate/CBSE/ISC or equivalent board qualifying examination after 2021 have been admitted through state or national-level entrance exams",
-      "have an annual family income of less than ₹3,00,000 ( Note:- Gross income is the total income earned before any deductions are made for taxes or other expenses.)"
-    ],
-    "documents_required": [
-      "Aadhaar card",
-      "Class 12 marksheet/certificates",
-      "Entrance test rank certificate",
-      "Counselling letter for seat allotment",
-      "Income certificate or Salary Slip (for 3 months) OR Income tax return form",
-      "Tuition/Hostel/Mess paid receipts",
-      "Bank passbook copy",
-      "Bonafide certificate issued by the college",
-      "College fee structure for the course",
-      "Parent's or Guardian's declaration"
-    ],
-    "application_process": [
-      "Eligible candidates can apply by following these steps:- Step 1: Click on the 'Apply Now' button below. Step 2: Click on the 'Register' button and fill in the required registration details. ( Note:- If already registered, log in using Gmail/Mobile number/Email ID). Step 3: Navigate to ‘APPLY NOW’ and click it. Step 4: Fill in the required informati"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-12-31",
-    "official_url": "https://ffe.org/scholarships/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Foundation+For+Excellence+Scholarship+For+Law+Students+2024-25+Bihar+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Foundation+For+Excellence+Scholarship+For+Law+Students+2024-25+Bihar+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/foundation-for-excellence-scholarship-for-law-students"
-    ]
-  },
-  {
-    "id": "ministry-of-panchayati-raj-mopr-internship-scheme-2024",
-    "title": "Ministry of Panchayati Raj (MoPR) Internship Scheme 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Entrepreneurship & Employment",
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Entrepreneurship & Loan",
-      "Financial Aid / DBT",
-      "Health & Nutrition",
-      "Merit Based",
-      "Rural Women",
-      "Research Level"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Ministry of Panchayati Raj 11th Floor, Jeevan Prakash Building 25, K. G. Marg New Delhi - 110001",
-    "summary": "The Ministry of Panchayati Raj (MoPR) Internship Scheme 2024 is an opportunity offered by the Ministry of Panchayati Raj (MoPR) for undergraduate, graduate, postgraduate, doctoral, and postdoctoral students, as well as research scholars, to gain valuable experience. Interns will be placed within program divisions of the MoPR working on the Rashtriy",
-    "benefits": [
-      "The selected candidates will receive a monthly stipend of ₹7,000 and a certificate of completion. Additionally, they will also be provided with a workspace, internet access, library privileges, and other essential resources for the duration of their internship."
-    ],
-    "eligibility": [
-      "be pursuing graduation/postgraduation/research courses/doctoral (Ph.D.)/postdoctoral degree from any recognized university/institution within India or abroad OR",
-      "have completed any of the following courses from India or abroad within the last two years: Public Policy Studies Social Policy Studies Development Studies Economics Governance and Public Administration Studies Rural Development Management Business Administration Environment and Energy Studies Public Health Studies Sociology Political Science Socia",
-      "Public Policy Studies",
-      "Social Policy Studies",
-      "Development Studies",
-      "Economics",
-      "Governance and Public Administration Studies",
-      "Rural Development Management",
-      "Business Administration",
-      "Environment and Energy Studies",
-      "Public Health Studies",
-      "Sociology"
-    ],
-    "documents_required": [
-      "Academic transcripts including marksheets & certificates of the last qualifying examination"
-    ],
-    "application_process": [
-      "Eligible aaplicants can apply for the opportunity by following the below-mentioned steps: Step 1: Click on the 'Apply Now' button. Step 2: Click the 'Register' button and fill in the required registration details ( Note: - If already registered, log in using Gmail/Mobile number/Email ID.) Step 3: Navigate to the 'Register Yourself' at the top of th"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2026-03-31",
-    "official_url": "https://serviceonline.gov.in/serviceLinkHome.html?serviceToken=YLJPO0wfYF&newLink=N&%3Ccsrf:token%20uri=%27serviceLinkHome.html%27/%3E",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Ministry+of+Panchayati+Raj+%28MoPR%29+Internship+Scheme+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Ministry+of+Panchayati+Raj+%28MoPR%29+Internship+Scheme+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/ministry-of-panchayati-raj-mopr-internship-scheme"
-    ]
-  },
-  {
-    "id": "mukhyamantri-hamari-beti-yojana-rajasthan-2024-25-rajasthan",
-    "title": "Mukhyamantri Hamari Beti Yojana, Rajasthan 2024-25",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Skill Development & Training"
-    ],
-    "tags": [
-      "Girl Child",
-      "School Education",
-      "Low Income / BPL / EWS",
-      "Skill Training",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "Merit Based",
-      "Class 10"
-    ],
-    "level": "State",
-    "state": "Rajasthan",
-    "ministry_or_provider": "Department of Social Justice and Empowerment, Rajasthan Secretariat, Jaipur, Rajasthan, India – 302005",
-    "summary": "Mukhyamantri Hamari Beti Yojana, Rajasthan 2024-25, is a Government of Rajasthan initiative to empower and support meritorious female students who passed the Rajasthan Board's Secondary Exam. Selected students will receive up to ₹1,15,000 annually for Class 11 and 12 or vocational training, including ₹15,000 for stationery and up to ₹1,00,000 for s",
-    "benefits": [
-      "Selected students will receive annual financial assistance of up to ₹1,15,000. This includes ₹15,000 for stationery and up to ₹1,00,000 for school/coaching/hostel fees."
-    ],
-    "eligibility": [
-      "be a domicile of Rajasthan be a female applicant",
-      "For Government School Students: have appeared for the Secondary Examination conducted by the Board of Secondary Education, Rajasthan, Ajmer have secured the first or second position in their district belong to the BPL or orphan category have secured a minimum of 75% marks",
-      "have appeared for the Secondary Examination conducted by the Board of Secondary Education, Rajasthan, Ajmer have secured the first or second position in their district belong to the BPL or orphan category have secured a minimum of 75% marks",
-      "For Swami Vivekananda Government Model School Students: have appeared for the Secondary Examination conducted by the Swami Vivekananda Government Model School have secured the first or second position in the state have secured a minimum of 9 CGPA",
-      "have appeared for the Secondary Examination conducted by the Swami Vivekananda Government Model School have secured the first or second position in the state have secured a minimum of 9 CGPA"
-    ],
-    "documents_required": [
-      "Photocopy of Aadhaar card",
-      "Photocopy of BPL ration card",
-      "Photocopy of Bhamashah card",
-      "Photocopy of bank passbook",
-      "High school marksheet",
-      "Passport-sized photograph",
-      "Disability certificate (if applicable)",
-      "Caste certificate (if applicable)"
-    ],
-    "application_process": [
-      "Students who wish to apply can provide their details to their school authorities and request them to fill the scheme application form on their behalf through the \"Beneficiary Scheme Portal\" on the DEO Office login on the Shala Darpan portal.",
-      "As per the notification of the Directorate of Secondary Education, Rajasthan, Bikaner, eligible girls will be granted prize money through Jan-Aadhaar integration and DBT (Direct Benefit Transfer) after submitting their online applications via the DEO Office login. The process for online applications for eligible girls under this scheme will be as f",
-      "Applications for females selected based on Class 10 eligibility in the year 2024, who are currently enrolled in Class 11 in the academic session 2024-25, as well as those selected in 2023 based on Class 10 eligibility and currently studying in Class 12 in the academic session 2024-25, must be submitted online by the office. (Note:- The list of elig",
-      "According to the new guidelines issued by the state government on 19.04.2022, for the implementation of the scheme, reimbursement for coaching to prepare for competitive exams will be provided once for the first year only, along with studies in Class 11/12, provided the student is eligible."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-11-10",
-    "official_url": "http://education.rajasthan.gov.in/content/dam/doitassets/education/school%26secondaryeducation/Secondary%20Education/scholorship/04-07-18-MHBY-Scho.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Mukhyamantri+Hamari+Beti+Yojana%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Mukhyamantri+Hamari+Beti+Yojana%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/mukhya-mantri-hamari-beti-yojna-rajasthan",
-      "https://www.buddy4study.com/scholarship/mukhyamantri-hamari-beti-yojana-rajasthan"
     ]
   },
   {
@@ -25679,66 +24913,6 @@
     ]
   },
   {
-    "id": "asem-duo-sweden-fellowship-program-2024",
-    "title": "ASEM-DUO Sweden Fellowship Program 2024",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "Merit Based",
-      "International Level",
-      "College Level (UG, PG, Masters)",
-      "Post Graduation",
-      "Graduation"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "ASEM Education Organisation Gwanghwamun KPO Box 603 Seoul Korea - 03187",
-    "summary": "ASEM-DUO Sweden Fellowship Program 2024 is an initiative of the Asia-Europe Meeting (ASEM) and is sponsored by the Swedish Council for Higher Education (UHR). It offers financial support for exchange semesters between undergraduate and graduate students from Asian countries and Sweden. Students travel in pairs, with one student from Sweden and one",
-    "benefits": [
-      "In high-income countries: €3,500 per pair (Asian student + Swedish student)",
-      "In middle/low-income countries: €4,000 for the Asian student and €3,000 for the Swedish student",
-      "The fellowship will be disbursed to the candidate's bank account by the secretariat.",
-      "The fellowship amount can be used for various expenses, including living expenses, travel expenses, or tuition fees."
-    ],
-    "eligibility": [
-      "be a citizen of one of the 21 ASEM member countries in Asia including India, Bangladesh, China, Indonesia, Japan, Korea, Mongolia, Philippines, Thailand, and Vietnam hold a valid passport be enrolled in an Asian university (host institution) that has a pre-existing exchange agreement with a Swedish university (home institution)",
-      "A Swedish university can nominate an EU student enrolled at its institution to study at its Asian partner university.",
-      "The Asian university is then obligated to accept this nomination. In reciprocity, the Asian university can nominate a student enrolled at its institution to study at the Swedish university, and the Swedish university must accept this nomination."
-    ],
-    "documents_required": [
-      "A duly filled online application form",
-      "A copy of the applicant's passport (biographical page recommended)",
-      "Latest academic transcripts including marksheets and certificates",
-      "A copy of the cooperation agreement or Memorandum of Understanding for cooperation between paired institutions OR",
-      "A declaration of intention to set up a new cooperation agreement, signed by the Head of Swedish Higher Education Institution"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the opportunity by following the steps mentioned below:- Step 1: Click on the 'Apply Now' button. Step 2: Click the 'Register' button and fill in the required registration details. ( Note:- If already registered, log in using Gmail/Mobile number/Email ID.) Step 3: Swedish educational institutions apply on behalf of",
-      "Note:- The contact person in the relevant office is responsible for filling out the application form for the student. Students should provide the necessary documents to the contact person. Additional information is available on the 'Latest Scholarship Link' ."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-05-21",
-    "official_url": "https://www.asemduo.org/02_programs/programs_04.php",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+ASEM-DUO+Sweden+Fellowship+Program+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+ASEM-DUO+Sweden+Fellowship+Program+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/asem-duo-sweden-fellowship-program"
-    ]
-  },
-  {
     "id": "biowise-scholarship-2025-karnataka",
     "title": "BioWISE Scholarship 2025",
     "short_title": null,
@@ -25854,63 +25028,6 @@
     ]
   },
   {
-    "id": "goa-university-research-studentship-2024-goa",
-    "title": "Goa University Research Studentship 2024",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "Financial Aid / DBT",
-      "Merit Based",
-      "Research Level",
-      "PhD"
-    ],
-    "level": "State",
-    "state": "Goa",
-    "ministry_or_provider": "Goa University Taleigao Plateau Goa - 403206",
-    "summary": "The Goa University Research Studentship 2024 offers financial assistance to full-time Ph.D. research scholars enrolled in recognized programs at Goa University. This program supports scholars in their research endeavours.",
-    "benefits": [
-      "The fellowship is awarded for an initial period of two years.",
-      "Continuation for a third year is possible based on a committee's recommendation to the vice-chancellor. To be considered for renewal, candidates must meet the following criteria: Demonstrate significant progress in their research work. Have at least one publication in a journal included in the UGC CARE list.",
-      "Demonstrate significant progress in their research work.",
-      "Have at least one publication in a journal included in the UGC CARE list.",
-      "Candidates must apply for a second-year continuation. This application will be assessed based on their research guide's recommendation regarding the research quality.",
-      "Recipients are required to return the fellowship amount if their Ph.D. registration is terminated or they cannot complete the program. In such cases, a formal agreement outlining the repayment terms is mandatory."
-    ],
-    "eligibility": [
-      "be a full-time Ph.D. research scholar have confirmed Ph.D. registration at Goa University have at least a second class at the graduate level hold a master’s degree with a minimum of 55% or equivalent grade from Goa University or any other institution recognised by Goa University",
-      "have completed no more than 8 terms on the date of application not hold any other scholarships or studentships"
-    ],
-    "documents_required": [
-      "A duly filled application form",
-      "Academic transcripts including, degrees and marksheets",
-      "Ph.D. registration proof"
-    ],
-    "application_process": [
-      "Eligible applicants can follow the below steps to apply:- Step 1: Click on the 'Apply Now' button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register' ( Note:- If already registered, log in using the registered email ID.) Step 3: Read the details carefully and download"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-07-15",
-    "official_url": "https://www.unigoa.ac.in/uploads/confg_docs/20240625.065453~Research_Studentship_2024-25.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Goa+University+Research+Studentship+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Goa+University+Research+Studentship+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/goa-university-research-studentship"
-    ]
-  },
-  {
     "id": "kalibai-bheel-medhavi-chhatra-scooty-yojana-rajasthan-2025-26-rajasthan",
     "title": "Kalibai Bheel Medhavi Chhatra Scooty Yojana, Rajasthan 2025-26",
     "short_title": null,
@@ -25965,63 +25082,6 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/kalibai-bheel-medhavi-chhatra-scooty-yojana-rajasthan"
-    ]
-  },
-  {
-    "id": "nutanix-heart-women-in-technology-scholarships-2025-26",
-    "title": "Nutanix Heart Women in Technology Scholarships 2025-26",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "STEM & Technical",
-      "Merit Based",
-      "Post Graduation",
-      "Graduation",
-      "Technology based"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Nutanix India Inc. Level 3B, DLF Centre, Sansad Marg, Connaught Place New Delhi - 110001",
-    "summary": "Nutanix Heart Women in Technology Scholarships 2025-26 is an opportunity offered by Nutanix, an American cloud computing company for undergraduate female students pursuing degree in software engineering, electrical engineering, computer science, or computer engineering. The main objective of this scholarship is to identify and develop the talent of",
-    "benefits": [
-      "A total of 4 selected candidates from India will receive scholarships worth up to $2,000 each to cover tuition and other expenses."
-    ],
-    "eligibility": [
-      "be a female student be full-time undergraduate or graduate students during the 2024-25 school year be currently pursuing a degree in software engineering, electrical engineering, computer science, or computer engineering or the academic year 2025–2026",
-      "be enrolled in one of the schools in India or other eligible countries namely the US, Mexico, Australia, UK, France, India, Serbia, Netherlands, and Spain have secured a minimum of 3.0 GPA in nations that use GPA scoring. (Note:- Transcripts are required for applicants using GPA scoring when applying.)",
-      "demonstrate excellent communication and leadership abilities possess a history of community service and extracurricular involvement",
-      "Nutanix employees are not eligible for these scholarships.",
-      "Immediate family members of Nutanix employees are also not eligible.",
-      "Current Nutanix interns are not eligible for these scholarships."
-    ],
-    "documents_required": [
-      "High school/secondary school transcript for upcoming college freshmen (1st year) and sophomores (2ndyear)",
-      "College/university transcript for upcoming college sophomores (2nd year), juniors (3rd year), seniors (4th year), and graduate students",
-      "Documentation is only required for scholarship recipients.",
-      "Transcripts uploaded by the acceptance deadline that meet the scholarship requirements will be evaluated and considered on schedule."
-    ],
-    "application_process": [
-      "Eligible applicants can apply for the scholarship by following the steps below:- Step 1: Click on the 'Apply Now' button. Step 2: Click the 'Register' button and fill in the required registration details. ( Note:- If already registered log in using Gmail/Mobile number/Email ID.) Step 3: Fill in the required fields for email address, date of birth,"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2025-05-31",
-    "official_url": "https://aim.applyists.net/Account/LogOn",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Nutanix+Heart+Women+in+Technology+Scholarships+2025-26+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Nutanix+Heart+Women+in+Technology+Scholarships+2025-26+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/nutanix-heart-women-in-technology-scholarships"
     ]
   },
   {
@@ -26085,126 +25145,6 @@
     ]
   },
   {
-    "id": "unimoni-student-star-scholarship-2024",
-    "title": "Unimoni Student Star Scholarship 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Entrepreneurship & Employment"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "Entrepreneurship & Loan",
-      "Differently Abled",
-      "Merit Based",
-      "International Level",
-      "College Level (UG, PG, Masters)",
-      "Post Graduation"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Unimoni Financial Services Ltd. 3rd floor, Habeeb Towers, M G Road, Ernakulam, Kochi-11, India",
-    "summary": "The Unimoni Student Stars Scholarship 2024 is an opportunity offered by Unimoni that helps Indian students financially to pursue higher education abroad. The selected students will receive up to ₹5,00,000 and other prizes. *Unimoni is a leading global provider of money transfer, foreign currency exchange, payment and credit solutions. They focus on facilitating seamless financial transactions across geographical borders.",
-    "benefits": [
-      "The selected candidate will receive the benefits in the following manner:-",
-      "₹1,00,000 (for 3 students)",
-      "In addition to the scholarship prizes, lucky winners will be drawn to receive laptops and stylish travel bags."
-    ],
-    "eligibility": [
-      "be an Indian citizen hold a valid offer letter from the university (if currently pursuing studies abroad) have scored a minimum of 60% marks in Class 12/diploma/graduation from CBSE/ICSE/UGC/State/Central government-recognized institutions",
-      "Applicants can register on the Unimoni website with their relevant details by 31st March 2025.",
-      "Indian students studying at overseas universities can also apply for the scholarship."
-    ],
-    "documents_required": [
-      "Marksheets/certificates of previous qualifying exams",
-      "Offer letter received from the university abroad",
-      "A valid Indian passport",
-      "Bank statements (if applicable)",
-      "Disability certificate (if applicable)"
-    ],
-    "application_process": [
-      "Eligible applicants can apply for the scholarship through the following steps:- Step 1: Click on the 'Apply Now' button below. Step 2: Click on the 'Register' button and fill in the required registration details. ( Note:- If already registered, log in using Gmail/Mobile number/Email ID) . Step 3: Fill in the required details and click on 'Submit' t"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2025-03-31",
-    "official_url": "https://remitforex.com/unimoni-student-stars-scholarship-2024.html?utm_source=Website&utm_medium=Remit_Menu&utm_campaign=Student_Stars_2024",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Unimoni+Student+Star+Scholarship+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Unimoni+Student+Star+Scholarship+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/unimoni-student-star-scholarship"
-    ]
-  },
-  {
-    "id": "aapki-beti-yojana-rajasthan-2024-25-rajasthan",
-    "title": "Aapki Beti Yojana, Rajasthan 2024-25",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Girl Child",
-      "School Education",
-      "Low Income / BPL / EWS",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "School Level (Class 1 to 12)",
-      "Class 8",
-      "Class 5"
-    ],
-    "level": "State",
-    "state": "Rajasthan",
-    "ministry_or_provider": "Balika Shiksha Foundation Dr. S. Radhakrishnan Shiksha Sankul, Jawahar Lal Nehru Marg Jaipur, Rajasthan-302015",
-    "summary": "Aapki Beti Yojana, Rajasthan 2024-25, is an initiative of the Balika Shiksha Foundation, Rajasthan, for orphan or single-parent female students studying in Classes 1 to 12. Under this scheme, students belonging to the state's BPL category will receive annual financial assistance of up to ₹2,500.",
-    "benefits": [
-      "The selected students will receive the financial assistance in the following manner:-"
-    ],
-    "eligibility": [
-      "be a domicile in Rajasthan be a female applicant belong to the Below Poverty Line (BPL) category be a single-parent or orphan child be studying in Class 1 to 12 in a recognised school/institution of the state"
-    ],
-    "documents_required": [
-      "Photocopy of Aadhaar Card",
-      "Photocopy of BPL ration card",
-      "Photocopy of parent's death certificate",
-      "Photocopy of bank passbook",
-      "Last year's marksheet/certificates",
-      "Passport-sized photograph",
-      "Disability certificate (if applicable)",
-      "Caste certificate (if applicable)"
-    ],
-    "application_process": [
-      "Students who wish to apply can provide their details to their school authorities and request them to fill the scheme application form on their behalf through the Shala Darpan Portal.",
-      "Note:- Students must register their Jan Aadhaar number on the Shala Darpan portal to be eligible for this e. Jan Aadhaar authentication is compulsory for the scholarship to be directly transferred to the bank account linked to the Jan Aadhaar of the head of the family or the girl child."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-10-31",
-    "official_url": "https://rajshaladarpan.nic.in/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Aapki+Beti+Yojana%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Aapki+Beti+Yojana%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/aapki-beti-yojana-rajasthan"
-    ]
-  },
-  {
     "id": "sanchi-honnamma-scholarship-2025-26-karnataka",
     "title": "Sanchi Honnamma Scholarship 2025-26",
     "short_title": null,
@@ -26264,62 +25204,6 @@
     ]
   },
   {
-    "id": "shree-maheshwari-foundation-higher-education-scholarships-2024",
-    "title": "Shree Maheshwari Foundation Higher Education Scholarships 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "Low Income / BPL / EWS",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "Graduation",
-      "Means based (low family income)"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Shree Maheshwari Foundation A-2/156, Paschim Vihar, 011- 42321528 New Delhi – 110063",
-    "summary": "Shri B.C. Maheshwari (H.E.) Memorial Scholarship (for male students) Smt. Sugan Devi Maheshwari (H.E.) Memorial Scholarship (for female students only)",
-    "benefits": [
-      "The selected students will receive financial support of ₹5,000 per semester for university students and ₹10,000 in two equal installments for a year for CA final students."
-    ],
-    "eligibility": [
-      "have completed the previous semester/year of B.A., B.Com., B.B.A, M.B.A, and CA Inter or relevant examinations from a recognised university/The Institute of Chartered Accountants of India (ICAI) have cleared the examination on the first attempt have a gross annual family income of not more than ₹5,00,000",
-      "Academic performance will be determined by averaging the scores from all major public exams, starting from Class 10 and continuing through the most recent semester/final exam.",
-      "Only exams that determine advancement or entry into the next level will be considered."
-    ],
-    "documents_required": [
-      "Annual gross income certificate",
-      "University/Institute of Chartered Accountants of India (ICAI) enrolment certificate (if applicable)",
-      "Attested copies of marksheets for Class 10, 12, and the previous semester/year of degree courses (B.A./B.B.A./B. Com./M.B.A./CA Inter/Graduation)",
-      "Recommendation letter from the Dean/Principal/Director of the university/school/college or Employer (for ICAI students)",
-      "Copy of the last fee receipt from the University/College/ICAI",
-      "Certificate from relevant Competent Army/Police Authorities confirming the eligibility for the reserved category scholarship"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the scholarship using the steps listed below;- Step 1: Click the ‘Apply Now’ button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register'. ( Note:- If already registered, log in using the registered email ID.) Step 3: Read the details ca"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-03-31",
-    "official_url": "https://www.manit.ac.in/sites/default/files/documents/Dr.%20S.%20N.%20Maheshwari%20%28Shree%20Maheshwari%20Foundation%20Scholarship%20for%20School%20Education%29.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Shree+Maheshwari+Foundation+Higher+Education+Scholarships+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Shree+Maheshwari+Foundation+Higher+Education+Scholarships+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/shree-maheshwari-foundation-higher-education-scholarships"
-    ]
-  },
-  {
     "id": "vidhwa-parityakta-mukhya-mantri-b-ed-sambal-yojana-2025-26-rajasthan",
     "title": "Vidhwa/Parityakta Mukhya Mantri (B.Ed.) Sambal Yojana 2025-26",
     "short_title": null,
@@ -26374,60 +25258,6 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/vidhwa-parityakta-mukhya-mantri-b-ed-sambal-yojana-2025-26"
-    ]
-  },
-  {
-    "id": "mizoram-research-fellowship-mrf-2024-25-mizoram",
-    "title": "Mizoram Research Fellowship (MRF) 2024 -25",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "Financial Aid / DBT",
-      "Merit Based",
-      "Research Level"
-    ],
-    "level": "State",
-    "state": "Mizoram",
-    "ministry_or_provider": "Mizoram Scholarship Board Kaisara Rd Aizawl, Mizoram 796009",
-    "summary": "Mizoram Research Fellowship (MRF) 2024-25 is an opportunity provided by the Mizoram Scholarship Board, Government of Mizoram to research students and teachers, preferably below the age of 45. The scholarship will provide financial assistance to individuals who have established reputations or published independent works in the field of research.",
-    "benefits": [
-      "Selected candidates will receive financial assistance."
-    ],
-    "eligibility": [
-      "be a bonafide/permanent resident of Mizoram pursuing their research in an institution recognised by the law have scored a minimum of 50% marks in the last qualifying university exam not be receiving any other scholarship or funding"
-    ],
-    "documents_required": [
-      "Domicile/resident certificate issued by deputy commissioner of the district",
-      "Passport-sized photograph",
-      "Proof of age/date of birth (Birth certificate, Aadhaar, PAN, etc)",
-      "Marksheets/certificates of the previous qualifying examination",
-      "Research work/thesis/dissertation",
-      "No objection certificate from the employer (if applicable)",
-      "Photocopy of the first page of bank passbook"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the fellowship through the following steps:- Step 1: Click on the 'Apply Now' button below. Step 2: Click on the 'Register' button and fill in the required registration details ( Note:- If already registered, log in using Gmail/Mobile number/Email ID). Step 3: Download the application form, fill in the required det"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-12-13",
-    "official_url": "https://msb.mizoram.gov.in/uploads/attachments/2024/08/d5db4cc40c4b987ce49fbe483077f8f5/mrf-fresh.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Mizoram+Research+Fellowship+%28MRF%29+2024+-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Mizoram+Research+Fellowship+%28MRF%29+2024+-25+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/mizoram-research-fellowship"
     ]
   },
   {
@@ -26539,122 +25369,6 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/balika-distance-education-scheme-rajasthan"
-    ]
-  },
-  {
-    "id": "balika-protsahan-puraskar-rajasthan-2024-25-rajasthan",
-    "title": "Balika Protsahan Puraskar, Rajasthan 2024-25",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Girl Child",
-      "Higher Education",
-      "School Education",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "Class 12 Passed"
-    ],
-    "level": "State",
-    "state": "Rajasthan",
-    "ministry_or_provider": "Balika Shiksha Foundation Dr. S. Radhakrishnan Shiksha Sankul, Jawahar Lal Nehru Marg Jaipur, Rajasthan-302015",
-    "summary": "Balika Protsahan Puraskar, Rajasthan 2024-25 is an initiative of the Balika Shiksha Foundation, Rajasthan (NGO) aimed at empowering the education of female students who have qualified the Higher Secondary/Senior Secondary Examination 2024 conducted by the Board of Secondary Education, Rajasthan, Ajmer, and the Swami Vivekananda Model School Higher",
-    "benefits": [
-      "The selected students will receive a one-time financial assistance of ₹5,000 and a certificate."
-    ],
-    "eligibility": [
-      "be a permanent resident of Rajasthan be a female applicant have passed the Class 12 board examination with at least 75% marks"
-    ],
-    "documents_required": [
-      "Photocopy of Aadhaar card",
-      "Photocopy of bank passbook",
-      "High school marksheet",
-      "Passport-sized photograph",
-      "Disability certificate (if applicable)",
-      "Caste certificate (if applicable)"
-    ],
-    "application_process": [
-      "Students who wish to apply can provide their details to their school authorities and request them to fill the scheme application form on their behalf through the Shala Darpan Portal (Girls' Education Promotion tab).",
-      "Subsequently, the prize money will be transferred using Jan Aadhaar integration and DBT (Direct Benefit Transfer). The award certificate will also be made available online on the portal.",
-      "For the application to be finalised, the data (female applicant's name, mother's name, father's name, date of birth, and gender) on the female's secondary/higher secondary examination marksheet must match the corresponding data on the family's Jan Aadhaar card."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-11-30",
-    "official_url": "https://rajshaladarpan.nic.in/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Balika+Protsahan+Puraskar%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Balika+Protsahan+Puraskar%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/balika-protsahan-puraskar-rajasthan"
-    ]
-  },
-  {
-    "id": "gargi-puraskar-yojana-rajasthan-2024-25-rajasthan",
-    "title": "Gargi Puraskar Yojana, Rajasthan 2024-25",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Girl Child",
-      "School Education",
-      "Differently Abled",
-      "Merit Based",
-      "School Level (Class 1 to 12)",
-      "Others",
-      "Class 11",
-      "Class 12"
-    ],
-    "level": "State",
-    "state": "Rajasthan",
-    "ministry_or_provider": "Balika Shiksha Foundation Dr. S. Radhakrishnan Shiksha Sankul, Jawahar Lal Nehru Marg Jaipur, Rajasthan-302015",
-    "summary": "Gargi Puraskar Yojana, Rajasthan 2024-25 is an initiative of the Balika Shiksha Foundation, Rajasthan (NGO), aimed at empowering and supporting the education of meritorious female students studying in Class 11 and 12. The scheme is applicable to students who have appeared in the Secondary/Senior Secondary Examination conducted by the Board of Secon",
-    "benefits": [
-      "The scheme offers two installments of ₹3,000 each to female students who excel in their secondary and senior secondary examinations."
-    ],
-    "eligibility": [
-      "be a permanent resident of Rajasthan be a female applicant be pursuing regular studies in Class 11 and 12 in a recognised school/institution of the state have obtained at least 75% marks in the previous academic session"
-    ],
-    "documents_required": [
-      "Photocopy of Aadhaar card",
-      "Photocopy of bank passbook",
-      "High school marksheet",
-      "Passport-sized photograph",
-      "Disability certificate (if applicable)",
-      "Caste certificate (if applicable)"
-    ],
-    "application_process": [
-      "Students who wish to apply can provide their details to their school authorities and request them to fill the scheme application form on their behalf through the Shala Darpan Portal (Girls' Education Promotion tab).",
-      "Subsequently, the prize money will be transferred using Jan Aadhaar integration and DBT (Direct Benefit Transfer). The award certificate will also be made available online on the portal.",
-      "For the application to be finalised, the data (female applicant's name, mother's name, father's name, date of birth, and gender) on the female's secondary/higher secondary examination marksheet must match the corresponding data on the family's Jan Aadhaar card."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-11-30",
-    "official_url": "https://rajshaladarpan.nic.in/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Gargi+Puraskar+Yojana%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Gargi+Puraskar+Yojana%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/gargi-puraskar-yojana-rajasthan"
     ]
   },
   {
@@ -26775,398 +25489,6 @@
     ]
   },
   {
-    "id": "muk-badhir-aur-netraheen-balikao-ke-liye-aarthik-safalta-puraskaar-rajasthan-2024-25-rajas",
-    "title": "Muk-Badhir aur Netraheen Balikao Ke Liye Aarthik Safalta Puraskaar, Rajasthan 2024-25",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Girl Child",
-      "School Education",
-      "Low Income / BPL / EWS",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "Merit Based",
-      "School Level (Class 1 to 12)",
-      "Class 12"
-    ],
-    "level": "State",
-    "state": "Rajasthan",
-    "ministry_or_provider": "Balika Shiksha Foundation Dr. S. Radhakrishnan Shiksha Sankul, Jawahar Lal Nehru Marg Jaipur, Rajasthan-302015",
-    "summary": "Muk-Badhir aur Netraheen Balikao Ke Liye Aarthik Safalta Puraskaar, Rajasthan 2024-25 is an opportunity offered by the Balika Shiksha Foundation, Rajasthan, to specially-abled female students studying in Classes 1 to 12. The selected students will receive financial assistance up to ₹5,000 annually.",
-    "benefits": [
-      "The selected students will receive the financial assistance in the following manner:"
-    ],
-    "eligibility": [
-      "be a domicile in Rajasthan be a female applicant be a specially-abled child (mute, blind or deaf) be studying in Classes 1 to 12"
-    ],
-    "documents_required": [
-      "Photocopy of Aadhaar card",
-      "Photocopy of bank passbook",
-      "Last year marksheet",
-      "Passport-sized photograph",
-      "Disability certificate (if applicable)",
-      "Caste certificate (if applicable)"
-    ],
-    "application_process": [
-      "Students can apply for this scholarship through the headmasters of their respective schools.",
-      "Note:- Students must register their Jan Aadhaar Number to the Shala Darpan portal to avail the benefits of the scheme. The Jan Aadhaar Number authentication is mandatory because the scholarship will be transferred through DBT in the bank accounts linked to Jan Aadhaar (head of the family or girl child)."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-11-10",
-    "official_url": "https://rajshaladarpan.nic.in/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Muk-Badhir+aur+Netraheen+Balikao+Ke+Liye+Aarthik+Safalta+Puraskaar%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Muk-Badhir+aur+Netraheen+Balikao+Ke+Liye+Aarthik+Safalta+Puraskaar%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/muk-badhir-aur-netraheen-balikao-ke-liye-aarthik-safalta-puraskaar-rajasthan"
-    ]
-  },
-  {
-    "id": "pre-matric-scholarship-for-obc-ebc-sebc-students-odisha-2023-24-odisha",
-    "title": "Pre-Matric Scholarship for OBC/EBC/SEBC Students, Odisha 2023-24",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "School Education",
-      "SC / ST / OBC / Minority",
-      "Low Income / BPL / EWS",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "Merit Based",
-      "School Level (Class 1 to 12)",
-      "Class 9"
-    ],
-    "level": "State",
-    "state": "Odisha",
-    "ministry_or_provider": "ST & SC Development, Minorities & Backward Classes Welfare Department, Government of Odisha Lok Seba Bhawan (Odisha Secretariat) Bhubaneswar",
-    "summary": "Pre-Matric Scholarship for OBC/EBC/SEBC Students, Odisha 2023-24 is an initiative of the ST&SC and MBC Welfare Department of the Government of Odisha, for OBC/EBC/SEBC category students of the state who are studying at post-matric level of education i.e. Class 9 and 10. The selected students will receive a consolidated academic allowance of ₹4,000",
-    "benefits": [
-      "The selected students will receive a consolidated academic allowance of ₹4,000 per annum."
-    ],
-    "eligibility": [
-      "be an Indian national be domiciled in Odisha belong to the OBC (Other Backward Class), EBC (Economically Backward Class), or SEBC (Socially and Educationally Backward Class) categories of the state be studying in Class 9 and 10 in a government school or a school recognised by the Government or a Central/State Board of Secondary Education",
-      "have an annual parent(s)/guardian(s) income of not more than ₹2,50,000"
-    ],
-    "documents_required": [
-      "A valid caste certificate",
-      "Academic transcripts including marksheet, certifcates, etc.",
-      "Domicile certificate",
-      "Disability certificate (if applicable)",
-      "An annual income certificate of parent(s)/guardian(s)"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the scholarship by following the below-mentioned steps:- Step 1: Click on the 'Apply Now' below. Step 2: Click on the 'Register ' button and fill in the required details to register. ( Note: - If already registered, log in using Gmail/Mobile number/Email ID.) Step 3: Click on the ' Registration ' button on the top"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-03-18",
-    "official_url": "https://scholarship.odisha.gov.in/website/home",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Pre-Matric+Scholarship+for+OBC%2FEBC%2FSEBC+Students%2C+Odisha+2023-24+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Pre-Matric+Scholarship+for+OBC%2FEBC%2FSEBC+Students%2C+Odisha+2023-24+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/pre-matric-scholarship-for-obc-ebc-sebc-students-odisha"
-    ]
-  },
-  {
-    "id": "pre-matric-scholarship-for-sc-students-class-9-10-goa-2024-goa",
-    "title": "Pre-Matric Scholarship for SC Students (Class 9 & 10), Goa 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "School Education",
-      "SC / ST / OBC / Minority",
-      "Low Income / BPL / EWS",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "NSP Portal",
-      "School Level (Class 1 to 12)",
-      "Class 10"
-    ],
-    "level": "State",
-    "state": "Goa",
-    "ministry_or_provider": "Department of Social Justice & Empowerment Room No. 637, A-Wing, Shastri Bhawan New Delhi - 110001",
-    "summary": "Pre-Matric Scholarship for SC Students (Class 9 & 10), Goa 2024 is an initiative of the Ministry of Social Justice & Empowerment, Government of India to provide financial assistance to Scheduled Caste (SC) students who are studying in Class 9 and 10. The key objective of the scholarship is to minimise the incidence of dropout among the SC category",
-    "benefits": [
-      "The disability is defined under the relevant Section of Rights of the Persons with Disability Act, 2016. The appropriate Government shall designate persons, having requisite qualifications and experience, as certifying authorities, who shall be competent to issue the certificate of disability.",
-      "The award will be subject to satisfactory academic performance and 75% attendance every academic year."
-    ],
-    "eligibility": [
-      "be an Indian citizen be a domicile of Goa belong to the Scheduled Caste (SC) category be a full-time student in Class 9 or 10 from a recognised institution have a family income of less than ₹2,50,000 per annum"
-    ],
-    "documents_required": [
-      "One passport-size photograph with the student's signature",
-      "Self-attested copies of certificates and mark sheets for previously passed exams",
-      "Certificate of caste signed by an authorised Revenue Officer, not below the rank of Tehsildar",
-      "The income certificate of the parents",
-      "Academic transcripts, including marksheets and certificates"
-    ],
-    "application_process": [
-      "Eligible applicants can apply for the scholarship through the following steps:- Step 1: Click on the 'Apply Now' button below. Step 2: Click on the 'Register' button and fill in the required registration details. ( Note:- If already registered, log in using Gmail/Mobile number/Email ID). Step 3: Navigate to the 'Students' option on the left-hand si",
-      "Note:- All the applicants are advised to fill in the information correctly on the application form. Once the application is submitted, no changes can be made. Additionally, submitting multiple applications will result in disqualification."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2025-01-31",
-    "official_url": "https://scholarships.gov.in/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Pre-Matric+Scholarship+for+SC+Students+%28Class+9+%26+10%29%2C+Goa+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Pre-Matric+Scholarship+for+SC+Students+%28Class+9+%26+10%29%2C+Goa+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/pre-matric-scholarship-for-sc-students-class-nine-and-ten-goa"
-    ]
-  },
-  {
-    "id": "prodigy-finance-gyandhan-engineering-scholarship-2024",
-    "title": "Prodigy Finance-GyanDhan Engineering Scholarship 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Merit Based",
-      "International Level",
-      "College Level (UG, PG, Masters)",
-      "Post Graduation"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Gyandhan First Floor, 262, Westend Marg, Saiyad Ul Ajaib Extension, Saket, New Delhi, Delhi - 110030 Prodigy Finance Hardy House 16-18 Beak ",
-    "summary": "Prodigy Finance-GyanDhan Engineering Scholarship is an opportunity offered by GyanDhan (India's first education financing marketplace) in partnership with Prodigy Finance*. This scholarship aims to make higher education accessible to students who want to pursue studies overseas. Under this scheme, a one-time award of USD 2,500 (₹2,07,930.75) will b",
-    "benefits": [
-      "Selected students will receive a one-time award of USD 2,500 (₹2,07,930.75)."
-    ],
-    "eligibility": [
-      "be an Indian national have completed an undergraduate program at an Indian university be willing to pursue a master's in engineering in the USA, Canada, or the UK have accepted an admission offer from the university by the time a winner is selected in September"
-    ],
-    "documents_required": [
-      "Offer letter from the University",
-      "Graduate Record Examinations (GRE) score report (Optional)",
-      "IELTS/TOEFL Score Report (Optional)",
-      "Updated Resume or Curriculum Vitae (CV)",
-      "Statement of Purpose (1,500 words) ( Note:- Students can upload the Statement of Purpose submitted to their target university)",
-      "Letter of Recommendation (Optional)"
-    ],
-    "application_process": [
-      "Eligible applicants can apply for the scholarship using the steps listed below:- Step 1: Click on the 'Apply Now' button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register'. ( Note:- If already registered, log in using the registered email ID.) Step 3: Read the details"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-08-31",
-    "official_url": "https://www.gyandhan.com/scholarships/prodigy-engineering-scholarship",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Prodigy+Finance-GyanDhan+Engineering+Scholarship+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Prodigy+Finance-GyanDhan+Engineering+Scholarship+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/prodigy-finance-gyandhan-engineering-scholarship"
-    ]
-  },
-  {
-    "id": "sharirik-asaksham-balikao-ke-liye-arthik-safalta-puraskar-yojana-rajasthan-2024-25-rajasth",
-    "title": "Sharirik Asaksham Balikao Ke Liye Arthik Safalta Puraskar Yojana, Rajasthan 2024-25",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Girl Child",
-      "School Education",
-      "Low Income / BPL / EWS",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "School Level (Class 1 to 12)",
-      "Class 3",
-      "Class 4"
-    ],
-    "level": "State",
-    "state": "Rajasthan",
-    "ministry_or_provider": "Balika Shiksha Foundation Dr. S. Radhakrishnan Shiksha Sankul, Jawahar Lal Nehru Marg Jaipur, Rajasthan-302015",
-    "summary": "Sharirik Asaksham Balikao Ke Liye Arthik Safalta Puraskar Yojana, Rajasthan 2024-25 is an opportunity offered by the Balika Shiksha Foundation, Rajasthan, to specially-abled female students studying in Classes 1 to 12. The selected students will receive financial assistance up to ₹5,000 annually.",
-    "benefits": [
-      "The selected students will receive the financial assistance in the following manner:"
-    ],
-    "eligibility": [
-      "be a domicile in Rajasthan be a female applicant be a disabled student be studying in Classes 1 to 12"
-    ],
-    "documents_required": [
-      "Photocopy of Aadhaar card",
-      "Photocopy of bank passbook",
-      "Last year marksheet",
-      "Passport-sized photograph",
-      "Disability certificate (mandatory)",
-      "Caste certificate (if applicable)"
-    ],
-    "application_process": [
-      "Students can apply for this scholarship through the headmasters of their respective schools.",
-      "Note:- Students must register their Jan Aadhaar Number to the Shala Darpan portal to avail the benefits of the scheme. The Jan Aadhaar Number authentication is mandatory because the scholarship will be transferred through DBT in the bank accounts linked to Jan Aadhaar (head of the family or girl child)."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-11-10",
-    "official_url": "https://rajshaladarpan.nic.in/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Sharirik+Asaksham+Balikao+Ke+Liye+Arthik+Safalta+Puraskar+Yojana%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Sharirik+Asaksham+Balikao+Ke+Liye+Arthik+Safalta+Puraskar+Yojana%2C+Rajasthan+2024-25+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/sharirik-asaksham-balikao-ke-liye-arthik-safalta-puraskar-yojana-rajasthan"
-    ]
-  },
-  {
-    "id": "big-dream-scholarship-2024",
-    "title": "Big Dream Scholarship 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Entrepreneurship & Employment",
-      "Skill Development & Training"
-    ],
-    "tags": [
-      "Higher Education",
-      "Entrepreneurship & Loan",
-      "Skill Training",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "Graduation",
-      "Post Graduation"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "StockGro WeWork Galaxy, 43, Residency Road, Shanthala Nagar, Ashok Nagar, Bengaluru-560025",
-    "summary": "Big Dream Scholarship 2024 is an opportunity offered by StockGro to students who are currently enrolled in or have accepted an offer for a full-time undergraduate or postgraduate degree in UGC accredited institution. The main objective of this scholarship is to make education accessible to all. Selected candidates will receive substantial scholarsh",
-    "benefits": [
-      "A Substantial Financial Grant: The program offers financial support for college fees, admission fees, or professional finance exam fees, easing the financial burden of winners by extending up to ₹50,000.",
-      "Free Access to StockGro Academy: Winners can hone their investment and trading skills through StockGro Academy to ensure that education is available to anyone who desires it.",
-      "Community Involvement and Recognition: Winners will be recognized on the platform and within the community, offering them a chance to shine and stand out as promising leaders.",
-      "Mentorship and Career Guidance: With access to seasoned industry professionals and peers, awardees will gain valuable connections, practically guaranteeing career growth."
-    ],
-    "eligibility": [
-      "be an Indian national be currently enrolled in or have accepted an offer for an undergraduate or postgraduate degree at a UGC-accredited college across India fulfill the academic requirements (if any)"
-    ],
-    "documents_required": [
-      "Applicants must submit proof of identity, proof of enrollment or admission in a UGC-accredited institution, and any additional documents requested to support their scholarship application.",
-      "Any discrepancies in these documents may result in disqualification."
-    ],
-    "application_process": [
-      "Eligible applicants can follow these steps to apply:- Step 1: Click on the 'Apply Now' button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register' (Note:- If already registered, log in using the registered email ID.) Step 3: Navigate to the 'Apply Now' button on the rig"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-10-31",
-    "official_url": "https://www.stockgro.club/bigdream/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Big+Dream+Scholarship+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Big+Dream+Scholarship+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/big-dream-scholarship"
-    ]
-  },
-  {
-    "id": "vidyadhan-all-india-degree-program-2024",
-    "title": "Vidyadhan All India Degree Program 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "Low Income / BPL / EWS",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "Graduation",
-      "Means based (low family income)"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Sarojini Damodaran Foundation 678, 11th Main Road 4th T Block East, 4th Block Jayanagar, Bengaluru Karnataka - 560041",
-    "summary": "Vidyadhan All India Degree Program 2024 is an opportunity offered by the *Sarojini Damodaran Foundation to students pursuing graduation courses in a recognised institution across India.The selected students will receive a scholarship ranging from ₹40,000 to ₹55,000 per annum, depending on the state, course, duration, etc. *Sarojini Damodaran Foundation was established in 1999 by SD Shibulal (Co-founder and former CEO of Infosys) and Kumari Shibulal (Sarojini Damodaran Foundat",
-    "benefits": [
-      "The selected students will receive a scholarship ranging from ₹40,000 to ₹55,000 per annum, depending on the state, course, duration, etc."
-    ],
-    "eligibility": [
-      "be an Indian citizen have completed the Class 12/Higher Secondary Certificate (HSC)/Pre-University Course (PUC)/Intermediate examination in the academic year 2024 have secured at least 70% marks or a 7+ CGPA in the Class 12/HSC/PUC/Intermediate examination ( Note:- The cutoff mark for students with disabilities is 60%.)",
-      "have an annual family income of less than ₹3,00,000 from all sources"
-    ],
-    "documents_required": [
-      "A recent photograph",
-      "A scanned copy of the Class 12 marksheet",
-      "A scanned copy of the income certificate issued by a competent authority (a ration card is not accepted)",
-      "Photocopy of the tuition fee for 1st Year (Semester 1 or 2)"
-    ],
-    "application_process": [
-      "Eligible applicants can apply for the scholarship by following the below-mentioned steps:- Step 1: Click on the 'Apply Now' button. Step 2: Click the 'Register' button and enter the required registration details. ( Note: - If already registered, log in using Gmail/Mobile number/Email ID) Step 3: Navigate the ' Apply Now' at the bottom of the page a",
-      "Note:- The application will be considered complete only after the applicants upload the mandatory documents and photographs."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-11-25",
-    "official_url": "https://www.vidyadhan.org/apply",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Vidyadhan+All+India+Degree+Program+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Vidyadhan+All+India+Degree+Program+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/vidyadhan-all-india-degree-program"
-    ]
-  },
-  {
     "id": "kittur-rani-chennamma-puraskar-2025-karnataka",
     "title": "Kittur Rani Chennamma Puraskar 2025",
     "short_title": null,
@@ -27215,55 +25537,6 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/kittur-rani-chennamma-puraskar"
-    ]
-  },
-  {
-    "id": "the-collingham-scholarship-2024",
-    "title": "The Collingham Scholarship 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "Graduation"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Collingham Scholarship Organisation",
-    "summary": "The Collingham Scholarship 2024 is an opportunity offered by the Collingham Scholarship Organisation, to students from commonwealth countries including India, who are willing to pursue a UG course in the United Kingdom. The scholarship aims to encourage the development of reliable journalism on an international basis. The selected candidate will re",
-    "benefits": [
-      "The selected candidate will receive tuition fees for three years to pursue a UG degree at a recognised UK university.",
-      "In addition to tuition fees, the successful candidate will receive a personal bursary to support the living and study expenses.",
-      "The selected Collingham Scholar will get an opportunity to join a dynamic network, forging collaborative ties and promoting positive connections between the UK and their respective nations within the Commonwealth."
-    ],
-    "eligibility": [
-      "be a citizen of a commonwealth country including India be willing to pursue a full-time undergraduate degree in Arts and Humanities in a recognised UK university"
-    ],
-    "documents_required": [
-      "A comprehensive Curriculum Vitae (CV) highlighting the details of educational background, relevant experiences, and extracurricular activities",
-      "A Statement of Purpose (SoP) not exceeding 200 words, on the subject of “The importance of Freedom of the Press and Freedom of Expression\""
-    ],
-    "application_process": [
-      "Eligible students can apply for the scholarship through the following steps:- Step 1: Click on the 'Apply Now' link below. Step 2: Click on the 'Register' button and fill in the required registration details. ( Note:- If already registered, log in using Gmail/Mobile number/Email ID). Step 3: Navigate to the 'Apply Now' button under the Apply Now se"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-03-31",
-    "official_url": "https://www.collinghamscholarship.co.uk/apply/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+The+Collingham+Scholarship+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+The+Collingham+Scholarship+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/the-collingham-scholarship"
     ]
   },
   {
@@ -27319,168 +25592,6 @@
     ]
   },
   {
-    "id": "digital-digital-rights-and-inclusive-technology-for-all-fellowship-2024",
-    "title": "DIGITAL (Digital Rights and Inclusive Technology for All) Fellowship 2024",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Skill Development & Training",
-      "Safety, Legal & Protection"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Skill Training",
-      "Financial Aid / DBT",
-      "Safety & Legal Aid",
-      "Merit Based",
-      "College Level (UG, PG, Masters)"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "National Law University, Sector 14, Dwarka New Delhi – 110078, India",
-    "summary": "DIGITAL (Digital Rights and Inclusive Technology for All) Fellowship 2024 is an opportunity offered by the Centre for Communication Governance (CCG) at National Law University Delhi (NLU Delhi), to lawyers. The objective of this 10-month fellowship is to support the development of digital rights and related subjects by providing high-quality legal research support to lawyers and civil society organizations. It will also provide an opportunity to build a collaborative communit",
-    "benefits": [
-      "A total of 3 selected fellows will each receive a monthly non-negotiable stipend of ₹50,000. In exceptional circumstances, CCG may choose to award a part-time fellowship to a candidate based on their application and profile."
-    ],
-    "eligibility": [
-      "have been born on or after 1st January 1989 be registered with the Bar Council of India be able to demonstrate a strong interest in and commitment to the development of digital rights and related subject areas have excellent legal writing, drafting, and oral advocacy skills"
-    ],
-    "documents_required": [
-      "A two-page Curriculum Vitae (CV)",
-      "A writing sample (published or unpublished article, essay, blog) between 1,000 and 2,000 words, preferably related to the fellowship's theme",
-      "Contact information for two professional or academic referees who can provide verbal or written references"
-    ],
-    "application_process": [
-      "Eligible applicants can apply for the fellowship by following the below-mentioned steps:- Step 1: Click on the 'Apply Now' button. Step 2: Click on the 'Register' button and fill in the required details to 'Register'. ( Note - If already registered, log in using Gmail/Mobile number/Email ID.) Step 3: Read all the details carefully and click on the",
-      "Note:- Applicants cannot save their work on the application form during the online session and return to it later. Therefore, it is advised to prepare the essays beforehand."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-02-07",
-    "official_url": "https://nludelhi.ac.in/UploadedImages/30e8557f-5981-422a-b046-0b07746e6e3c.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+DIGITAL+%28Digital+Rights+and+Inclusive+Technology+for+All%29+Fellowship+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+DIGITAL+%28Digital+Rights+and+Inclusive+Technology+for+All%29+Fellowship+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/digital-digital-rights-and-inclusive-technology-for-all-fellowship"
-    ]
-  },
-  {
-    "id": "indian-institute-of-astrophysics-iia-post-doctoral-researcher-fellowship-2024",
-    "title": "Indian Institute of Astrophysics (IIA) Post-Doctoral Researcher Fellowship 2024",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Financial Aid / DBT",
-      "Merit Based",
-      "Research Level",
-      "PhD",
-      "Post Doctoral"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Indian Institute of Astrophysics (IIA) 2nd Block, 100 Feet Road, Koramangala, Bengaluru, Karnataka - 560034",
-    "summary": "Indian Institute of Astrophysics (IIA) Post-Doctoral Researcher Fellowship 2024 is an opportunity offered by the Indian Institute of Astrophysics, Banglore, to students who have submitted a Ph.D. thesis in Physical/Mathematical Sciences. The selected candidates will receive a monthly fellowship of ₹35,000 and other benefits for one year.",
-    "benefits": [
-      "The selected candidate will receive a monthly fellowship of up to ₹ 35,000 for one year, house rent and medical facilities."
-    ],
-    "eligibility": [
-      "be below 36 years of age have submitted a Ph.D. thesis in Physical/Mathematical Sciences to a recognised university/institute have submitted the thesis in areas that have significant overlap with research carried out in IIA"
-    ],
-    "documents_required": [
-      "Curriculum Vitae (CV)",
-      "Marksheet of the last qualifying examination",
-      "Copy of thesis (if applicable)"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the fellowship using the steps listed below:-",
-      "Steps to Pre-register:",
-      "Step 1: Click the ‘Apply Now’ button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register'. (Note:- If already registered, log in using the registered email ID.) Step 3: Navigate to the 'Create an Account' option at the top of the dashboard and click on it. Step 4: Fill",
-      "To apply for the fellowship, the applicants are required to follow the following steps:- Step 1: Navigate to the 'Login' option at the top of the dashboard. Step 2: Login using the valid credentials. Step 3: Fill in the required details and submit the application form."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-09-30",
-    "official_url": "https://www.iiap.res.in/post_doc/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Indian+Institute+of+Astrophysics+%28IIA%29+Post-Doctoral+Researcher+Fellowship+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Indian+Institute+of+Astrophysics+%28IIA%29+Post-Doctoral+Researcher+Fellowship+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/indian-institute-of-astrophysics-iia-post-doctoral-researcher-fellowship"
-    ]
-  },
-  {
-    "id": "coem-agar-art-competition-2024",
-    "title": "CoEM Agar Art Competition 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Skill Development & Training"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "Technology based",
-      "Science, maths based"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "KSCSTE, Govt. of Kerala Sasthra Bhavan, Pattom, Thiruvananthapuram. Kerala 695004",
-    "summary": "CoEM Agar Art Competition 2024 is an opportunity offered by the Centre of Excellence in Microbiome (CoEM) in association with the Kerala State Council for Science, Technology and Environment (KSCSTE) to microbiology students, researchers, and enthusiasts. This art competition aims to raise public awareness of the microbial world and ignite the arti",
-    "benefits": [
-      "The first and second-prize winners will receive cash prizes and certificates. In addition, all eligible participants will receive an e-certificate of participation."
-    ],
-    "eligibility": [
-      "be a microbiology student, researcher, and enthusiast"
-    ],
-    "documents_required": [
-      "A signed declaration of originality",
-      "A document confirming adherence to lab biosafety rules, signed by the concerned faculty member"
-    ],
-    "application_process": [
-      "Eligible participants can apply for the competition by following the below steps:-",
-      "Step 1: Click the ‘ Apply Now ’ button below. Step 2: Click on the ' Register ' button on the right-hand side of the dashboard and fill in the required details to ' Register '. ( Note: - If already registered, log in using the registered email ID) Step 3: Read the details carefully, navigate to the given application link at the bottom of the page a"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-06-15",
-    "official_url": "http://kscste.kerala.gov.in/wp-content/uploads/2024/05/CoEM_AgarArtcompetition_may24.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+CoEM+Agar+Art+Competition+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+CoEM+Agar+Art+Competition+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/coem-agar-art-competition"
-    ]
-  },
-  {
     "id": "inae-woman-engineer-of-the-year-award-2026",
     "title": "INAE Woman Engineer of the Year Award 2026",
     "short_title": null,
@@ -27524,50 +25635,6 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/inae-woman-engineer-of-the-year-award"
-    ]
-  },
-  {
-    "id": "university-of-kent-india-women-in-leadership-scholarship-2025",
-    "title": "University of Kent India Women in Leadership Scholarship 2025",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "University of Kent Canterbury, Kent, England, CT2 7NZ Email ID: | Telephone Number:",
-    "summary": "University of Kent India Women in Leadership Scholarship 2025 is an opportunity offered by the University of Kent to female applicants who have received a conditional offer to pursue a postgraduate course at the university. The selected candidates will receive 50% of the tuition fees for one year of study.",
-    "benefits": [
-      "A total of 5 selected candidates will receive 50% of the tuition fees for one year of study."
-    ],
-    "eligibility": [
-      "be a female student from and domiciled in India have received a conditional or unconditional offer for a full-time master's programme by the deadline"
-    ],
-    "documents_required": [
-      "Curriculum Vitae (CV)",
-      "An essay explaining the applicant's leadership experience, aspirations, and how their chosen Kent program will help them develop their leadership potential (no more than 500 words)"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the opportunity by following the steps mentioned below:- Step 1: Click on the 'Apply Now' button. Step 2: Click the ' Register ' button and fill in the required registration details. ( Note:- If already registered, log in using Gmail/Mobile number/Email ID.) Step 3: Navigate to the ' How to apply ' and click on the"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2025-05-23",
-    "official_url": "https://www.kent.ac.uk/scholarships/search/FNADIWILS001",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+University+of+Kent+India+Women+in+Leadership+Scholarship+2025+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+University+of+Kent+India+Women+in+Leadership+Scholarship+2025+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/university-of-kent-india-women-in-leadership-scholarship"
     ]
   },
   {
@@ -27622,103 +25689,6 @@
     "source_urls": [
       "https://www.buddy4study.com/scholarship/your-space-ys-scholarships-for-ug-students",
       "https://www.buddy4study.com/scholarship/your-space-ys-scholarships-students"
-    ]
-  },
-  {
-    "id": "the-secret-of-work-national-level-scholarship-test-2024",
-    "title": "The Secret of Work National Level Scholarship Test 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Health, Maternity & Nutrition"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "Maternity & Motherhood",
-      "Merit Based",
-      "School Level (Class 1 to 12)",
-      "College Level (UG, PG, Masters)"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Aaryajanani Trust in association with Ramakrishna Math",
-    "summary": "The Secret of Work National Level Scholarship Test 2024 is a competition organised by the Aaryajanani Trust (NGO) in association with Ramakrishna Math, for all youth aged between 18 and 30, regardless of qualifications or nationality. The competition focuses on creating awareness among youth about the ideals of work and the path to freedom through",
-    "benefits": [
-      "A total of 150 rankers based on quiz marks after a short virtual online interview will receive cash prizes as follows:"
-    ],
-    "eligibility": [
-      "be aged between 18 to 30 years"
-    ],
-    "documents_required": [],
-    "application_process": [
-      "Eligible applicants can apply for the competition by following the below-mentioned steps:- Step 1: Click on the 'Apply Now' button. Step 2: Click on the 'Register' button and fill in the required details to 'Register'. ( Note - If already registered, log in using Gmail/Mobile number/Email ID.) Step 3: Read the details carefully, fill in the require"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-02-15",
-    "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSeErG-GgEzncKHJI05WbZxMvIb3x72IBld4Rl-0KWAx17Cf6Q/viewform",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+The+Secret+of+Work+National+Level+Scholarship+Test+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+The+Secret+of+Work+National+Level+Scholarship+Test+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/the-secret-of-work-national-level-scholarship-test"
-    ]
-  },
-  {
-    "id": "vritika-internship-scheme-2024",
-    "title": "VRITIKA Internship Scheme 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Skill Development & Training"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Merit Based",
-      "Research Level",
-      "College Level (UG, PG, Masters)",
-      "PhD",
-      "Post Graduation"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Dr Y. Madhavi, Coordinator and Chief Scientist Council of Scientific And Industrial Research–National Institute of Science Communication and",
-    "summary": "VRITIKA Internship Scheme 2024 is an opportunity organised by the Council of Scientific And Industrial Research–National Institute of Science Communication and Policy Research (CSIR–NIScPR) and funded by the Science and Engineering Research Board (SERB), Government of India under the Accelerate Vigyan Scheme. The opportunity seeks to foster a stron",
-    "benefits": [
-      "The selected interns will receive lodging, food, stationery, and travel (to & fro) costs as per SERB norms along with certificate of completion."
-    ],
-    "eligibility": [
-      "be a master's/Ph.D. degree student enrolled in any Indian University or Institution"
-    ],
-    "documents_required": [],
-    "application_process": [
-      "Eligible candidates can apply for the internship using the steps listed below:- Step 1: Click the ‘Apply Now’ button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register'. ( Note - If already registered, log in using the registered email ID.) Step 3: Navigate to the regi"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-03-20",
-    "official_url": "https://niscpr.res.in/includes/images/jobs/VririkaFlyer24-2024-01-25-01-09-50pm.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+VRITIKA+Internship+Scheme+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+VRITIKA+Internship+Scheme+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/vritika-internship-scheme"
     ]
   },
   {
@@ -29331,7 +27301,6 @@
       "Helpline: 0172-3968400"
     ],
     "application_process": [
-      "Apply through Women & Child Development Dept., Govt. of Haryana portal or nearest district WCD office.",
       "Click on the given link https://pmmvy.wcd.gov.in/",
       "Enter your 10 digit mobile number.",
       "Click on verify.",
@@ -29340,7 +27309,8 @@
       "Govt. Charges — Kendra Service Charges — Atal Seva Kendra (CSC) Service Charges",
       "No Fee — Rs. 10/‐ — Rs. 10/‐",
       "All Pregnant Women (PW) and Lactating Mothers (LM), excluding PW&LM who are in regular employment with the Central Government or the State Government or PSUs or those who are in receipt of similar benefits under any law for the time being in force.",
-      "All eligible Pregnant Women and Lactating Mothers who have their pregnancy on or after 01.01.2017 for first child in family."
+      "All eligible Pregnant Women and Lactating Mothers who have their pregnancy on or after 01.01.2017 for first child in family.",
+      "The date and stage of pregnancy for a beneficiary would be counted with respect to her LMP date as mentioned in the LMP card."
     ],
     "application_mode": "Online & Offline",
     "status": "Ongoing",
@@ -29348,23 +27318,23 @@
     "discontinued_reason": null,
     "replaced_by": null,
     "deadline": "Ongoing / Check State Portal",
-    "official_url": "https://wcdhry.gov.in/schemes-for-women/women-helpline-number-181",
+    "official_url": "https://wcdhry.gov.in/schemes-for-women/pradhan-mantri-matru-vandhana-yojna",
     "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Click+to+view+Haryana+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
     "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Click+to+view+Haryana+online+apply+eligibility+documents&sp=EgQIBRAB",
     "sources": [
       "Haryana WCD Portal"
     ],
     "source_urls": [
-      "https://wcdhry.gov.in/schemes-for-women/women-helpline-number-181",
-      "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao",
       "https://wcdhry.gov.in/schemes-for-women/pradhan-mantri-matru-vandhana-yojna",
-      "https://wcdhry.gov.in/schemes-for-women/onestop-centre",
       "https://wcdhry.gov.in/schemes-for-women/working-women-hostel",
       "https://wcdhry.gov.in/schemes-for-women/state-resource-centre-for-women",
+      "https://wcdhry.gov.in/schemes-for-women/onestop-centre",
+      "https://wcdhry.gov.in/schemes-for-women/beti-bachao-beti-padhao",
+      "https://wcdhry.gov.in/schemes-for-women/women-helpline-number-181",
       "https://wcdhry.gov.in/schemes-for-women/compensation-scheme-for-women-victims-survivors-of-sexual-assault-other-crimes-2018",
+      "https://wcdhry.gov.in/schemes-for-women/scheme-for-relief-and-rehabilitation-of-women-acid-victims",
       "https://wcdhry.gov.in/schemes-for-women/haryana-kanya-kosh",
-      "https://wcdhry.gov.in/schemes-for-women/improving-infant-young-child-feeding",
-      "https://wcdhry.gov.in/schemes-for-women/scheme-for-relief-and-rehabilitation-of-women-acid-victims"
+      "https://wcdhry.gov.in/schemes-for-women/improving-infant-young-child-feeding"
     ]
   },
   {
@@ -34656,67 +32626,6 @@
     "source_urls": [
       "https://en.vikaspedia.in/viewcontent/schemesall/schemes-for-students/scholarship/top-class-education-scheme-for-sc-students?lgn=en",
       "https://en.vikaspedia.in/viewcontent/education/policies-and-schemes/scholarships/u-g-scholarships/scheme-for-top-class-education-for-sc-students?lgn=en"
-    ]
-  },
-  {
-    "id": "wise-scope-fellowship-2024",
-    "title": "WISE SCOPE Fellowship 2024",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Financial Aid / DBT"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Department of Science & Technology Technology Bhavan, New Mehrauli Road, New Delhi-110 016",
-    "summary": "WISE SCOPE Fellowship program 2024 is an opportunity offered by the Department of Science & Technology (DST), Government of India, to female scientists and technologists who have completed Ph.D. degree. This fellowship empowers candidates to leverage their knowledge and expertise in science and technology for societal benefit. Selected candidates w",
-    "benefits": [
-      "A monthly fellowship of ₹55,000 and HRA as per norms",
-      "An annual research grant of ₹2,00,000",
-      "Field demonstration cost of ₹1,00,000 for project tenure",
-      "Small equipment costs up to ₹2,00,000 along with institutional overhead charges as per DST norms"
-    ],
-    "eligibility": [
-      "have completed Ph.D. degree in Basic/Applied Sciences OR hold an equivalent degree such as MD, MS or MDS be aged between 27-60 years at the time of application submission not be a regular employee in any organisation",
-      "Women candidates who are temporarily employed in academics and research are eligible to apply. However, if selected for this fellowship, they must resign from their current positions.",
-      "Applicants in any project placed as a Post-Doctoral Fellow, Research Associate, etc. will be considered under a temporary assignment."
-    ],
-    "documents_required": [
-      "Curriculum Vitae (CV) of the mentor (size: max 500KB)",
-      "Conflict of Interest Policy document (size: max 800KB)",
-      "Endorsement from Head of the Institute (size: max 800KB)",
-      "Complete project proposal (size: max 5MBeach)",
-      "Highest degree certificate (size: max 800KB)",
-      "Consent letter from mentor (size: max 800KB)",
-      "Undertaking (size: max 800KB)",
-      "HRA declaration certificate (size: max 800KB)",
-      "Date of birth proof (size: max 800KB)"
-    ],
-    "application_process": [
-      "Applicants must enter, review and verify precise details filled in the online application as no change will be possible after clicking ‘Submit Proposal’.",
-      "The formats for annexures can be downloaded from the ‘Fellowship Detail Document’."
-    ],
-    "application_mode": "Online",
-    "status": "Ongoing",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "Ongoing / Always Open",
-    "official_url": null,
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+WISE+SCOPE+Fellowship+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+WISE+SCOPE+Fellowship+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/wise-scope-fellowship"
     ]
   },
   {
@@ -40466,13 +38375,13 @@
     ],
     "source_urls": [
       "https://wcd.delhi.gov.in/wcd/notification-delhi-pension-scheme-women-distress",
-      "https://wcd.delhi.gov.in/wcd/gazette-notification-delhi-lakhpati-bitiya-scheme",
       "https://wcd.delhi.gov.in/wcd/gazette-amendments-notification-ro-maximum-income-applicant-under-delhi-pension-scheme-women",
+      "https://wcd.delhi.gov.in/wcd/gazette-notification-delhi-lakhpati-bitiya-scheme",
       "https://wcd.delhi.gov.in/wcd/required-documents-widow-pension-during-apply-e-district-portal",
-      "https://wcd.delhi.gov.in/wcd/self-declaration-format-scheme-widow-daughter-marriage-wdm-scheme",
       "https://wcd.delhi.gov.in/wcd/faq-delhi-pension-scheme-women-distress-widow-pension-scheme",
-      "https://wcd.delhi.gov.in/wcd/required-documents-widow-daughter-marriage-wdm-scheme-during-apply-e-district-portal",
       "https://wcd.delhi.gov.in/wcd/flowchart-delhi-pension-scheme-women-distress-widow-pension-scheme-0",
+      "https://wcd.delhi.gov.in/wcd/required-documents-widow-daughter-marriage-wdm-scheme-during-apply-e-district-portal",
+      "https://wcd.delhi.gov.in/wcd/self-declaration-format-scheme-widow-daughter-marriage-wdm-scheme",
       "https://wcd.delhi.gov.in/wcd/faq-widow-daughter-marriage-wdm-scheme",
       "https://wcd.delhi.gov.in/wcd/flowchart-widow-daughter-marriage-wdm-scheme"
     ]
@@ -42777,155 +40686,6 @@
     ]
   },
   {
-    "id": "abel-visiting-scholarship-2025",
-    "title": "Abel Visiting Scholarship 2025",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Health, Maternity & Nutrition"
-    ],
-    "tags": [
-      "Higher Education",
-      "Financial Aid / DBT",
-      "Health & Nutrition",
-      "Pension & Insurance",
-      "Merit Based",
-      "Research Level",
-      "International Level",
-      "Post Doctoral"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "International Mathematical Union Secretariat Hausvogteiplatz 11A Berlin - 10117, Germany",
-    "summary": "Abel Visiting Scholarship 2025 is an opportunity offered by the Commission for Developing Countries (CDC) of the International Mathematical Union (IMU)* and fully funded by the Abel Prize in Mathematics. This scholarship program is designed for post-doctoral mathematicians in the early stages of their careers. It provides funding for one-month rese The International Mathematical Union (IMU)* is an international non-governmental and non-profit scientific organisation.",
-    "benefits": [
-      "Travel Costs: Economy-class airfare from the applicant's place of work to the host institution.",
-      "Public Transportation: Surface transport (rail or bus) between the nearest airport city and the applicant's home or the host institution. A maximum of four taxi fares (with receipts) is allowed for airport/station transfers.",
-      "Pre-Departure/Arrival Accommodation: A maximum of one night's hotel stay before departure or upon arrival can be reimbursed, if necessary.",
-      "Visa Fees: Visa fees for the host country.",
-      "Travel Insurance: Costs for travel insurance.",
-      "Living Costs: A daily allowance for basic living expenses, including public transportation, in the host country. The specific amount is based on the cost of living in the visiting city. If accommodation includes meals, the daily allowance will be adjusted accordingly.",
-      "Accommodation Costs: Hotel accommodation is permitted for a maximum of four weeks, only if the host institution confirms the unavailability of guest housing or rented apartments. For stays exceeding four weeks, the applicant must secure a suitable apartment or guesthouse. (Note:- Cash payments for accommodation are not accepted; payments must be ma",
-      "Public Holiday Periods: If the host institution is closed during public holidays (e.g., Christmas), the daily living allowance will not be provided, but accommodation costs may be covered.",
-      "The first payment will cover accommodation in the host country, travel insurance, visa fees, airport transportation, and 50% of the living costs. This payment will be made before departure",
-      "The second payment will cover the remaining living costs. To receive this payment, a detailed report, photographs, and all original invoices must be submitted to the IMU Secretariat."
-    ],
-    "eligibility": [
-      "be a resident of one of the developing countries at the time of application including India or as defined by the International Mathematics Union (IMU) be under 35 years old at the application deadline hold a Ph.D. degree in Mathematics",
-      "be early-career researchers who have not yet attained a full professorial rank but hold a working contract at a university or college hold a position in a university/research institution",
-      "The maximum age limit may be extended by up to three years in cases of career interruptions.",
-      "Applicants are required to explain the reasons for any career breaks in their applications.",
-      "Applications from women mathematicians are strongly encouraged."
-    ],
-    "documents_required": [
-      "Resume",
-      "A photograph of the applicant",
-      "List of recent publications",
-      "Research statement for the visit",
-      "Official invitation letter from the host institution",
-      "Letter of recommendation",
-      "Ph.D. degree certificate",
-      "Statement of current employment status",
-      "Tentative budget form",
-      "All of these documents must be merged into one PDF file before uploading uploading it.",
-      "Please find the templates and forms given below in the ' Documents ' section."
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the opportunity using the steps listed below:- Step 1: Click the ‘Apply Now’ button below. Step 2: Click on the 'Register' button on the right-hand side of the dashboard and fill in the required details to 'Register' . ( Note:- If already registered, log in using the registered email ID) Step 3: Navigate to 'Applic"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2026-04-30",
-    "official_url": "https://www.mathunion.org/cdc/grants/research-travel-grants/abel-visiting-scholar-program",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Abel+Visiting+Scholarship+2025+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Abel+Visiting+Scholarship+2025+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/abel-visiting-scholarship"
-    ]
-  },
-  {
-    "id": "kscste-kerala-back-to-lab-post-doctoral-fellowship-programme-2024-25-kerala",
-    "title": "KSCSTE Kerala Back-To-Lab Post Doctoral Fellowship Programme 2024-25",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "SC / ST / OBC / Minority",
-      "Financial Aid / DBT",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "Research Level",
-      "Women based"
-    ],
-    "level": "State",
-    "state": "Kerala",
-    "ministry_or_provider": "The Head, Women Scientists Division Kerala State Council of Science, Technology and Environment Sasthra Bhavan, Pattom Thiruvananthapuram – ",
-    "summary": "KSCSTE Kerala Back To Lab Post Doctoral Fellowship Programme 2024-25 is an opportunity offered by the Kerala State Council for Science, Technology and Environment (KSCSTE) to women who hold a Ph.D. degree in Science or Engineering and are permanently residing in Kerala. The program aims to support females who have taken breaks in their profession b",
-    "benefits": [
-      "A monthly fellowship of ₹45,000 for a maximum of two years",
-      "An annual contingent grant of ₹75,000 for the duration of the project",
-      "House Rent Allowance (HRA) will be provided to those who are availing rented accommodation",
-      "The HRA will be reimbursed at the capped rate of up to a 10% maximum by the host institution, upon submission of a valid HRA certificate in the specified format.",
-      "Those residing in their own house, institute accommodation, or any government housing facility are not eligible for HRA.",
-      "At the end of the project period, any unutilised portion of the grant including accrued interest should be refunded to the council by demand draft (DD) to the Member Secretary, KSCSTE."
-    ],
-    "eligibility": [
-      "be a female scientist permanently residing in Kerala be aged under 40 years as of 1st February 2023 be a qualified Ph.D. degree holder in Science or Engineering as of the date of the application have scored a minimum of 60% marks in postgraduation studies",
-      "be on a career break at the time of application because of obligations to family or other relevant issues should not be receiving emoluments from any other sources have at least one research paper published in SCI Journal/secured patent",
-      "The age limit can be relaxed by 3 years for OBC and 5 years for SC/ST applicants.",
-      "Applicants must not avail of a post-doctoral fellowship from KSCSTE or anywhere before.",
-      "Applicants should not be employed either on a permanent or temporary basis.",
-      "Applicants should choose an institution as a research center different from their Ph.D. research center.",
-      "Applicants should choose tenable institutions like R&D (national/state level) and University Departments in Kerala should belong to the category of Government Institutions."
-    ],
-    "documents_required": [
-      "Photograph of applicant",
-      "Identity proof of applicant",
-      "Residency proof or domicile certificate",
-      "Postgraduation degree certificate and marksheet",
-      "Ph.D. certificate",
-      "Work and research experience certificate",
-      "Reprints of latest Research Publications in SCI-indexed journals (maximum 2 pages)",
-      "Break in Career certificate (if applicable)",
-      "Declaration by applicant",
-      "Consent from a scientist mentor Endorsement from the head of the institution",
-      "Biodata the applicant including the list of publications (not more than 2 pages)"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the fellowship by following the below steps:- Step 1: Click on the 'Apply Now' button. Step 2: Click the 'Register' button and fill in the required registration details. ( Note:- If already registered log in using Gmail/Mobile number/Email ID.) Step 3: Click on ‘ Register New Account ’ and enter the required detail"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-05-07",
-    "official_url": "https://submit.kscste.kerala.gov.in/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+KSCSTE+Kerala+Back-To-Lab+Post+Doctoral+Fellowship+Programme+2024-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+KSCSTE+Kerala+Back-To-Lab+Post+Doctoral+Fellowship+Programme+2024-25+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/kscste-kerala-back-to-lab-post-doctoral-fellowship-programme"
-    ]
-  },
-  {
     "id": "gopabandhu-sikhya-sahayata-yojana-odisha-2026-27-odisha",
     "title": "Gopabandhu Sikhya Sahayata Yojana, Odisha 2026-27",
     "short_title": null,
@@ -42992,74 +40752,6 @@
     "source_urls": [
       "https://www.buddy4study.com/scholarship/gopabandhu-sikhya-sahayata-yojana-odisha-",
       "https://www.buddy4study.com/scholarship/gopabandhu-sikhya-sahayata-yojana-odisha"
-    ]
-  },
-  {
-    "id": "inspire-faculty-fellowship-scheme-2024",
-    "title": "INSPIRE Faculty Fellowship Scheme 2024",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "STEM & Technical",
-      "SC / ST / OBC / Minority",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "Merit Based",
-      "Research Level"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "INSPIRE Programme Division Department of Science and Technology Technology Bhavan, New Mehrauli Road New Delhi - 110016",
-    "summary": "The INSPIRE Faculty Fellowship Scheme 2024 is an opportunity provided by the Department of Science and Technology, Government of India to students pursuing a Ph.D. in an Indian institution/university/R&D laboratory. Selected candidates will receive financial assistance under this fellowship.",
-    "benefits": [
-      "This fellowship is available for pursuing a full-time Ph.D. program in any recognized university / institution/R&D laboratory in India.",
-      "The total fellowship tenure is 5 years or till completion of the Ph.D. program, whichever is earlier.",
-      "The fellowship will be effective from the date of acceptance into the Ph.D. program.",
-      "The fellowship will be disbursed to the host institution’s bank account by the Department of Science and Technology, New Delhi."
-    ],
-    "eligibility": [
-      "be an Indian citizen or people of Indian origin including PIO/NRI status be 32 years of age as of 1st January 2024 ( For General category ) be 37 years of age as of 1st January 2024 ( For SC/ST/Women candidates ) be 42 years of age as of 1st January 2024 ( For persons with disability )",
-      "be a 1st rank holder with a minimum of 70% marks or equivalent CGPA in a postgraduate level examination in basic/applied sciences (including engineering, pharmacy, medicine, agricultural, veterinary) OR be an INSPIRE scholar with a minimum of 70% marks or equivalent CGPA in M.Sc. or Integrated M.S./ M.Sc. course",
-      "Applicants must obtain 1st rank in a university/institution situated in India.",
-      "1st rank must be obtained in a course/program with a batch size of a minimum of 7 students.",
-      "Age limit for SC/ST/women applicants is 37 years.",
-      "Age limit for persons with disabilities is 42 years.",
-      "Merely fulfilling the eligibility criteria will not guarantee an applicant the final offer for the fellowship."
-    ],
-    "documents_required": [
-      "Photograph of the applicant (Format - JPG/JPEG, maximum size - 50KB)",
-      "Caste certificate (if applicable, Format - PDF, maximum size - 1MB)",
-      "Class 10 certificate or marksheet (Format - PDF, maximum size - 1MB)",
-      "Appointment letter (Format - PDF, maximum size - 1MB)",
-      "Class 12 certificate and marksheet",
-      "Graduate and postgraduate certificates and marksheets",
-      "Latest examination certificate and marksheets"
-    ],
-    "application_process": [
-      "The eligible candidate can apply for the position through the below-mentioned steps:-",
-      "Step 1: Click on the \"Apply Now\" button. Step 2: Click on the ' Register ' button on the right-hand side of the dashboard and fill in the required details to ' Register '. ( Note - If already registered, log in using the registered email ID.) Step 3: Navigate to 'New User? Register here' on the right-hand side of the dashboard. Step 4: Click and co"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-07-15",
-    "official_url": "http://www.online-inspire.gov.in/",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+INSPIRE+Faculty+Fellowship+Scheme+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+INSPIRE+Faculty+Fellowship+Scheme+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/inspire-faculty-fellowship-scheme"
     ]
   },
   {
@@ -43132,66 +40824,6 @@
     ]
   },
   {
-    "id": "chief-minister-s-nava-kerala-post-doctoral-fellowships-cmnpf-2024-kerala",
-    "title": "Chief Minister’s Nava Kerala Post Doctoral Fellowships (CMNPF) 2024",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "SC / ST / OBC / Minority",
-      "Merit Based",
-      "Research Level"
-    ],
-    "level": "State",
-    "state": "Kerala",
-    "ministry_or_provider": "Kerala State Higher Education Council (KSHEC) Science and Technology Museum Campus Vikas Bhavan P.O., Thiruvananthapuram-695033, Kerala,Indi",
-    "summary": "Chief Minister’s Nava Kerala Post Doctoral Fellowships (CMNPF) 2024 is an opportunity offered by the Kerala State Higher Education Council (KSHEC) and funded by the Government of Kerala for PhD holders, research scholars and MD holders in medicine. This program aims to address the state's innovation and development needs by promoting high-quality r",
-    "benefits": [
-      "The allocated contingency grant will be utilised solely to cover the expenses directly associated with project execution. This may include the procurement of essential materials such as chemicals, glassware, and minor laboratory accessories, as well as any necessary characterisation charges incurred during the research process.",
-      "The cost of purchasing major equipment like computers and printers cannot be covered by the contingency grant.",
-      "Travel expenses, including airfare, incurred for attending seminars, conferences, and paper presentations, will be covered by the contingency and other expenses allocation. No separate budget for travel expenses will be provided.",
-      "Fellows must submit a detailed breakdown of their contingency expenditure, accompanied by supporting justifications and endorsements from their mentor and the Head of the Research Institution."
-    ],
-    "eligibility": [
-      "be a Ph.D. degree holder, residing in Kerala have submitted the Ph.D. thesis OR be an M.D. (Medicine) degree holder from a recognised university by the appropriate council be aged 45 years as on the last date of application and 35 years in case of a permanent employee/teacher",
-      "Scholars working on Kerala-related research at universities or institutions within Kerala are eligible, even if they are not residents of India or currently residing elsewhere.",
-      "A relaxation in age will be provided to women and reserved category (SC/ST/OBC/Physically challenged) candidates."
-    ],
-    "documents_required": [
-      "A duly filled, signed, and legibly scanned application form",
-      "Curriculum Vitae (CV) of the applicant",
-      "Expected Output and Outcome of Project",
-      "Work methodology",
-      "Research plan",
-      "Research summary",
-      "Research proposal",
-      "Date of Birth (DoB) proof Academic transcripts, including marksheets, diplomas, certificates, etc. (if applicable)"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the opportunity by following the steps mentioned below:-",
-      "Step 1: Click on the 'Apply Now' link below. Step 2: Click on the 'Register' button and fill in the required registration details. ( Note:- If already registered, log in using Gmail/Mobile number/Email ID). Step 3: Click on the 'Link to Apply' to access the online application form. Step 4: Complete all required details and upload the necessary docu",
-      "Direct Application to the Kerala State Higher Education Council: Step 1: Click on the 'Apply Now' button. Step 2: Click on the 'Register' button and fill in the required details to register. (Note:- If already registered, log in using Gmail/Mobile number/Email ID.) Step 3: Download the application form and other given document formats. Step 4: Fill"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-01-25",
-    "official_url": "https://kshec.kerala.gov.in/index.php/activities/ongoing/chief-minister-s-nava-kerala-post-doctoral-fellowships",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Chief+Minister%E2%80%99s+Nava+Kerala+Post+Doctoral+Fellowships+%28CMNPF%29+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Chief+Minister%E2%80%99s+Nava+Kerala+Post+Doctoral+Fellowships+%28CMNPF%29+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/chief-ministers-nava-kerala-post-doctoral-fellowships-cmnpf"
-    ]
-  },
-  {
     "id": "iks-post-doctoral-fellowship-2025-26",
     "title": "IKS Post Doctoral Fellowship 2025-26",
     "short_title": null,
@@ -43255,69 +40887,6 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/iks-post-doctoral-fellowship-2025-26"
-    ]
-  },
-  {
-    "id": "hscst-fellowship-programme-haryana-2025-26-haryana",
-    "title": "HSCST Fellowship Programme, Haryana 2025-26",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "STEM & Technical",
-      "SC / ST / OBC / Minority",
-      "Financial Aid / DBT",
-      "Differently Abled",
-      "Merit Based",
-      "Research Level"
-    ],
-    "level": "State",
-    "state": "Haryana",
-    "ministry_or_provider": "Haryana State Council for Science, Innovation and Technology Bays 35-38, Sec - 2, Panchkula Haryana - 134112",
-    "summary": "HSCST Fellowship Programme 2025-26 is an opportunity offered by the Haryana State Council for Science, Innovation & Technology, to students who have completed their M.Sc. degree or hold an equivalent degree. This fellowship program aims to award research grants in Earth, Mathematical, Chemical, Physical, and Life Sciences. Selected fellows will rec",
-    "benefits": [
-      "For Junior Research Fellow (JRF): A monthly fellowship of ₹31,000",
-      "For Senior Research Fellow (SRF): A monthly fellowship of ₹35,000",
-      "For Junior Research Fellow (JRF): A monthly fellowship of ₹18,000",
-      "For Senior Research Fellow (SRF): A monthly stipend of ₹21,000"
-    ],
-    "eligibility": [
-      "be under 28 years of age as of 1st January 2024 have completed an M.Sc. or equivalent degree have secured a minimum of 55% marks have qualified for the Joint CSIR-UGC NET exam for Junior Research Fellowship (JRF) and Lectureship (LS) held on 25th, 26th, and 27th June 2024",
-      "not be under any other fellowship/financial assistance from other sources",
-      "The age limit for Scheduled Castes/Scheduled Tribes, women, physically handicapped, and OBC applicants can be relaxed by 5 years.",
-      "This fellowship is open to candidates who have qualified for the JRF-NET (CSIR/UGC) exam but are not currently receiving CSIR/UGC funding for a valid reason."
-    ],
-    "documents_required": [
-      "Class 10 certificate as age proof Applicant’s photograph",
-      "NET certificate",
-      "M.Sc. degree final year certificate",
-      "Caste certificate (if applicable)",
-      "Disability certificate (if applicable)"
-    ],
-    "application_process": [
-      "Applicants must enter, review and verify precise details filled in the online application as no change will be possible after submitting the application.",
-      "The formats for annexures can be downloaded from the ‘Fellowship Details' document."
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2026-05-29",
-    "official_url": "https://harchhatravratti.highereduhry.ac.in/Fellowship",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+HSCST+Fellowship+Programme%2C+Haryana+2025-26+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+HSCST+Fellowship+Programme%2C+Haryana+2025-26+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/hscst-fellowship-programme-haryana"
     ]
   },
   {
@@ -43562,62 +41131,6 @@
     ]
   },
   {
-    "id": "har-gobind-khorana-innovative-young-biotechnologist-fellowship-iybf-2024",
-    "title": "Har-Gobind Khorana Innovative Young Biotechnologist Fellowship (IYBF) 2024",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "SC / ST / OBC / Minority",
-      "Merit Based",
-      "College Level (UG, PG, Masters)",
-      "Research Level",
-      "Post Graduation",
-      "PhD"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "Dr. Manoj Singh Rohilla, Scientist “F”, Department of Biotechnology, 6th-8th Floor, Block 2 and 4th-5th Floor, Block 3 CGO Complex, Lodhi Ro",
-    "summary": "Har-Gobind Khorana Innovative Young Biotechnologist Fellowship (IYBF) 2024 is an opportunity offered by the Department of Biotechnology, Ministry of Science & Technology, Government of India, to identify and nurture outstanding young scientists with innovative ideas and desire to pursue research in frontier areas of Biotechnology. The selected cand",
-    "benefits": [
-      "The selected fellow will receive the following awards upon selection:-"
-    ],
-    "eligibility": [
-      "be an Indian citizen hold a regular position in India be below 35 years of age on the last date of submission of application ( Note: - Age relaxation of 5 years is applicable for SC/ST/OBC, Women and Physically Handicapped category.)",
-      "hold a Ph.D. degree in any branch of Life Sciences, Computational Sciences (applied to Biotechnology, Medicine or Biological Sciences), Veterinary Sciences, Pharmaceutical Sciences, and Agricultural Sciences OR",
-      "hold a master's degree in Medicine or Dentistry (MD/MS/MDS or IMC designated equivalent) and Engineering/Technology (M.Tech. degree or AICTE designated equivalent) have an excellent academic track record",
-      "have published high-quality papers in the best journals or invented technologies as evidenced by granted Indian and/or International patents",
-      "have completed 3 years in India after joining of regular position in India and published high-quality papers in the best journals ( Note - The published work after joining in Indian institutions will be considered only for the screening and selection for award of fellowship.)"
-    ],
-    "documents_required": [
-      "Application proforma",
-      "Academic transcripts, including marksheets/certificates",
-      "Birth certificate and other requisite documents"
-    ],
-    "application_process": [
-      "Eligible applicants can apply for the opportunity by following the below-mentioned steps:- Step 1: Click on the ' Apply Now ' button. Step 2: Click on the 'Register' button and fill in the required details to 'Register'. ( Note: - If already registered, log in using Gmail/Mobile number/Email ID.) Step 3: Navigate to the 'How to Apply' section at th"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2024-03-06",
-    "official_url": "https://dbtindia.gov.in/sites/default/files/IYBF%20Advertisement%202023-24%20Final%2016th%20January%2C%202024.pdf",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Har-Gobind+Khorana+Innovative+Young+Biotechnologist+Fellowship+%28IYBF%29+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Har-Gobind+Khorana+Innovative+Young+Biotechnologist+Fellowship+%28IYBF%29+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/har-gobind-khorana-innovative-young-biotechnologist-fellowship-iybf"
-    ]
-  },
-  {
     "id": "moes-junior-research-fellow-program-2025-26",
     "title": "MoES Junior Research Fellow Program 2025-26",
     "short_title": null,
@@ -43736,63 +41249,6 @@
     ]
   },
   {
-    "id": "sewa-fellowship-2025",
-    "title": "Sewa Fellowship 2025",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Entrepreneurship & Employment",
-      "Financial Assistance & Welfare"
-    ],
-    "tags": [
-      "Higher Education",
-      "Entrepreneurship & Loan",
-      "Skill Training",
-      "Financial Aid / DBT",
-      "Merit Based",
-      "Others",
-      "College Level (UG, PG, Masters)"
-    ],
-    "level": "Private / Corporate / NGO",
-    "state": "All India",
-    "ministry_or_provider": "Sewa International Plot No. 49, Deen Dayal Upadhyaya Marg, New Delhi – 110002",
-    "summary": "Sewa Fellowship 2025 is an opportunity offered by Sewa International* (a non-profit organisation) to applicants from different backgrounds. The fellowship is a 100-week program that equips young, bright minds with knowledge, skills, and mindset to serve. It also includes fieldwork, grassroots connections, and social entrepreneurship camps. It will Sewa International* is a non-profit organization promoting voluntarism internationally, especially among children, youth, women,",
-    "benefits": [
-      "A monthly stipend of ₹20,000.",
-      "A grant amount of ₹1,75,000 on the successful completion of the fellowship.",
-      "A certificate on the successful completion of the 2 years of fellowship",
-      "The respective host organisations will bear the expenses of food and accommodation for the fellows during the fellowship."
-    ],
-    "eligibility": [
-      "be in the age group of 21-30 years have a minimum of 1 year of volunteer experience have no language constraint based on project locations"
-    ],
-    "documents_required": [
-      "Identity proof such as Aadhaar card/Voter id card/Birth certificate etc.",
-      "Marksheets",
-      "Essays about the candidates and their interests (not exceeding the word limit of 600 and 300 respectively)"
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the fellowship using the steps listed below:- Step 1: Click the ‘ Apply Now ’ button below. Step 2: Click on the ' Register ' button on the right-hand side of the dashboard and fill in the required details to ' Register '. ( Note - If already registered, log in using the registered email ID.) Step 3: Navigate to th"
-    ],
-    "application_mode": "Online",
-    "status": "Cycle Closed",
-    "is_discontinued": false,
-    "discontinued_reason": null,
-    "replaced_by": null,
-    "deadline": "2025-03-31",
-    "official_url": "https://sewainternational.org/Fellowship",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Sewa+Fellowship+2025+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Sewa+Fellowship+2025+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/sewa-fellowship"
-    ]
-  },
-  {
     "id": "inae-young-engineer-award-2026",
     "title": "INAE Young Engineer Award 2026",
     "short_title": null,
@@ -43895,82 +41351,6 @@
     ],
     "source_urls": [
       "https://www.buddy4study.com/scholarship/mass-communication-internship-program"
-    ]
-  },
-  {
-    "id": "nua-o-scholarship-odisha-2024-odisha",
-    "title": "NUA-O Scholarship, Odisha 2024",
-    "short_title": null,
-    "type": "Scholarship",
-    "target_gender": "Women & Girls Only",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Skill Development & Training"
-    ],
-    "tags": [
-      "Higher Education",
-      "School Education",
-      "STEM & Technical",
-      "SC / ST / OBC / Minority",
-      "Skill Training",
-      "Financial Aid / DBT",
-      "Merit Based",
-      "Discontinued"
-    ],
-    "level": "State",
-    "state": "Odisha",
-    "ministry_or_provider": "Department of Higher Education, Government of Odisha Government of Odisha, Bhubaneswar -751001",
-    "summary": "NUA-O Scholarship, Odisha 2024 is an opportunity offered by the Department of Higher Education, Government of Odisha to provide financial assistance to undergraduate and postgraduate students in the state. The main aim of this scholarship is to empower youth and encourage skill development including reskilling, and upskilling. The selected candidat",
-    "benefits": [
-      "Male students: ₹9,000 per annum",
-      "Female students: ₹10,000 per annum",
-      "Students belonging to the SC/ST community or children of construction workers: Male students: ₹10,000 per annum Female students: ₹11,000 per annum",
-      "Male students: ₹10,000 per annum",
-      "Female students: ₹11,000 per annum",
-      "This scholarship cannot be combined with the KALIA scheme for professional and technical courses.",
-      "The scholarship is available for a maximum of three years for undergraduate and two years for postgraduate courses. Students can receive this scholarship once for their undergraduate studies and once for their postgraduate studies."
-    ],
-    "eligibility": [
-      "be a permanent resident of Odisha be enrolled in a regular full-time undergraduate or postgraduate course in a state university/government and non-government aided colleges/aided Sanskrit colleges/unaided private colleges",
-      "have taken admission through the Student Academic Management System (SAMS) under the Higher Education Department's jurisdiction",
-      "Students enrolled in open universities, distance learning, or correspondence courses.",
-      "Students pursuing self-financed courses under PPP mode.",
-      "Recipients of the KALIA scholarship scheme for professional and technical courses.",
-      "Students without validation from their principal or educational institution.",
-      "Any additional categories excluded by the government.",
-      "Students whose parent(s) are employed by the Central/State Government, Public Sector Undertakings (PSUs), Government Aided Institutions, or Autonomous Bodies.",
-      "Students whose parent(s) are current income taxpayers."
-    ],
-    "documents_required": [
-      "Passport-size photograph of student",
-      "A self-declaration in the prescribed format including below information: Confirmation of permanent residency in Odisha. Residence details, including district, block, address, and college name. Aadhaar number and mobile contact. Bank account information, including account number and IFSC code. (Note: Students enrolled via CAF must ensure their bank",
-      "Confirmation of permanent residency in Odisha.",
-      "Residence details, including district, block, address, and college name.",
-      "Aadhaar number and mobile contact.",
-      "Bank account information, including account number and IFSC code. (Note: Students enrolled via CAF must ensure their bank details are accurate on the SAMS portal. If details are incorrect or outdated, use the self-declaration form on the college scholarship portal for updates.)",
-      "Affirmation of meeting eligibility criteria and not falling under auto-exclusion conditions.",
-      "Declaration confirming neither parent is an income taxpayer or subject to tax liability.",
-      "Commitment to ongoing studies and regular class attendance.",
-      "Declaration stating neither parent is employed in Central/State Government, PSUs, Government Aided Institutions, Autonomous Bodies, or receives grants from educational institutions."
-    ],
-    "application_process": [
-      "Eligible candidates can apply for the scholarship using the steps listed below:- Step 1: Click the ‘ Apply Now ’ button below. Step 2: Click on the ' Register ' button on the right-hand side of the dashboard and fill in the required details to ' Register '. ( Note:- If already registered, log in using the registered email ID.) Step 3: Download the"
-    ],
-    "application_mode": "Online",
-    "status": "Discontinued",
-    "is_discontinued": true,
-    "discontinued_reason": "2024 Odisha state scholarship program discontinued/replaced in subsequent state budgets.",
-    "replaced_by": "Gopabandhu Sikhya Sahayata Yojana / State Scholarship Portal Odisha",
-    "deadline": "2024-03-20",
-    "official_url": "https://scholarship.odisha.gov.in/website/news-details/eyJpdiI6IlAwSThZWno2emt6Ym9ON0V2Z0xyTEE9PSIsInZhbHVlIjoiaHJWdkppM0pLQmtmeUJTYjJINHZVZz09IiwibWFjIjoiNjE5ODFhZGZiNDNhNzgxYjE1YTlkZjY1Nzc1YTNlZTU4ZWIwNmI5NjE0MDhjMDg1ZDY5MzU3MzU4MmZiYjUxZCJ9",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+NUA-O+Scholarship%2C+Odisha+2024+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+NUA-O+Scholarship%2C+Odisha+2024+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/nua-o-scholarship-odisha"
     ]
   },
   {
@@ -44240,76 +41620,6 @@
     ],
     "source_urls": [
       "https://tnsocialwelfare.tn.gov.in/en/state-resource-centre-for-women/swadhar-home"
-    ]
-  },
-  {
-    "id": "ramalingaswami-re-entry-fellowship-2024-25",
-    "title": "Ramalingaswami Re-entry Fellowship 2024-25",
-    "short_title": null,
-    "type": "Fellowship",
-    "target_gender": "Open to All (Includes Women)",
-    "category": "Education & Scholarships",
-    "subcategories": [
-      "Financial Assistance & Welfare",
-      "Health, Maternity & Nutrition"
-    ],
-    "tags": [
-      "Higher Education",
-      "STEM & Technical",
-      "Financial Aid / DBT",
-      "Health & Nutrition",
-      "Merit Based",
-      "Research Level",
-      "PhD",
-      "Discontinued"
-    ],
-    "level": "Central",
-    "state": "All India",
-    "ministry_or_provider": "DBT-HRD Project & Management Unit (DBT-HRD PMU) Regional Centre for Biotechnology, Government of India NCR Biotech Science Cluster Faridabad",
-    "summary": "Ramalingaswami Re-entry Fellowship 2024-25 is an opportunity offered by the Department of Biotechnology, Ministry of Science & Technology, Government of India, to students with Ph.D./M.D. degrees or equivalent in Life Sciences, Agriculture, Bioinformatics, allied areas, or M.Tech. degrees in Engineering or Technology/Medicine with at least three ye",
-    "benefits": [
-      "A fellowship of ₹1,35,000 per month",
-      "In addition, the fellows will receive a research support grant of ₹13,00,000 per annum for the purchase of consumables, minor equipment, domestic travel, engaging project staff and other contingent expenditures to be incurred in connection with the implementation of the project.",
-      "The host institute will receive ₹50,000 per annum towards institutional overhead under the project.",
-      "Fellows are eligible to apply for research projects, travel grants, and conference grants through extramural and other research schemes of various science and technology agencies of the Government of India, provided a regular faculty member serves as co-principal investigator and the concerned funding agency allows for this arrangement.",
-      "If fellows accept a permanent position, the fellowship and housing allowance components of the scheme will be discontinued. However, they can continue to receive the research continuation grant for the remaining tenure of the fellowship.",
-      "During the extension period, the fellow will receive a fellowship, research continuation grant, housing allowance, and institutional overhead grant."
-    ],
-    "eligibility": [
-      "be an Indian national not be more than 45 years old as on the closing date of the application",
-      "possess one of the following qualifications: Ph.D./M.D. degree or equivalent in Life Sciences/Agriculture, Bioinformatics, or allied areas M.Tech. degree in Engineering or Technology/Medicine with at least three years of postdoctoral research experience in overseas research laboratories",
-      "Ph.D./M.D. degree or equivalent in Life Sciences/Agriculture, Bioinformatics, or allied areas",
-      "M.Tech. degree in Engineering or Technology/Medicine with at least three years of postdoctoral research experience in overseas research laboratories have an outstanding track record evidenced by peer-reviewed publications and international awards",
-      "Applicants working in any area of life sciences & biotechnology, bio-engineering, healthcare (human and animal), agriculture and veterinary biotechnology, or bio-energy and allied areas with relevant experience are eligible to apply.",
-      "Applicants who have already returned to India within one year (two years for women candidates) of the advertisement closing date are also eligible, but not if they have secured a permanent position in India within this period."
-    ],
-    "documents_required": [
-      "Date of birth proof Copy of passport (if applicable)",
-      "Degrees/certificates of doctoral studies",
-      "Details of research contributions",
-      "Reprints of 5 best research publications",
-      "Research proposal detailing proposed research work",
-      "Certificate by the host institute",
-      "Letter of recommendation",
-      "Undertaking from the applicant/statement from the current employer"
-    ],
-    "application_process": [
-      "Eligible applicants can apply for the fellowship by following the below-mentioned steps:- Step 1: Click on the 'Apply Now' button. Step 2: Click on the 'Register' button and fill in the required details to 'Register' . ( Note:- If already registered, log in using Gmail/Mobile number/Email ID.) Step 3: Read all the details carefully, navigate to the"
-    ],
-    "application_mode": "Online",
-    "status": "Discontinued",
-    "is_discontinued": true,
-    "discontinued_reason": "2024-25 fellowship cycle closed; check DBT India portal for new annual call notifications.",
-    "replaced_by": "DBT Ramalingaswami Re-entry Fellowship (Upcoming Cycle)",
-    "deadline": "2025-02-28",
-    "official_url": "https://dbtindia.gov.in/latest-announcement/call-ramalingaswami-re-entry-fellowship-rrf-2024-25",
-    "youtube_tutorial_url": "https://www.youtube.com/results?search_query=how+to+apply+Ramalingaswami+Re-entry+Fellowship+2024-25+online+apply+eligibility+documents&sp=EgIQAQ%3D%3D",
-    "youtube_recent_url": "https://www.youtube.com/results?search_query=how+to+apply+Ramalingaswami+Re-entry+Fellowship+2024-25+online+apply+eligibility+documents&sp=EgQIBRAB",
-    "sources": [
-      "Buddy4Study"
-    ],
-    "source_urls": [
-      "https://www.buddy4study.com/scholarship/ramalingaswami-re-entry-fellowship"
     ]
   },
   {
